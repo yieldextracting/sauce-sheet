@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261202-DEN-PHI",
-      "generatedAt": "2026-11-28T20:27:53Z",
+      "generatedAt": "2026-11-28T20:37:56Z",
       "ratingsAsOf": "2026-11-28T05:17:26Z",
       "modelVersion": "v2.0",
       "awayPts": 113.6,
@@ -67,7 +67,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-28T20:27:52Z",
+        "reportPulledAt": "2026-11-28T20:37:56Z",
         "source": "espn",
         "away": [],
         "home": [
@@ -142,7 +142,7 @@
     },
     {
       "gameId": "20261202-MEM-DET",
-      "generatedAt": "2026-11-28T20:27:53Z",
+      "generatedAt": "2026-11-28T20:37:56Z",
       "ratingsAsOf": "2026-11-28T05:17:26Z",
       "modelVersion": "v2.0",
       "awayPts": 104.5,
@@ -207,7 +207,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-28T20:27:52Z",
+        "reportPulledAt": "2026-11-28T20:37:56Z",
         "source": "espn",
         "away": [
           {
@@ -316,7 +316,7 @@
     },
     {
       "gameId": "20261202-CHA-BOS",
-      "generatedAt": "2026-11-28T20:27:53Z",
+      "generatedAt": "2026-11-28T20:37:56Z",
       "ratingsAsOf": "2026-11-28T05:17:26Z",
       "modelVersion": "v2.0",
       "awayPts": 91.8,
@@ -380,7 +380,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-28T20:27:52Z",
+        "reportPulledAt": "2026-11-28T20:37:56Z",
         "source": "espn",
         "away": [
           {
@@ -434,7 +434,7 @@
     },
     {
       "gameId": "20261202-BKN-OKC",
-      "generatedAt": "2026-11-28T20:27:53Z",
+      "generatedAt": "2026-11-28T20:37:56Z",
       "ratingsAsOf": "2026-11-28T05:17:26Z",
       "modelVersion": "v2.0",
       "awayPts": 101.7,
@@ -498,7 +498,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-28T20:27:52Z",
+        "reportPulledAt": "2026-11-28T20:37:56Z",
         "source": "espn",
         "away": [
           {
@@ -607,7 +607,7 @@
     },
     {
       "gameId": "20261202-LAL-NOP",
-      "generatedAt": "2026-11-28T20:27:53Z",
+      "generatedAt": "2026-11-28T20:37:56Z",
       "ratingsAsOf": "2026-11-28T05:17:26Z",
       "modelVersion": "v2.0",
       "awayPts": 120.7,
@@ -672,7 +672,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-28T20:27:52Z",
+        "reportPulledAt": "2026-11-28T20:37:56Z",
         "source": "espn",
         "away": [],
         "home": [
@@ -703,7 +703,7 @@
     },
     {
       "gameId": "20261202-NYK-MIL",
-      "generatedAt": "2026-11-28T20:27:53Z",
+      "generatedAt": "2026-11-28T20:37:56Z",
       "ratingsAsOf": "2026-11-28T05:17:26Z",
       "modelVersion": "v2.0",
       "awayPts": 110.2,
@@ -767,7 +767,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-28T20:27:52Z",
+        "reportPulledAt": "2026-11-28T20:37:56Z",
         "source": "espn",
         "away": [
           {
@@ -865,18 +865,18 @@
     },
     {
       "gameId": "20261202-ORL-DAL",
-      "generatedAt": "2026-11-28T20:27:53Z",
+      "generatedAt": "2026-11-28T20:37:56Z",
       "ratingsAsOf": "2026-11-28T05:17:26Z",
       "modelVersion": "v2.0",
-      "awayPts": 102.7,
+      "awayPts": 101.4,
       "homePts": 111.1,
-      "margin": 8.42,
-      "spreadHome": -8.4,
-      "total": 213.7,
+      "margin": 9.63,
+      "spreadHome": -9.6,
+      "total": 212.5,
       "pace": 101.5,
-      "homeWinProb": 0.7256,
-      "fairMlHome": -264,
-      "fairMlAway": 264,
+      "homeWinProb": 0.7536,
+      "fairMlHome": -306,
+      "fairMlAway": 306,
       "contributions": [
         {
           "key": "offense",
@@ -900,7 +900,7 @@
         },
         {
           "key": "injuries",
-          "pts": 3.7
+          "pts": 4.91
         }
       ],
       "sample": {
@@ -928,7 +928,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-28T20:27:52Z",
+        "reportPulledAt": "2026-11-28T20:37:56Z",
         "source": "espn",
         "away": [
           {
@@ -952,6 +952,17 @@
             "expMin": 33.2,
             "value": 6.63,
             "impactPts": 2.85
+          },
+          {
+            "player": "Anthony Black",
+            "team": "ORL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Back",
+            "matched": true,
+            "expMin": 33.1,
+            "value": 2.81,
+            "impactPts": 1.21
           },
           {
             "player": "Jonathan Isaac",
@@ -1048,7 +1059,7 @@
     },
     {
       "gameId": "20261202-SAC-PHX",
-      "generatedAt": "2026-11-28T20:27:53Z",
+      "generatedAt": "2026-11-28T20:37:56Z",
       "ratingsAsOf": "2026-11-28T05:17:26Z",
       "modelVersion": "v2.0",
       "awayPts": 107.1,
@@ -1113,7 +1124,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-28T20:27:52Z",
+        "reportPulledAt": "2026-11-28T20:37:56Z",
         "source": "espn",
         "away": [
           {
@@ -1156,7 +1167,7 @@
     },
     {
       "gameId": "20261202-MIN-LAC",
-      "generatedAt": "2026-11-28T20:27:53Z",
+      "generatedAt": "2026-11-28T20:37:56Z",
       "ratingsAsOf": "2026-11-28T05:17:26Z",
       "modelVersion": "v2.0",
       "awayPts": 109.7,
@@ -1222,7 +1233,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-28T20:27:52Z",
+        "reportPulledAt": "2026-11-28T20:37:56Z",
         "source": "espn",
         "away": [
           {
