@@ -3,18 +3,18 @@
   "games": [
     {
       "gameId": "20261130-DEN-DET",
-      "generatedAt": "2026-11-28T05:17:26Z",
+      "generatedAt": "2026-11-28T18:27:13Z",
       "ratingsAsOf": "2026-11-28T05:17:26Z",
       "modelVersion": "v2.0",
       "awayPts": 107.2,
-      "homePts": 106.4,
-      "margin": -0.88,
-      "spreadHome": 0.9,
-      "total": 213.6,
+      "homePts": 109.8,
+      "margin": 2.58,
+      "spreadHome": -2.6,
+      "total": 217.1,
       "pace": 99.5,
-      "homeWinProb": 0.4751,
-      "fairMlHome": 110,
-      "fairMlAway": -110,
+      "homeWinProb": 0.573,
+      "fairMlHome": -134,
+      "fairMlAway": 134,
       "contributions": [
         {
           "key": "offense",
@@ -38,7 +38,7 @@
         },
         {
           "key": "injuries",
-          "pts": -8.69
+          "pts": -5.23
         }
       ],
       "sample": {
@@ -69,7 +69,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-28T02:16:31Z",
+        "reportPulledAt": "2026-11-28T18:27:13Z",
         "source": "espn",
         "away": [],
         "home": [
@@ -83,17 +83,6 @@
             "expMin": 25.9,
             "value": 9.59,
             "impactPts": 4.12
-          },
-          {
-            "player": "Cade Cunningham",
-            "team": "DET",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Knee",
-            "matched": true,
-            "expMin": 27.7,
-            "value": 8.06,
-            "impactPts": 3.46
           },
           {
             "player": "Duncan Robinson",
@@ -133,7 +122,7 @@
     },
     {
       "gameId": "20261130-WAS-CHA",
-      "generatedAt": "2026-11-28T05:17:26Z",
+      "generatedAt": "2026-11-28T18:27:13Z",
       "ratingsAsOf": "2026-11-28T05:17:26Z",
       "modelVersion": "v2.0",
       "awayPts": 104.1,
@@ -194,7 +183,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-28T02:16:31Z",
+        "reportPulledAt": "2026-11-28T18:27:13Z",
         "source": "espn",
         "away": [
           {
@@ -281,18 +270,18 @@
     },
     {
       "gameId": "20261130-LAL-HOU",
-      "generatedAt": "2026-11-28T05:17:26Z",
+      "generatedAt": "2026-11-28T18:27:13Z",
       "ratingsAsOf": "2026-11-28T05:17:26Z",
       "modelVersion": "v2.0",
       "awayPts": 109.9,
-      "homePts": 117.8,
-      "margin": 7.96,
-      "spreadHome": -8.0,
-      "total": 227.7,
+      "homePts": 117.5,
+      "margin": 7.64,
+      "spreadHome": -7.6,
+      "total": 227.4,
       "pace": 99.2,
-      "homeWinProb": 0.7147,
-      "fairMlHome": -250,
-      "fairMlAway": 250,
+      "homeWinProb": 0.7069,
+      "fairMlHome": -241,
+      "fairMlAway": 241,
       "contributions": [
         {
           "key": "offense",
@@ -316,7 +305,7 @@
         },
         {
           "key": "injuries",
-          "pts": 0
+          "pts": -0.32
         }
       ],
       "sample": {
@@ -345,15 +334,27 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-28T02:16:31Z",
+        "reportPulledAt": "2026-11-28T18:27:13Z",
         "source": "espn",
         "away": [],
-        "home": []
+        "home": [
+          {
+            "player": "Steven Adams",
+            "team": "HOU",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee",
+            "matched": true,
+            "expMin": 10.2,
+            "value": 0.75,
+            "impactPts": 0.32
+          }
+        ]
       }
     },
     {
       "gameId": "20261130-OKC-BKN",
-      "generatedAt": "2026-11-28T05:17:26Z",
+      "generatedAt": "2026-11-28T18:27:13Z",
       "ratingsAsOf": "2026-11-28T05:17:26Z",
       "modelVersion": "v2.0",
       "awayPts": 111.0,
@@ -416,7 +417,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-28T02:16:31Z",
+        "reportPulledAt": "2026-11-28T18:27:13Z",
         "source": "espn",
         "away": [
           {
@@ -525,7 +526,7 @@
     },
     {
       "gameId": "20261130-BOS-DAL",
-      "generatedAt": "2026-11-28T05:17:26Z",
+      "generatedAt": "2026-11-28T18:27:13Z",
       "ratingsAsOf": "2026-11-28T05:17:26Z",
       "modelVersion": "v2.0",
       "awayPts": 107.5,
@@ -589,7 +590,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-28T02:16:31Z",
+        "reportPulledAt": "2026-11-28T18:27:13Z",
         "source": "espn",
         "away": [
           {
@@ -665,18 +666,18 @@
     },
     {
       "gameId": "20261130-SAS-MIL",
-      "generatedAt": "2026-11-28T05:17:26Z",
+      "generatedAt": "2026-11-28T18:27:13Z",
       "ratingsAsOf": "2026-11-28T05:17:26Z",
       "modelVersion": "v2.0",
       "awayPts": 117.1,
-      "homePts": 105.1,
-      "margin": -11.98,
-      "spreadHome": 12.0,
-      "total": 222.2,
+      "homePts": 105.5,
+      "margin": -11.58,
+      "spreadHome": 11.6,
+      "total": 222.6,
       "pace": 101.1,
-      "homeWinProb": 0.1968,
-      "fairMlHome": 408,
-      "fairMlAway": -408,
+      "homeWinProb": 0.2048,
+      "fairMlHome": 388,
+      "fairMlAway": -388,
       "contributions": [
         {
           "key": "offense",
@@ -700,7 +701,7 @@
         },
         {
           "key": "injuries",
-          "pts": 0.92
+          "pts": 1.32
         }
       ],
       "sample": {
@@ -731,7 +732,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-28T02:16:31Z",
+        "reportPulledAt": "2026-11-28T18:27:13Z",
         "source": "espn",
         "away": [
           {
@@ -757,24 +758,12 @@
             "impactPts": 0.0
           }
         ],
-        "home": [
-          {
-            "player": "Kasparas Jakucionis",
-            "team": "MIL",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Ankle",
-            "matched": true,
-            "expMin": 14.8,
-            "value": 0.92,
-            "impactPts": 0.4
-          }
-        ]
+        "home": []
       }
     },
     {
       "gameId": "20261130-NOP-SAC",
-      "generatedAt": "2026-11-28T05:17:26Z",
+      "generatedAt": "2026-11-28T18:27:13Z",
       "ratingsAsOf": "2026-11-28T05:17:26Z",
       "modelVersion": "v2.0",
       "awayPts": 113.8,
@@ -839,7 +828,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-28T02:16:31Z",
+        "reportPulledAt": "2026-11-28T18:27:13Z",
         "source": "espn",
         "away": [
           {
