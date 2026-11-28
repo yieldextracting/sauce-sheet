@@ -7280,9 +7280,9 @@
     }
   },
   "20261128-BKN-CHA": {
-    "takenAt": "2026-11-28T21:28:13Z",
+    "takenAt": "2026-11-28T22:28:34Z",
     "provider": "espn",
-    "snapshot": "data/lines/snapshots/2026-11-28/20261128T2128Z.json",
+    "snapshot": "data/lines/snapshots/2026-11-28/20261128T2228Z.json",
     "gameId": "20261128-BKN-CHA",
     "oddsEventId": null,
     "books": [
@@ -7290,13 +7290,13 @@
         "book": "DraftKings",
         "spreadHome": -6.5,
         "spreadHomePrice": -108,
-        "spreadAwayPrice": -111,
+        "spreadAwayPrice": -112,
         "total": 212.5,
-        "overPrice": -108,
-        "underPrice": -112,
-        "mlHome": -263,
-        "mlAway": 216,
-        "lastUpdate": "2026-11-28T21:28:13Z"
+        "overPrice": -110,
+        "underPrice": -110,
+        "mlHome": -270,
+        "mlAway": 221,
+        "lastUpdate": "2026-11-28T22:28:34Z"
       }
     ],
     "consensus": {
@@ -7306,9 +7306,9 @@
     }
   },
   "20261128-IND-CHI": {
-    "takenAt": "2026-11-28T21:28:13Z",
+    "takenAt": "2026-11-28T22:28:34Z",
     "provider": "espn",
-    "snapshot": "data/lines/snapshots/2026-11-28/20261128T2128Z.json",
+    "snapshot": "data/lines/snapshots/2026-11-28/20261128T2228Z.json",
     "gameId": "20261128-IND-CHI",
     "oddsEventId": null,
     "books": [
@@ -7322,7 +7322,7 @@
         "underPrice": -110,
         "mlHome": 102,
         "mlAway": -120,
-        "lastUpdate": "2026-11-28T21:28:13Z"
+        "lastUpdate": "2026-11-28T22:28:34Z"
       }
     ],
     "consensus": {
@@ -7332,9 +7332,9 @@
     }
   },
   "20261128-OKC-MIL": {
-    "takenAt": "2026-11-28T21:28:13Z",
+    "takenAt": "2026-11-28T22:28:34Z",
     "provider": "espn",
-    "snapshot": "data/lines/snapshots/2026-11-28/20261128T2128Z.json",
+    "snapshot": "data/lines/snapshots/2026-11-28/20261128T2228Z.json",
     "gameId": "20261128-OKC-MIL",
     "oddsEventId": null,
     "books": [
@@ -7346,9 +7346,9 @@
         "total": 222.5,
         "overPrice": -113,
         "underPrice": -107,
-        "mlHome": 483,
-        "mlAway": -670,
-        "lastUpdate": "2026-11-28T21:28:13Z"
+        "mlHome": 467,
+        "mlAway": -640,
+        "lastUpdate": "2026-11-28T22:28:34Z"
       }
     ],
     "consensus": {
@@ -7384,9 +7384,9 @@
     }
   },
   "20261128-PHI-HOU": {
-    "takenAt": "2026-11-28T21:28:13Z",
+    "takenAt": "2026-11-28T22:28:34Z",
     "provider": "espn",
-    "snapshot": "data/lines/snapshots/2026-11-28/20261128T2128Z.json",
+    "snapshot": "data/lines/snapshots/2026-11-28/20261128T2228Z.json",
     "gameId": "20261128-PHI-HOU",
     "oddsEventId": null,
     "books": [
@@ -7395,17 +7395,69 @@
         "spreadHome": -13.5,
         "spreadHomePrice": -108,
         "spreadAwayPrice": -112,
-        "total": 219.5,
-        "overPrice": -115,
-        "underPrice": -105,
+        "total": 220.5,
+        "overPrice": -110,
+        "underPrice": -110,
         "mlHome": -620,
         "mlAway": 458,
-        "lastUpdate": "2026-11-28T21:28:13Z"
+        "lastUpdate": "2026-11-28T22:28:34Z"
       }
     ],
     "consensus": {
       "spreadHome": -13.5,
-      "total": 219.5,
+      "total": 220.5,
+      "nBooks": 1
+    }
+  },
+  "20261129-BOS-SAS": {
+    "takenAt": "2026-11-28T22:28:34Z",
+    "provider": "espn",
+    "snapshot": "data/lines/snapshots/2026-11-28/20261128T2228Z.json",
+    "gameId": "20261129-BOS-SAS",
+    "oddsEventId": null,
+    "books": [
+      {
+        "book": "DraftKings",
+        "spreadHome": -5.5,
+        "spreadHomePrice": -115,
+        "spreadAwayPrice": -105,
+        "total": 211.5,
+        "overPrice": -110,
+        "underPrice": -110,
+        "mlHome": -200,
+        "mlAway": 167,
+        "lastUpdate": "2026-11-28T22:28:34Z"
+      }
+    ],
+    "consensus": {
+      "spreadHome": -5.5,
+      "total": 211.5,
+      "nBooks": 1
+    }
+  },
+  "20261129-MIA-CLE": {
+    "takenAt": "2026-11-28T22:28:34Z",
+    "provider": "espn",
+    "snapshot": "data/lines/snapshots/2026-11-28/20261128T2228Z.json",
+    "gameId": "20261129-MIA-CLE",
+    "oddsEventId": null,
+    "books": [
+      {
+        "book": "DraftKings",
+        "spreadHome": -1.5,
+        "spreadHomePrice": -115,
+        "spreadAwayPrice": -105,
+        "total": 239.5,
+        "overPrice": -110,
+        "underPrice": -110,
+        "mlHome": -126,
+        "mlAway": 106,
+        "lastUpdate": "2026-11-28T22:28:34Z"
+      }
+    ],
+    "consensus": {
+      "spreadHome": -1.5,
+      "total": 239.5,
       "nBooks": 1
     }
   }
