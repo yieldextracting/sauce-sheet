@@ -3,8 +3,8 @@
   "games": [
     {
       "gameId": "20261202-DEN-PHI",
-      "generatedAt": "2026-11-29T03:50:31Z",
-      "ratingsAsOf": "2026-11-29T03:50:31Z",
+      "generatedAt": "2026-11-29T07:14:13Z",
+      "ratingsAsOf": "2026-11-29T07:14:13Z",
       "modelVersion": "v2.0",
       "awayPts": 114.1,
       "homePts": 104.9,
@@ -142,8 +142,8 @@
     },
     {
       "gameId": "20261202-MEM-DET",
-      "generatedAt": "2026-11-29T03:50:31Z",
-      "ratingsAsOf": "2026-11-29T03:50:31Z",
+      "generatedAt": "2026-11-29T07:14:13Z",
+      "ratingsAsOf": "2026-11-29T07:14:13Z",
       "modelVersion": "v2.0",
       "awayPts": 104.5,
       "homePts": 105.9,
@@ -327,8 +327,8 @@
     },
     {
       "gameId": "20261202-CHA-BOS",
-      "generatedAt": "2026-11-29T03:50:31Z",
-      "ratingsAsOf": "2026-11-29T03:50:31Z",
+      "generatedAt": "2026-11-29T07:14:13Z",
+      "ratingsAsOf": "2026-11-29T07:14:13Z",
       "modelVersion": "v2.0",
       "awayPts": 93.4,
       "homePts": 107.6,
@@ -434,8 +434,8 @@
     },
     {
       "gameId": "20261202-BKN-OKC",
-      "generatedAt": "2026-11-29T03:50:31Z",
-      "ratingsAsOf": "2026-11-29T03:50:31Z",
+      "generatedAt": "2026-11-29T07:14:13Z",
+      "ratingsAsOf": "2026-11-29T07:14:13Z",
       "modelVersion": "v2.0",
       "awayPts": 102.7,
       "homePts": 112.3,
@@ -607,8 +607,8 @@
     },
     {
       "gameId": "20261202-LAL-NOP",
-      "generatedAt": "2026-11-29T03:50:31Z",
-      "ratingsAsOf": "2026-11-29T03:50:31Z",
+      "generatedAt": "2026-11-29T07:14:13Z",
+      "ratingsAsOf": "2026-11-29T07:14:13Z",
       "modelVersion": "v2.0",
       "awayPts": 120.7,
       "homePts": 110.2,
@@ -703,8 +703,8 @@
     },
     {
       "gameId": "20261202-NYK-MIL",
-      "generatedAt": "2026-11-29T03:50:31Z",
-      "ratingsAsOf": "2026-11-29T03:50:31Z",
+      "generatedAt": "2026-11-29T07:14:13Z",
+      "ratingsAsOf": "2026-11-29T07:14:13Z",
       "modelVersion": "v2.0",
       "awayPts": 110.0,
       "homePts": 98.2,
@@ -865,8 +865,8 @@
     },
     {
       "gameId": "20261202-ORL-DAL",
-      "generatedAt": "2026-11-29T03:50:31Z",
-      "ratingsAsOf": "2026-11-29T03:50:31Z",
+      "generatedAt": "2026-11-29T07:14:13Z",
+      "ratingsAsOf": "2026-11-29T07:14:13Z",
       "modelVersion": "v2.0",
       "awayPts": 105.6,
       "homePts": 110.4,
@@ -1036,9 +1036,303 @@
       }
     },
     {
+      "gameId": "20261203-IND-ATL",
+      "generatedAt": "2026-11-29T07:14:13Z",
+      "ratingsAsOf": "2026-11-29T07:14:13Z",
+      "modelVersion": "v2.0",
+      "awayPts": 107.4,
+      "homePts": 115.1,
+      "margin": 7.73,
+      "spreadHome": -7.7,
+      "total": 222.5,
+      "pace": 105.4,
+      "homeWinProb": 0.7089,
+      "fairMlHome": -244,
+      "fairMlAway": 244,
+      "contributions": [
+        {
+          "key": "offense",
+          "pts": 2.33
+        },
+        {
+          "key": "defense",
+          "pts": 4.74
+        },
+        {
+          "key": "pace",
+          "pts": 0.33
+        },
+        {
+          "key": "home",
+          "pts": 1.74
+        },
+        {
+          "key": "rest_travel",
+          "pts": -0.94
+        },
+        {
+          "key": "injuries",
+          "pts": -0.48
+        }
+      ],
+      "sample": {
+        "awayGP": 20,
+        "homeGP": 18,
+        "priorWeight": 0.3452
+      },
+      "flags": [
+        "b2b_away",
+        "b2b_home",
+        "3in4_home"
+      ],
+      "spots": {
+        "away": {
+          "restDays": 0,
+          "b2b": true,
+          "threeInFour": false,
+          "travelKm": 893.2,
+          "atAltitude": false
+        },
+        "home": {
+          "restDays": 0,
+          "b2b": true,
+          "threeInFour": true,
+          "travelKm": 975.2,
+          "atAltitude": false
+        }
+      },
+      "availability": {
+        "reportPulledAt": "2026-11-29T01:20:04Z",
+        "source": "espn",
+        "away": [
+          {
+            "player": "Tyrese Haliburton",
+            "team": "IND",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Hamstring Strain",
+            "matched": true,
+            "expMin": 14.1,
+            "value": 2.39,
+            "impactPts": 1.03
+          },
+          {
+            "player": "Quenton Jackson",
+            "team": "IND",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Personal",
+            "matched": true,
+            "expMin": 21.3,
+            "value": 2.01,
+            "impactPts": 0.86
+          },
+          {
+            "player": "Johnny Furphy",
+            "team": "IND",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee Surgery",
+            "matched": true,
+            "expMin": 18.3,
+            "value": 0.0,
+            "impactPts": 0.0
+          },
+          {
+            "player": "Ben Sheppard",
+            "team": "IND",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee",
+            "matched": true,
+            "expMin": 20.2,
+            "value": 0.0,
+            "impactPts": 0.0
+          }
+        ],
+        "home": [
+          {
+            "player": "CJ McCollum",
+            "team": "ATL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Calf Strain",
+            "matched": true,
+            "expMin": 27.2,
+            "value": 3.86,
+            "impactPts": 1.66
+          },
+          {
+            "player": "Jock Landale",
+            "team": "ATL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Hip Inflammation",
+            "matched": true,
+            "expMin": 11.5,
+            "value": 1.39,
+            "impactPts": 0.6
+          },
+          {
+            "player": "Mouhamed Gueye",
+            "team": "ATL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Foot Fracture",
+            "matched": true,
+            "expMin": 15.3,
+            "value": 0.26,
+            "impactPts": 0.11
+          },
+          {
+            "player": "Asa Newell",
+            "team": "ATL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Toe",
+            "matched": true,
+            "expMin": 7.7,
+            "value": 0.52,
+            "impactPts": 0.0
+          },
+          {
+            "player": "Henri Veesaar",
+            "team": "ATL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee",
+            "matched": true,
+            "expMin": 0.0,
+            "value": 0.0,
+            "impactPts": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "gameId": "20261203-TOR-SAS",
+      "generatedAt": "2026-11-29T07:14:13Z",
+      "ratingsAsOf": "2026-11-29T07:14:13Z",
+      "modelVersion": "v2.0",
+      "awayPts": 97.6,
+      "homePts": 114.4,
+      "margin": 16.76,
+      "spreadHome": -16.8,
+      "total": 212.0,
+      "pace": 99.9,
+      "homeWinProb": 0.8837,
+      "fairMlHome": -760,
+      "fairMlAway": 760,
+      "contributions": [
+        {
+          "key": "offense",
+          "pts": 2.91
+        },
+        {
+          "key": "defense",
+          "pts": 4.74
+        },
+        {
+          "key": "pace",
+          "pts": -0.14
+        },
+        {
+          "key": "home",
+          "pts": 1.74
+        },
+        {
+          "key": "rest_travel",
+          "pts": 1.88
+        },
+        {
+          "key": "injuries",
+          "pts": 5.64
+        }
+      ],
+      "sample": {
+        "awayGP": 18,
+        "homeGP": 20,
+        "priorWeight": 0.3452
+      },
+      "flags": [
+        "b2b_away",
+        "3in4_away",
+        "3in4_home",
+        "long_travel_home"
+      ],
+      "spots": {
+        "away": {
+          "restDays": 0,
+          "b2b": true,
+          "threeInFour": true,
+          "travelKm": 304.7,
+          "atAltitude": false
+        },
+        "home": {
+          "restDays": 1,
+          "b2b": false,
+          "threeInFour": true,
+          "travelKm": 1783.6,
+          "atAltitude": false
+        }
+      },
+      "availability": {
+        "reportPulledAt": "2026-11-29T01:20:04Z",
+        "source": "espn",
+        "away": [
+          {
+            "player": "Kawhi Leonard",
+            "team": "TOR",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee Inflammation",
+            "matched": true,
+            "expMin": 26.7,
+            "value": 10.57,
+            "impactPts": 4.54
+          },
+          {
+            "player": "RJ Barrett",
+            "team": "TOR",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Hamstring Strain",
+            "matched": true,
+            "expMin": 34.5,
+            "value": 5.64,
+            "impactPts": 2.42
+          }
+        ],
+        "home": [
+          {
+            "player": "Tobias Harris",
+            "team": "SAS",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Calf Strain",
+            "matched": true,
+            "expMin": 27.8,
+            "value": 3.07,
+            "impactPts": 1.32
+          },
+          {
+            "player": "Jayden Quaintance",
+            "team": "SAS",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee Surgery",
+            "matched": true,
+            "expMin": 0.0,
+            "value": 0.0,
+            "impactPts": 0.0
+          }
+        ]
+      }
+    },
+    {
       "gameId": "20261202-SAC-PHX",
-      "generatedAt": "2026-11-29T03:50:31Z",
-      "ratingsAsOf": "2026-11-29T03:50:31Z",
+      "generatedAt": "2026-11-29T07:14:13Z",
+      "ratingsAsOf": "2026-11-29T07:14:13Z",
       "modelVersion": "v2.0",
       "awayPts": 107.1,
       "homePts": 115.4,
@@ -1145,8 +1439,8 @@
     },
     {
       "gameId": "20261202-MIN-LAC",
-      "generatedAt": "2026-11-29T03:50:31Z",
-      "ratingsAsOf": "2026-11-29T03:50:31Z",
+      "generatedAt": "2026-11-29T07:14:13Z",
+      "ratingsAsOf": "2026-11-29T07:14:13Z",
       "modelVersion": "v2.0",
       "awayPts": 109.7,
       "homePts": 104.5,
