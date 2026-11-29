@@ -3,22 +3,22 @@
   "games": [
     {
       "gameId": "20261205-BOS-DET",
-      "generatedAt": "2026-11-29T23:13:29Z",
-      "ratingsAsOf": "2026-11-29T23:13:29Z",
+      "generatedAt": "2026-11-29T23:23:33Z",
+      "ratingsAsOf": "2026-11-29T23:23:33Z",
       "modelVersion": "v2.0",
       "awayPts": 103.1,
       "homePts": 95.5,
-      "margin": -7.68,
+      "margin": -7.67,
       "spreadHome": 7.7,
       "total": 198.6,
       "pace": 97.5,
-      "homeWinProb": 0.2922,
+      "homeWinProb": 0.2924,
       "fairMlHome": 242,
       "fairMlAway": -242,
       "contributions": [
         {
           "key": "offense",
-          "pts": -0.91
+          "pts": -0.9
         },
         {
           "key": "defense",
@@ -140,30 +140,30 @@
     },
     {
       "gameId": "20261205-MEM-POR",
-      "generatedAt": "2026-11-29T23:13:29Z",
-      "ratingsAsOf": "2026-11-29T23:13:29Z",
+      "generatedAt": "2026-11-29T23:23:33Z",
+      "ratingsAsOf": "2026-11-29T23:23:33Z",
       "modelVersion": "v2.0",
-      "awayPts": 107.4,
-      "homePts": 112.4,
-      "margin": 5.0,
-      "spreadHome": -5.0,
-      "total": 219.7,
-      "pace": 102.8,
-      "homeWinProb": 0.6391,
-      "fairMlHome": -177,
-      "fairMlAway": 177,
+      "awayPts": 106.7,
+      "homePts": 112.0,
+      "margin": 5.32,
+      "spreadHome": -5.3,
+      "total": 218.6,
+      "pace": 102.6,
+      "homeWinProb": 0.6476,
+      "fairMlHome": -184,
+      "fairMlAway": 184,
       "contributions": [
         {
           "key": "offense",
-          "pts": -0.69
+          "pts": -0.22
         },
         {
           "key": "defense",
-          "pts": 3.61
+          "pts": 3.46
         },
         {
           "key": "pace",
-          "pts": 0.08
+          "pts": 0.07
         },
         {
           "key": "home",
@@ -179,9 +179,9 @@
         }
       ],
       "sample": {
-        "awayGP": 20,
+        "awayGP": 21,
         "homeGP": 19,
-        "priorWeight": 0.339
+        "priorWeight": 0.3337
       },
       "flags": [
         "long_travel_away"
