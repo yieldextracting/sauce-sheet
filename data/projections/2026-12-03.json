@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261203-WAS-MIA",
-      "generatedAt": "2026-11-29T21:21:38Z",
+      "generatedAt": "2026-11-29T21:31:41Z",
       "ratingsAsOf": "2026-11-29T07:14:13Z",
       "modelVersion": "v2.0",
       "awayPts": 110.8,
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-29T21:21:38Z",
+        "reportPulledAt": "2026-11-29T21:31:41Z",
         "source": "espn",
         "away": [
           {
@@ -117,7 +117,7 @@
     },
     {
       "gameId": "20261203-CLE-CHI",
-      "generatedAt": "2026-11-29T21:21:38Z",
+      "generatedAt": "2026-11-29T21:31:41Z",
       "ratingsAsOf": "2026-11-29T07:14:13Z",
       "modelVersion": "v2.0",
       "awayPts": 119.9,
@@ -178,7 +178,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-29T21:21:38Z",
+        "reportPulledAt": "2026-11-29T21:31:41Z",
         "source": "espn",
         "away": [
           {
@@ -232,18 +232,18 @@
     },
     {
       "gameId": "20261203-UTA-POR",
-      "generatedAt": "2026-11-29T21:21:38Z",
+      "generatedAt": "2026-11-29T21:31:41Z",
       "ratingsAsOf": "2026-11-29T07:14:13Z",
       "modelVersion": "v2.0",
       "awayPts": 99.7,
-      "homePts": 116.3,
-      "margin": 16.57,
-      "spreadHome": -16.6,
-      "total": 216.0,
+      "homePts": 117.8,
+      "margin": 18.07,
+      "spreadHome": -18.1,
+      "total": 217.5,
       "pace": 103.1,
-      "homeWinProb": 0.8811,
-      "fairMlHome": -741,
-      "fairMlAway": 741,
+      "homeWinProb": 0.901,
+      "fairMlHome": -910,
+      "fairMlAway": 910,
       "contributions": [
         {
           "key": "offense",
@@ -267,7 +267,7 @@
         },
         {
           "key": "injuries",
-          "pts": -0.16
+          "pts": 1.34
         }
       ],
       "sample": {
@@ -293,7 +293,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-29T21:21:38Z",
+        "reportPulledAt": "2026-11-29T21:31:41Z",
         "source": "espn",
         "away": [
           {
@@ -352,17 +352,6 @@
             "expMin": 24.6,
             "value": 4.05,
             "impactPts": 1.74
-          },
-          {
-            "player": "Ja Morant",
-            "team": "POR",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Hamstring Not Specified",
-            "matched": true,
-            "expMin": 15.7,
-            "value": 3.5,
-            "impactPts": 1.5
           },
           {
             "player": "Chris Youngblood",
