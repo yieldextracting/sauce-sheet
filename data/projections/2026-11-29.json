@@ -337,7 +337,7 @@
     },
     {
       "gameId": "20261129-PHX-UTA",
-      "generatedAt": "2026-11-29T21:41:44Z",
+      "generatedAt": "2026-11-29T21:51:47Z",
       "ratingsAsOf": "2026-11-29T07:14:13Z",
       "modelVersion": "v2.0",
       "awayPts": 110.5,
@@ -400,7 +400,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-29T21:41:44Z",
+        "reportPulledAt": "2026-11-29T21:51:47Z",
         "source": "espn",
         "away": [
           {
@@ -454,7 +454,7 @@
     },
     {
       "gameId": "20261129-ATL-NYK",
-      "generatedAt": "2026-11-29T21:41:44Z",
+      "generatedAt": "2026-11-29T21:51:47Z",
       "ratingsAsOf": "2026-11-29T07:14:13Z",
       "modelVersion": "v2.0",
       "awayPts": 102.8,
@@ -515,7 +515,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-29T21:41:44Z",
+        "reportPulledAt": "2026-11-29T21:51:47Z",
         "source": "espn",
         "away": [
           {
@@ -602,7 +602,7 @@
     },
     {
       "gameId": "20261129-DEN-TOR",
-      "generatedAt": "2026-11-29T21:41:44Z",
+      "generatedAt": "2026-11-29T21:51:47Z",
       "ratingsAsOf": "2026-11-29T07:14:13Z",
       "modelVersion": "v2.0",
       "awayPts": 111.5,
@@ -665,7 +665,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-29T21:41:44Z",
+        "reportPulledAt": "2026-11-29T21:51:47Z",
         "source": "espn",
         "away": [],
         "home": [
@@ -696,18 +696,18 @@
     },
     {
       "gameId": "20261129-NOP-POR",
-      "generatedAt": "2026-11-29T21:41:44Z",
+      "generatedAt": "2026-11-29T21:51:47Z",
       "ratingsAsOf": "2026-11-29T07:14:13Z",
       "modelVersion": "v2.0",
       "awayPts": 104.4,
-      "homePts": 119.3,
-      "margin": 14.83,
-      "spreadHome": -14.8,
-      "total": 223.7,
+      "homePts": 118.4,
+      "margin": 13.99,
+      "spreadHome": -14.0,
+      "total": 222.9,
       "pace": 103.5,
-      "homeWinProb": 0.8545,
-      "fairMlHome": -587,
-      "fairMlAway": 587,
+      "homeWinProb": 0.8404,
+      "fairMlHome": -527,
+      "fairMlAway": 527,
       "contributions": [
         {
           "key": "offense",
@@ -731,7 +731,7 @@
         },
         {
           "key": "injuries",
-          "pts": 0.45
+          "pts": -0.39
         }
       ],
       "sample": {
@@ -757,7 +757,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-29T21:41:44Z",
+        "reportPulledAt": "2026-11-29T21:51:47Z",
         "source": "espn",
         "away": [
           {
@@ -829,6 +829,17 @@
             "impactPts": 1.74
           },
           {
+            "player": "Robert Williams III",
+            "team": "POR",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Illness",
+            "matched": true,
+            "expMin": 16.8,
+            "value": 3.9,
+            "impactPts": 0.84
+          },
+          {
             "player": "Chris Youngblood",
             "team": "POR",
             "status": "out",
@@ -866,18 +877,18 @@
     },
     {
       "gameId": "20261129-ORL-DET",
-      "generatedAt": "2026-11-29T21:41:44Z",
+      "generatedAt": "2026-11-29T21:51:47Z",
       "ratingsAsOf": "2026-11-29T07:14:13Z",
       "modelVersion": "v2.0",
-      "awayPts": 95.3,
+      "awayPts": 95.9,
       "homePts": 104.8,
-      "margin": 9.44,
-      "spreadHome": -9.4,
-      "total": 200.1,
+      "margin": 8.84,
+      "spreadHome": -8.8,
+      "total": 200.7,
       "pace": 99.5,
-      "homeWinProb": 0.7493,
-      "fairMlHome": -299,
-      "fairMlAway": 299,
+      "homeWinProb": 0.7355,
+      "fairMlHome": -278,
+      "fairMlAway": 278,
       "contributions": [
         {
           "key": "offense",
@@ -901,7 +912,7 @@
         },
         {
           "key": "injuries",
-          "pts": -1.84
+          "pts": -2.44
         }
       ],
       "sample": {
@@ -929,7 +940,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-29T21:41:44Z",
+        "reportPulledAt": "2026-11-29T21:51:47Z",
         "source": "espn",
         "away": [
           {
@@ -953,17 +964,6 @@
             "expMin": 33.2,
             "value": 6.63,
             "impactPts": 2.85
-          },
-          {
-            "player": "Anthony Black",
-            "team": "ORL",
-            "status": "questionable",
-            "pPlay": 0.5,
-            "reason": "Back",
-            "matched": true,
-            "expMin": 33.1,
-            "value": 2.81,
-            "impactPts": 0.6
           },
           {
             "player": "Izaiyah Nelson",
@@ -1060,7 +1060,7 @@
     },
     {
       "gameId": "20261129-LAC-GSW",
-      "generatedAt": "2026-11-29T21:41:44Z",
+      "generatedAt": "2026-11-29T21:51:47Z",
       "ratingsAsOf": "2026-11-29T07:14:13Z",
       "modelVersion": "v2.0",
       "awayPts": 105.9,
@@ -1121,7 +1121,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-29T21:41:44Z",
+        "reportPulledAt": "2026-11-29T21:51:47Z",
         "source": "espn",
         "away": [
           {
@@ -1219,7 +1219,7 @@
     },
     {
       "gameId": "20261129-MIN-SAC",
-      "generatedAt": "2026-11-29T21:41:44Z",
+      "generatedAt": "2026-11-29T21:51:47Z",
       "ratingsAsOf": "2026-11-29T07:14:13Z",
       "modelVersion": "v2.0",
       "awayPts": 111.0,
@@ -1282,7 +1282,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-29T21:41:44Z",
+        "reportPulledAt": "2026-11-29T21:51:47Z",
         "source": "espn",
         "away": [
           {
