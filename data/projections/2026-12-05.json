@@ -3,8 +3,8 @@
   "games": [
     {
       "gameId": "20261205-BOS-DET",
-      "generatedAt": "2026-11-30T04:26:10Z",
-      "ratingsAsOf": "2026-11-30T04:26:10Z",
+      "generatedAt": "2026-11-30T16:09:04Z",
+      "ratingsAsOf": "2026-11-30T16:09:04Z",
       "modelVersion": "v2.0",
       "awayPts": 103.3,
       "homePts": 95.6,
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-30T01:44:27Z",
+        "reportPulledAt": "2026-11-30T16:09:04Z",
         "source": "espn",
         "away": [
           {
@@ -140,18 +140,18 @@
     },
     {
       "gameId": "20261205-MEM-POR",
-      "generatedAt": "2026-11-30T04:26:10Z",
-      "ratingsAsOf": "2026-11-30T04:26:10Z",
+      "generatedAt": "2026-11-30T16:09:04Z",
+      "ratingsAsOf": "2026-11-30T16:09:04Z",
       "modelVersion": "v2.0",
-      "awayPts": 106.8,
-      "homePts": 111.9,
-      "margin": 5.12,
-      "spreadHome": -5.1,
-      "total": 218.7,
+      "awayPts": 108.2,
+      "homePts": 115.1,
+      "margin": 6.87,
+      "spreadHome": -6.9,
+      "total": 223.3,
       "pace": 102.7,
-      "homeWinProb": 0.6422,
-      "fairMlHome": -180,
-      "fairMlAway": 180,
+      "homeWinProb": 0.6876,
+      "fairMlHome": -220,
+      "fairMlAway": 220,
       "contributions": [
         {
           "key": "offense",
@@ -175,7 +175,7 @@
         },
         {
           "key": "injuries",
-          "pts": 0.39
+          "pts": 2.14
         }
       ],
       "sample": {
@@ -203,7 +203,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-30T01:44:27Z",
+        "reportPulledAt": "2026-11-30T16:09:04Z",
         "source": "espn",
         "away": [
           {
@@ -216,17 +216,6 @@
             "expMin": 26.4,
             "value": 3.85,
             "impactPts": 1.65
-          },
-          {
-            "player": "Zach Edey",
-            "team": "MEM",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Ankle Soreness",
-            "matched": true,
-            "expMin": 18.1,
-            "value": 3.38,
-            "impactPts": 1.45
           },
           {
             "player": "Jerami Grant",
@@ -286,28 +275,6 @@
             "impactPts": 1.92
           },
           {
-            "player": "Damian Lillard",
-            "team": "POR",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Calf Soreness",
-            "matched": true,
-            "expMin": 24.6,
-            "value": 4.05,
-            "impactPts": 1.74
-          },
-          {
-            "player": "Robert Williams III",
-            "team": "POR",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Illness",
-            "matched": true,
-            "expMin": 14.6,
-            "value": 3.4,
-            "impactPts": 1.46
-          },
-          {
             "player": "Chris Youngblood",
             "team": "POR",
             "status": "out",
@@ -315,17 +282,6 @@
             "reason": "Heel Bruise",
             "matched": true,
             "expMin": 10.7,
-            "value": 0.0,
-            "impactPts": 0.0
-          },
-          {
-            "player": "Yang Hansen",
-            "team": "POR",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Ankle Sprain",
-            "matched": true,
-            "expMin": 4.9,
             "value": 0.0,
             "impactPts": 0.0
           },
