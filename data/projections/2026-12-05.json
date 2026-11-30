@@ -3,26 +3,26 @@
   "games": [
     {
       "gameId": "20261205-BOS-DET",
-      "generatedAt": "2026-11-30T01:44:27Z",
-      "ratingsAsOf": "2026-11-30T01:44:27Z",
+      "generatedAt": "2026-11-30T01:54:31Z",
+      "ratingsAsOf": "2026-11-30T01:54:31Z",
       "modelVersion": "v2.0",
       "awayPts": 103.3,
       "homePts": 95.6,
-      "margin": -7.73,
+      "margin": -7.72,
       "spreadHome": 7.7,
       "total": 199.0,
       "pace": 97.4,
-      "homeWinProb": 0.291,
-      "fairMlHome": 244,
-      "fairMlAway": -244,
+      "homeWinProb": 0.2913,
+      "fairMlHome": 243,
+      "fairMlAway": -243,
       "contributions": [
         {
           "key": "offense",
-          "pts": -0.9
+          "pts": -0.88
         },
         {
           "key": "defense",
-          "pts": -0.87
+          "pts": -0.88
         },
         {
           "key": "pace",
@@ -140,30 +140,30 @@
     },
     {
       "gameId": "20261205-MEM-POR",
-      "generatedAt": "2026-11-30T01:44:27Z",
-      "ratingsAsOf": "2026-11-30T01:44:27Z",
+      "generatedAt": "2026-11-30T01:54:31Z",
+      "ratingsAsOf": "2026-11-30T01:54:31Z",
       "modelVersion": "v2.0",
       "awayPts": 106.7,
-      "homePts": 112.0,
-      "margin": 5.29,
-      "spreadHome": -5.3,
-      "total": 218.7,
-      "pace": 102.6,
-      "homeWinProb": 0.6468,
-      "fairMlHome": -183,
-      "fairMlAway": 183,
+      "homePts": 111.8,
+      "margin": 5.12,
+      "spreadHome": -5.1,
+      "total": 218.6,
+      "pace": 102.7,
+      "homeWinProb": 0.6423,
+      "fairMlHome": -180,
+      "fairMlAway": 180,
       "contributions": [
         {
           "key": "offense",
-          "pts": -0.27
+          "pts": -0.77
         },
         {
           "key": "defense",
-          "pts": 3.48
+          "pts": 3.6
         },
         {
           "key": "pace",
-          "pts": 0.08
+          "pts": 0.07
         },
         {
           "key": "home",
@@ -175,13 +175,13 @@
         },
         {
           "key": "injuries",
-          "pts": 0.18
+          "pts": 0.39
         }
       ],
       "sample": {
         "awayGP": 21,
-        "homeGP": 19,
-        "priorWeight": 0.3337
+        "homeGP": 20,
+        "priorWeight": 0.3279
       },
       "flags": [
         "long_travel_away"
@@ -303,9 +303,9 @@
             "pPlay": 0.0,
             "reason": "Illness",
             "matched": true,
-            "expMin": 16.8,
-            "value": 3.9,
-            "impactPts": 1.67
+            "expMin": 14.6,
+            "value": 3.4,
+            "impactPts": 1.46
           },
           {
             "player": "Chris Youngblood",
