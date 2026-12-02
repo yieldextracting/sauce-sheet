@@ -3,26 +3,26 @@
   "games": [
     {
       "gameId": "20261205-BOS-DET",
-      "generatedAt": "2026-12-01T07:15:48Z",
-      "ratingsAsOf": "2026-12-01T07:15:48Z",
+      "generatedAt": "2026-12-02T04:58:28Z",
+      "ratingsAsOf": "2026-12-02T04:58:28Z",
       "modelVersion": "v2.0",
-      "awayPts": 103.5,
-      "homePts": 95.5,
-      "margin": -8.01,
-      "spreadHome": 8.0,
-      "total": 199.0,
+      "awayPts": 104.5,
+      "homePts": 104.1,
+      "margin": -0.4,
+      "spreadHome": 0.4,
+      "total": 208.5,
       "pace": 97.6,
-      "homeWinProb": 0.2842,
-      "fairMlHome": 252,
-      "fairMlAway": -252,
+      "homeWinProb": 0.4886,
+      "fairMlHome": 105,
+      "fairMlAway": -105,
       "contributions": [
         {
           "key": "offense",
-          "pts": -1.53
+          "pts": -1.48
         },
         {
           "key": "defense",
-          "pts": -0.67
+          "pts": -0.73
         },
         {
           "key": "pace",
@@ -38,7 +38,7 @@
         },
         {
           "key": "injuries",
-          "pts": -7.62
+          "pts": 0
         }
       ],
       "sample": {
@@ -64,102 +64,34 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-30T16:09:04Z",
-        "source": "espn",
-        "away": [
-          {
-            "player": "Mitchell Robinson",
-            "team": "BOS",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Illness",
-            "matched": true,
-            "expMin": 17.5,
-            "value": 2.17,
-            "impactPts": 0.93
-          }
-        ],
-        "home": [
-          {
-            "player": "Jalen Duren",
-            "team": "DET",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Hamstring Strain",
-            "matched": true,
-            "expMin": 25.9,
-            "value": 9.59,
-            "impactPts": 4.12
-          },
-          {
-            "player": "Cade Cunningham",
-            "team": "DET",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Knee",
-            "matched": true,
-            "expMin": 27.7,
-            "value": 8.06,
-            "impactPts": 3.46
-          },
-          {
-            "player": "Duncan Robinson",
-            "team": "DET",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Quadriceps Strain",
-            "matched": true,
-            "expMin": 28.7,
-            "value": 2.26,
-            "impactPts": 0.97
-          },
-          {
-            "player": "Ebuka Okorie",
-            "team": "DET",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Oblique Strain",
-            "matched": true,
-            "expMin": 1.8,
-            "value": 0.18,
-            "impactPts": 0.0
-          },
-          {
-            "player": "Taurean Prince",
-            "team": "DET",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Knee Surgery",
-            "matched": true,
-            "expMin": 6.8,
-            "value": 0.0,
-            "impactPts": 0.0
-          }
-        ]
+        "reportPulledAt": null,
+        "source": null,
+        "away": [],
+        "home": []
       }
     },
     {
       "gameId": "20261205-MEM-POR",
-      "generatedAt": "2026-12-01T07:15:48Z",
-      "ratingsAsOf": "2026-12-01T07:15:48Z",
+      "generatedAt": "2026-12-02T04:58:28Z",
+      "ratingsAsOf": "2026-12-02T04:58:28Z",
       "modelVersion": "v2.0",
-      "awayPts": 108.3,
-      "homePts": 115.1,
-      "margin": 6.83,
-      "spreadHome": -6.8,
-      "total": 223.4,
-      "pace": 102.8,
-      "homeWinProb": 0.6868,
-      "fairMlHome": -219,
-      "fairMlAway": 219,
+      "awayPts": 111.8,
+      "homePts": 116.6,
+      "margin": 4.84,
+      "spreadHome": -4.8,
+      "total": 228.4,
+      "pace": 102.6,
+      "homeWinProb": 0.6349,
+      "fairMlHome": -174,
+      "fairMlAway": 174,
       "contributions": [
         {
           "key": "offense",
-          "pts": -0.82
+          "pts": -0.41
         },
         {
           "key": "defense",
-          "pts": 3.61
+          "pts": 3.36
         },
         {
           "key": "pace",
@@ -175,13 +107,13 @@
         },
         {
           "key": "injuries",
-          "pts": 2.14
+          "pts": 0
         }
       ],
       "sample": {
-        "awayGP": 21,
+        "awayGP": 22,
         "homeGP": 20,
-        "priorWeight": 0.3279
+        "priorWeight": 0.3229
       },
       "flags": [
         "long_travel_away"
@@ -203,100 +135,10 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-30T16:09:04Z",
-        "source": "espn",
-        "away": [
-          {
-            "player": "Cameron Boozer",
-            "team": "MEM",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Ankle Sprain",
-            "matched": true,
-            "expMin": 26.4,
-            "value": 3.85,
-            "impactPts": 1.65
-          },
-          {
-            "player": "Jerami Grant",
-            "team": "MEM",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Calf Not Specified",
-            "matched": true,
-            "expMin": 21.4,
-            "value": 2.2,
-            "impactPts": 0.95
-          },
-          {
-            "player": "Scotty Pippen Jr.",
-            "team": "MEM",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Back Soreness",
-            "matched": true,
-            "expMin": 18.5,
-            "value": 2.0,
-            "impactPts": 0.86
-          },
-          {
-            "player": "GG Jackson",
-            "team": "MEM",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Foot Surgery",
-            "matched": true,
-            "expMin": 14.3,
-            "value": 1.39,
-            "impactPts": 0.6
-          },
-          {
-            "player": "Richie Saunders",
-            "team": "MEM",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Knee Surgery",
-            "matched": true,
-            "expMin": 0.0,
-            "value": 0.0,
-            "impactPts": 0.0
-          }
-        ],
-        "home": [
-          {
-            "player": "Shaedon Sharpe",
-            "team": "POR",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Knee Surgery",
-            "matched": true,
-            "expMin": 29.4,
-            "value": 4.47,
-            "impactPts": 1.92
-          },
-          {
-            "player": "Chris Youngblood",
-            "team": "POR",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Heel Bruise",
-            "matched": true,
-            "expMin": 10.7,
-            "value": 0.0,
-            "impactPts": 0.0
-          },
-          {
-            "player": "Vit Krejci",
-            "team": "POR",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Ankle",
-            "matched": true,
-            "expMin": 14.5,
-            "value": 0.0,
-            "impactPts": 0.0
-          }
-        ]
+        "reportPulledAt": null,
+        "source": null,
+        "away": [],
+        "home": []
       }
     }
   ]

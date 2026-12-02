@@ -3,30 +3,30 @@
   "games": [
     {
       "gameId": "20261206-PHX-HOU",
-      "generatedAt": "2026-12-01T07:15:48Z",
-      "ratingsAsOf": "2026-12-01T07:15:48Z",
+      "generatedAt": "2026-12-02T04:58:28Z",
+      "ratingsAsOf": "2026-12-02T04:58:28Z",
       "modelVersion": "v2.0",
-      "awayPts": 104.6,
-      "homePts": 116.6,
-      "margin": 12.0,
-      "spreadHome": -12.0,
-      "total": 221.3,
-      "pace": 98.3,
-      "homeWinProb": 0.8035,
-      "fairMlHome": -409,
-      "fairMlAway": 409,
+      "awayPts": 106.5,
+      "homePts": 116.7,
+      "margin": 10.17,
+      "spreadHome": -10.2,
+      "total": 223.2,
+      "pace": 98.2,
+      "homeWinProb": 0.7656,
+      "fairMlHome": -327,
+      "fairMlAway": 327,
       "contributions": [
         {
           "key": "offense",
-          "pts": 5.78
+          "pts": 6.53
         },
         {
           "key": "defense",
-          "pts": 2.34
+          "pts": 2.09
         },
         {
           "key": "pace",
-          "pts": -0.27
+          "pts": -0.29
         },
         {
           "key": "home",
@@ -38,13 +38,13 @@
         },
         {
           "key": "injuries",
-          "pts": 2.31
+          "pts": 0
         }
       ],
       "sample": {
-        "awayGP": 19,
-        "homeGP": 21,
-        "priorWeight": 0.3337
+        "awayGP": 20,
+        "homeGP": 22,
+        "priorWeight": 0.3229
       },
       "flags": [
         "long_travel_away"
@@ -66,58 +66,34 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-30T16:09:04Z",
-        "source": "espn",
-        "away": [
-          {
-            "player": "Mark Williams",
-            "team": "PHX",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Shoulder Surgery",
-            "matched": true,
-            "expMin": 23.6,
-            "value": 5.38,
-            "impactPts": 2.31
-          }
-        ],
-        "home": [
-          {
-            "player": "Steven Adams",
-            "team": "HOU",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Knee",
-            "matched": true,
-            "expMin": 7.8,
-            "value": 0.57,
-            "impactPts": 0.0
-          }
-        ]
+        "reportPulledAt": null,
+        "source": null,
+        "away": [],
+        "home": []
       }
     },
     {
       "gameId": "20261206-MIL-UTA",
-      "generatedAt": "2026-12-01T07:15:48Z",
-      "ratingsAsOf": "2026-12-01T07:15:48Z",
+      "generatedAt": "2026-12-02T04:58:28Z",
+      "ratingsAsOf": "2026-12-02T04:58:28Z",
       "modelVersion": "v2.0",
-      "awayPts": 110.6,
-      "homePts": 111.8,
-      "margin": 1.2,
-      "spreadHome": -1.2,
-      "total": 222.3,
+      "awayPts": 110.9,
+      "homePts": 116.8,
+      "margin": 5.94,
+      "spreadHome": -5.9,
+      "total": 227.7,
       "pace": 102.0,
-      "homeWinProb": 0.5342,
-      "fairMlHome": -115,
-      "fairMlAway": 115,
+      "homeWinProb": 0.6637,
+      "fairMlHome": -197,
+      "fairMlAway": 197,
       "contributions": [
         {
           "key": "offense",
-          "pts": -2.62
+          "pts": -2.59
         },
         {
           "key": "defense",
-          "pts": 1.28
+          "pts": 1.22
         },
         {
           "key": "pace",
@@ -133,7 +109,7 @@
         },
         {
           "key": "injuries",
-          "pts": -4.77
+          "pts": 0
         }
       ],
       "sample": {
@@ -162,69 +138,34 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-30T16:09:04Z",
-        "source": "espn",
-        "away": [
-          {
-            "player": "Myles Turner",
-            "team": "MIL",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Knee Sprain",
-            "matched": true,
-            "expMin": 25.2,
-            "value": 0.54,
-            "impactPts": 0.23
-          }
-        ],
-        "home": [
-          {
-            "player": "Lauri Markkanen",
-            "team": "UTA",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Hand Fracture",
-            "matched": true,
-            "expMin": 32.2,
-            "value": 7.65,
-            "impactPts": 3.28
-          },
-          {
-            "player": "Jaren Jackson Jr.",
-            "team": "UTA",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Knee Not Specified",
-            "matched": true,
-            "expMin": 28.1,
-            "value": 4.01,
-            "impactPts": 1.72
-          }
-        ]
+        "reportPulledAt": null,
+        "source": null,
+        "away": [],
+        "home": []
       }
     },
     {
       "gameId": "20261206-ORL-CLE",
-      "generatedAt": "2026-12-01T07:15:48Z",
-      "ratingsAsOf": "2026-12-01T07:15:48Z",
+      "generatedAt": "2026-12-02T04:58:28Z",
+      "ratingsAsOf": "2026-12-02T04:58:28Z",
       "modelVersion": "v2.0",
-      "awayPts": 108.8,
-      "homePts": 112.8,
-      "margin": 4.07,
-      "spreadHome": -4.1,
-      "total": 221.6,
+      "awayPts": 112.6,
+      "homePts": 115.6,
+      "margin": 3.08,
+      "spreadHome": -3.1,
+      "total": 228.2,
       "pace": 100.5,
-      "homeWinProb": 0.6141,
-      "fairMlHome": -159,
-      "fairMlAway": 159,
+      "homeWinProb": 0.5867,
+      "fairMlHome": -142,
+      "fairMlAway": 142,
       "contributions": [
         {
           "key": "offense",
-          "pts": 4.42
+          "pts": 4.12
         },
         {
           "key": "defense",
-          "pts": -2.3
+          "pts": -2.72
         },
         {
           "key": "pace",
@@ -240,13 +181,13 @@
         },
         {
           "key": "injuries",
-          "pts": 0.28
+          "pts": 0
         }
       ],
       "sample": {
         "awayGP": 19,
-        "homeGP": 20,
-        "priorWeight": 0.339
+        "homeGP": 21,
+        "priorWeight": 0.3337
       },
       "flags": [
         "long_travel_away"
@@ -268,94 +209,26 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-30T16:09:04Z",
-        "source": "espn",
-        "away": [
-          {
-            "player": "Paolo Banchero",
-            "team": "ORL",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Ankle Sprain",
-            "matched": true,
-            "expMin": 34.3,
-            "value": 7.91,
-            "impactPts": 3.4
-          },
-          {
-            "player": "Izaiyah Nelson",
-            "team": "ORL",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Ankle Surgery",
-            "matched": true,
-            "expMin": 0.0,
-            "value": 0.0,
-            "impactPts": 0.0
-          },
-          {
-            "player": "Jonathan Isaac",
-            "team": "ORL",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Knee Not Specified",
-            "matched": true,
-            "expMin": 10.4,
-            "value": 0.0,
-            "impactPts": 0.0
-          },
-          {
-            "player": "Noah Penda",
-            "team": "ORL",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Hamstring Strain",
-            "matched": true,
-            "expMin": 13.1,
-            "value": 0.01,
-            "impactPts": 0.0
-          }
-        ],
-        "home": [
-          {
-            "player": "Evan Mobley",
-            "team": "CLE",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Toe Sprain",
-            "matched": true,
-            "expMin": 31.5,
-            "value": 6.77,
-            "impactPts": 2.91
-          },
-          {
-            "player": "Nae'Qwan Tomlin",
-            "team": "CLE",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Back",
-            "matched": true,
-            "expMin": 13.7,
-            "value": 0.5,
-            "impactPts": 0.21
-          }
-        ]
+        "reportPulledAt": null,
+        "source": null,
+        "away": [],
+        "home": []
       }
     },
     {
       "gameId": "20261206-WAS-NYK",
-      "generatedAt": "2026-12-01T07:15:48Z",
-      "ratingsAsOf": "2026-12-01T07:15:48Z",
+      "generatedAt": "2026-12-02T04:58:28Z",
+      "ratingsAsOf": "2026-12-02T04:58:28Z",
       "modelVersion": "v2.0",
-      "awayPts": 99.0,
+      "awayPts": 102.0,
       "homePts": 115.2,
-      "margin": 16.19,
-      "spreadHome": -16.2,
-      "total": 214.2,
+      "margin": 13.29,
+      "spreadHome": -13.3,
+      "total": 217.2,
       "pace": 98.1,
-      "homeWinProb": 0.8755,
-      "fairMlHome": -703,
-      "fairMlAway": 703,
+      "homeWinProb": 0.828,
+      "fairMlHome": -481,
+      "fairMlAway": 481,
       "contributions": [
         {
           "key": "offense",
@@ -363,11 +236,11 @@
         },
         {
           "key": "defense",
-          "pts": 8.48
+          "pts": 8.06
         },
         {
           "key": "pace",
-          "pts": -0.41
+          "pts": -0.39
         },
         {
           "key": "home",
@@ -379,13 +252,13 @@
         },
         {
           "key": "injuries",
-          "pts": 2.51
+          "pts": 0
         }
       ],
       "sample": {
         "awayGP": 21,
-        "homeGP": 20,
-        "priorWeight": 0.3279
+        "homeGP": 21,
+        "priorWeight": 0.3226
       },
       "flags": [
         "long_travel_away"
@@ -407,79 +280,34 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-30T16:09:04Z",
-        "source": "espn",
-        "away": [
-          {
-            "player": "Justin Champagnie",
-            "team": "WAS",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Foot Not Specified",
-            "matched": true,
-            "expMin": 19.1,
-            "value": 2.92,
-            "impactPts": 1.25
-          },
-          {
-            "player": "Tristan Vukcevic",
-            "team": "WAS",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Hip Pinched Nerve",
-            "matched": true,
-            "expMin": 13.7,
-            "value": 2.6,
-            "impactPts": 1.11
-          },
-          {
-            "player": "Jamir Watkins",
-            "team": "WAS",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Knee Surgery",
-            "matched": true,
-            "expMin": 21.5,
-            "value": 0.35,
-            "impactPts": 0.15
-          },
-          {
-            "player": "Reece Beekman",
-            "team": "WAS",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Shoulder",
-            "matched": true,
-            "expMin": 0.1,
-            "value": 0.01,
-            "impactPts": 0.0
-          }
-        ],
+        "reportPulledAt": null,
+        "source": null,
+        "away": [],
         "home": []
       }
     },
     {
       "gameId": "20261206-LAC-MIN",
-      "generatedAt": "2026-12-01T07:15:48Z",
-      "ratingsAsOf": "2026-12-01T07:15:48Z",
+      "generatedAt": "2026-12-02T04:58:28Z",
+      "ratingsAsOf": "2026-12-02T04:58:28Z",
       "modelVersion": "v2.0",
-      "awayPts": 102.5,
-      "homePts": 111.2,
-      "margin": 8.65,
-      "spreadHome": -8.7,
-      "total": 213.7,
-      "pace": 101.2,
-      "homeWinProb": 0.7311,
-      "fairMlHome": -272,
-      "fairMlAway": 272,
+      "awayPts": 103.4,
+      "homePts": 115.9,
+      "margin": 12.41,
+      "spreadHome": -12.4,
+      "total": 219.3,
+      "pace": 101.1,
+      "homeWinProb": 0.8116,
+      "fairMlHome": -431,
+      "fairMlAway": 431,
       "contributions": [
         {
           "key": "offense",
-          "pts": 2.38
+          "pts": 2.43
         },
         {
           "key": "defense",
-          "pts": 8.8
+          "pts": 8.23
         },
         {
           "key": "pace",
@@ -495,13 +323,13 @@
         },
         {
           "key": "injuries",
-          "pts": -4.29
+          "pts": 0
         }
       ],
       "sample": {
-        "awayGP": 19,
+        "awayGP": 20,
         "homeGP": 21,
-        "priorWeight": 0.3337
+        "priorWeight": 0.3279
       },
       "flags": [
         "long_travel_away",
@@ -524,83 +352,26 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-30T16:09:04Z",
-        "source": "espn",
-        "away": [
-          {
-            "player": "Jordan Miller",
-            "team": "LAC",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Shoulder Surgery",
-            "matched": true,
-            "expMin": 22.0,
-            "value": 2.47,
-            "impactPts": 1.06
-          },
-          {
-            "player": "Bradley Beal",
-            "team": "LAC",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Knee Inflammation",
-            "matched": true,
-            "expMin": 20.2,
-            "value": 0.0,
-            "impactPts": 0.0
-          }
-        ],
-        "home": [
-          {
-            "player": "Anthony Edwards",
-            "team": "MIN",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Knee Surgery",
-            "matched": true,
-            "expMin": 34.6,
-            "value": 11.11,
-            "impactPts": 4.77
-          },
-          {
-            "player": "Donte DiVincenzo",
-            "team": "MIN",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Achilles Surgery",
-            "matched": true,
-            "expMin": 30.5,
-            "value": 1.35,
-            "impactPts": 0.58
-          },
-          {
-            "player": "Jaylen Clark",
-            "team": "MIN",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Hamstring Strain",
-            "matched": true,
-            "expMin": 14.1,
-            "value": 0.0,
-            "impactPts": 0.0
-          }
-        ]
+        "reportPulledAt": null,
+        "source": null,
+        "away": [],
+        "home": []
       }
     },
     {
       "gameId": "20261206-LAL-OKC",
-      "generatedAt": "2026-12-01T07:15:48Z",
-      "ratingsAsOf": "2026-12-01T07:15:48Z",
+      "generatedAt": "2026-12-02T04:58:28Z",
+      "ratingsAsOf": "2026-12-02T04:58:28Z",
       "modelVersion": "v2.0",
-      "awayPts": 110.4,
-      "homePts": 106.2,
-      "margin": -4.14,
-      "spreadHome": 4.1,
-      "total": 216.6,
+      "awayPts": 110.5,
+      "homePts": 112.4,
+      "margin": 1.89,
+      "spreadHome": -1.9,
+      "total": 222.9,
       "pace": 100.5,
-      "homeWinProb": 0.384,
-      "fairMlHome": 160,
-      "fairMlAway": -160,
+      "homeWinProb": 0.5535,
+      "fairMlHome": -124,
+      "fairMlAway": 124,
       "contributions": [
         {
           "key": "offense",
@@ -608,7 +379,7 @@
         },
         {
           "key": "defense",
-          "pts": 2.92
+          "pts": 2.9
         },
         {
           "key": "pace",
@@ -624,7 +395,7 @@
         },
         {
           "key": "injuries",
-          "pts": -6.05
+          "pts": 0
         }
       ],
       "sample": {
@@ -650,116 +421,38 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-30T16:09:04Z",
-        "source": "espn",
+        "reportPulledAt": null,
+        "source": null,
         "away": [],
-        "home": [
-          {
-            "player": "Chet Holmgren",
-            "team": "OKC",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Knee",
-            "matched": true,
-            "expMin": 29.3,
-            "value": 6.84,
-            "impactPts": 2.94
-          },
-          {
-            "player": "Jalen Williams",
-            "team": "OKC",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Leg Fracture",
-            "matched": true,
-            "expMin": 29.5,
-            "value": 5.15,
-            "impactPts": 2.21
-          },
-          {
-            "player": "Aday Mara",
-            "team": "OKC",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Lower Leg Bruise",
-            "matched": true,
-            "expMin": 12.7,
-            "value": 1.67,
-            "impactPts": 0.72
-          },
-          {
-            "player": "Cason Wallace",
-            "team": "OKC",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Shoulder Surgery",
-            "matched": true,
-            "expMin": 22.9,
-            "value": 0.42,
-            "impactPts": 0.18
-          },
-          {
-            "player": "Jaylin Williams",
-            "team": "OKC",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Back Spasms",
-            "matched": true,
-            "expMin": 15.4,
-            "value": 0.0,
-            "impactPts": 0.0
-          },
-          {
-            "player": "Nikola Topic",
-            "team": "OKC",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Hip Strain",
-            "matched": true,
-            "expMin": 14.3,
-            "value": 0.0,
-            "impactPts": 0.0
-          },
-          {
-            "player": "Thomas Sorber",
-            "team": "OKC",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Knee",
-            "matched": true,
-            "expMin": 0.0,
-            "value": 0.0,
-            "impactPts": 0.0
-          }
-        ]
+        "home": []
       }
     },
     {
       "gameId": "20261206-SAC-DEN",
-      "generatedAt": "2026-12-01T07:15:48Z",
-      "ratingsAsOf": "2026-12-01T07:15:48Z",
+      "generatedAt": "2026-12-02T04:58:28Z",
+      "ratingsAsOf": "2026-12-02T04:58:28Z",
       "modelVersion": "v2.0",
-      "awayPts": 105.2,
+      "awayPts": 106.5,
       "homePts": 122.3,
-      "margin": 17.12,
-      "spreadHome": -17.1,
-      "total": 227.4,
+      "margin": 15.79,
+      "spreadHome": -15.8,
+      "total": 228.8,
       "pace": 100.5,
-      "homeWinProb": 0.8886,
-      "fairMlHome": -798,
-      "fairMlAway": 798,
+      "homeWinProb": 0.8696,
+      "fairMlHome": -667,
+      "fairMlAway": 667,
       "contributions": [
         {
           "key": "offense",
-          "pts": 6.76
+          "pts": 6.71
         },
         {
           "key": "defense",
-          "pts": 1.89
+          "pts": 1.95
         },
         {
           "key": "pace",
-          "pts": -0.08
+          "pts": -0.07
         },
         {
           "key": "home",
@@ -771,7 +464,7 @@
         },
         {
           "key": "injuries",
-          "pts": 1.34
+          "pts": 0
         }
       ],
       "sample": {
@@ -800,32 +493,9 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-11-30T16:09:04Z",
-        "source": "espn",
-        "away": [
-          {
-            "player": "Maxime Raynaud",
-            "team": "SAC",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Knee Dislocated",
-            "matched": true,
-            "expMin": 26.6,
-            "value": 3.12,
-            "impactPts": 1.34
-          },
-          {
-            "player": "Ben Simmons",
-            "team": "SAC",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Achilles Surgery",
-            "matched": true,
-            "expMin": 0.0,
-            "value": 0.0,
-            "impactPts": 0.0
-          }
-        ],
+        "reportPulledAt": null,
+        "source": null,
+        "away": [],
         "home": []
       }
     }
