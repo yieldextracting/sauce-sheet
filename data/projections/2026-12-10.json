@@ -1,0 +1,785 @@
+{
+  "etDate": "2026-12-10",
+  "games": [
+    {
+      "gameId": "20261210-CHI-ORL",
+      "generatedAt": "2026-12-03T05:03:18Z",
+      "ratingsAsOf": "2026-12-03T05:03:18Z",
+      "modelVersion": "v2.0",
+      "awayPts": 112.9,
+      "homePts": 117.9,
+      "margin": 5.01,
+      "spreadHome": -5.0,
+      "total": 230.7,
+      "pace": 103.2,
+      "homeWinProb": 0.6395,
+      "fairMlHome": -177,
+      "fairMlAway": 177,
+      "contributions": [
+        {
+          "key": "offense",
+          "pts": -0.64
+        },
+        {
+          "key": "defense",
+          "pts": 3.69
+        },
+        {
+          "key": "pace",
+          "pts": 0.11
+        },
+        {
+          "key": "home",
+          "pts": 1.74
+        },
+        {
+          "key": "rest_travel",
+          "pts": 0.12
+        },
+        {
+          "key": "injuries",
+          "pts": 0
+        }
+      ],
+      "sample": {
+        "awayGP": 20,
+        "homeGP": 20,
+        "priorWeight": 0.3333
+      },
+      "flags": [
+        "long_travel_away"
+      ],
+      "spots": {
+        "away": {
+          "restDays": 2,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 1586.3,
+          "atAltitude": false
+        },
+        "home": {
+          "restDays": 3,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 1441.1,
+          "atAltitude": false
+        }
+      },
+      "availability": {
+        "reportPulledAt": null,
+        "source": null,
+        "away": [],
+        "home": []
+      }
+    },
+    {
+      "gameId": "20261210-IND-WAS",
+      "generatedAt": "2026-12-03T05:03:18Z",
+      "ratingsAsOf": "2026-12-03T05:03:18Z",
+      "modelVersion": "v2.0",
+      "awayPts": 114.7,
+      "homePts": 113.1,
+      "margin": -1.63,
+      "spreadHome": 1.6,
+      "total": 227.8,
+      "pace": 102.4,
+      "homeWinProb": 0.4538,
+      "fairMlHome": 120,
+      "fairMlAway": -120,
+      "contributions": [
+        {
+          "key": "offense",
+          "pts": -0.17
+        },
+        {
+          "key": "defense",
+          "pts": -3.32
+        },
+        {
+          "key": "pace",
+          "pts": -0.02
+        },
+        {
+          "key": "home",
+          "pts": 1.74
+        },
+        {
+          "key": "rest_travel",
+          "pts": 0.14
+        },
+        {
+          "key": "injuries",
+          "pts": 0
+        }
+      ],
+      "sample": {
+        "awayGP": 22,
+        "homeGP": 21,
+        "priorWeight": 0.3175
+      },
+      "flags": [],
+      "spots": {
+        "away": {
+          "restDays": 2,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 790.2,
+          "atAltitude": false
+        },
+        "home": {
+          "restDays": 3,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 328.4,
+          "atAltitude": false
+        }
+      },
+      "availability": {
+        "reportPulledAt": null,
+        "source": null,
+        "away": [],
+        "home": []
+      }
+    },
+    {
+      "gameId": "20261210-NYK-CHA",
+      "generatedAt": "2026-12-03T05:03:18Z",
+      "ratingsAsOf": "2026-12-03T05:03:18Z",
+      "modelVersion": "v2.0",
+      "awayPts": 106.3,
+      "homePts": 99.3,
+      "margin": -6.97,
+      "spreadHome": 7.0,
+      "total": 205.6,
+      "pace": 95.0,
+      "homeWinProb": 0.3097,
+      "fairMlHome": 223,
+      "fairMlAway": -223,
+      "contributions": [
+        {
+          "key": "offense",
+          "pts": -4.52
+        },
+        {
+          "key": "defense",
+          "pts": -4.52
+        },
+        {
+          "key": "pace",
+          "pts": 0.44
+        },
+        {
+          "key": "home",
+          "pts": 1.74
+        },
+        {
+          "key": "rest_travel",
+          "pts": -0.12
+        },
+        {
+          "key": "injuries",
+          "pts": 0
+        }
+      ],
+      "sample": {
+        "awayGP": 22,
+        "homeGP": 20,
+        "priorWeight": 0.3229
+      },
+      "flags": [],
+      "spots": {
+        "away": {
+          "restDays": 3,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 854.6,
+          "atAltitude": false
+        },
+        "home": {
+          "restDays": 2,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 945.3,
+          "atAltitude": false
+        }
+      },
+      "availability": {
+        "reportPulledAt": null,
+        "source": null,
+        "away": [],
+        "home": []
+      }
+    },
+    {
+      "gameId": "20261210-CLE-MIA",
+      "generatedAt": "2026-12-03T05:03:18Z",
+      "ratingsAsOf": "2026-12-03T05:03:18Z",
+      "modelVersion": "v2.0",
+      "awayPts": 119.1,
+      "homePts": 122.8,
+      "margin": 3.67,
+      "spreadHome": -3.7,
+      "total": 241.9,
+      "pace": 104.5,
+      "homeWinProb": 0.6032,
+      "fairMlHome": -152,
+      "fairMlAway": 152,
+      "contributions": [
+        {
+          "key": "offense",
+          "pts": -0.18
+        },
+        {
+          "key": "defense",
+          "pts": 2.11
+        },
+        {
+          "key": "pace",
+          "pts": 0.12
+        },
+        {
+          "key": "home",
+          "pts": 1.74
+        },
+        {
+          "key": "rest_travel",
+          "pts": -0.11
+        },
+        {
+          "key": "injuries",
+          "pts": 0
+        }
+      ],
+      "sample": {
+        "awayGP": 21,
+        "homeGP": 20,
+        "priorWeight": 0.3279
+      },
+      "flags": [
+        "long_travel_away",
+        "long_travel_home"
+      ],
+      "spots": {
+        "away": {
+          "restDays": 3,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 1754.0,
+          "atAltitude": false
+        },
+        "home": {
+          "restDays": 2,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 1651.9,
+          "atAltitude": false
+        }
+      },
+      "availability": {
+        "reportPulledAt": null,
+        "source": null,
+        "away": [],
+        "home": []
+      }
+    },
+    {
+      "gameId": "20261210-NOP-BKN",
+      "generatedAt": "2026-12-03T05:03:18Z",
+      "ratingsAsOf": "2026-12-03T05:03:18Z",
+      "modelVersion": "v2.0",
+      "awayPts": 115.6,
+      "homePts": 115.5,
+      "margin": -0.13,
+      "spreadHome": 0.1,
+      "total": 231.1,
+      "pace": 101.7,
+      "homeWinProb": 0.4963,
+      "fairMlHome": 102,
+      "fairMlAway": -102,
+      "contributions": [
+        {
+          "key": "offense",
+          "pts": -0.77
+        },
+        {
+          "key": "defense",
+          "pts": -1.14
+        },
+        {
+          "key": "pace",
+          "pts": -0.0
+        },
+        {
+          "key": "home",
+          "pts": 1.74
+        },
+        {
+          "key": "rest_travel",
+          "pts": 0.05
+        },
+        {
+          "key": "injuries",
+          "pts": 0
+        }
+      ],
+      "sample": {
+        "awayGP": 23,
+        "homeGP": 21,
+        "priorWeight": 0.3128
+      },
+      "flags": [
+        "long_travel_away"
+      ],
+      "spots": {
+        "away": {
+          "restDays": 2,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 1879.4,
+          "atAltitude": false
+        },
+        "home": {
+          "restDays": 2,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 1149.8,
+          "atAltitude": false
+        }
+      },
+      "availability": {
+        "reportPulledAt": null,
+        "source": null,
+        "away": [],
+        "home": []
+      }
+    },
+    {
+      "gameId": "20261210-TOR-MIL",
+      "generatedAt": "2026-12-03T05:03:18Z",
+      "ratingsAsOf": "2026-12-03T05:03:18Z",
+      "modelVersion": "v2.0",
+      "awayPts": 116.1,
+      "homePts": 110.3,
+      "margin": -5.82,
+      "spreadHome": 5.8,
+      "total": 226.3,
+      "pace": 100.6,
+      "homeWinProb": 0.3394,
+      "fairMlHome": 195,
+      "fairMlAway": -195,
+      "contributions": [
+        {
+          "key": "offense",
+          "pts": -2.99
+        },
+        {
+          "key": "defense",
+          "pts": -4.62
+        },
+        {
+          "key": "pace",
+          "pts": 0.02
+        },
+        {
+          "key": "home",
+          "pts": 1.74
+        },
+        {
+          "key": "rest_travel",
+          "pts": 0.03
+        },
+        {
+          "key": "injuries",
+          "pts": 0
+        }
+      ],
+      "sample": {
+        "awayGP": 21,
+        "homeGP": 23,
+        "priorWeight": 0.3128
+      },
+      "flags": [
+        "long_travel_home"
+      ],
+      "spots": {
+        "away": {
+          "restDays": 2,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 692.4,
+          "atAltitude": false
+        },
+        "home": {
+          "restDays": 3,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 1993.7,
+          "atAltitude": false
+        }
+      },
+      "availability": {
+        "reportPulledAt": null,
+        "source": null,
+        "away": [],
+        "home": []
+      }
+    },
+    {
+      "gameId": "20261210-OKC-PHX",
+      "generatedAt": "2026-12-03T05:03:18Z",
+      "ratingsAsOf": "2026-12-03T05:03:18Z",
+      "modelVersion": "v2.0",
+      "awayPts": 111.2,
+      "homePts": 108.7,
+      "margin": -2.43,
+      "spreadHome": 2.4,
+      "total": 219.9,
+      "pace": 100.3,
+      "homeWinProb": 0.4314,
+      "fairMlHome": 132,
+      "fairMlAway": -132,
+      "contributions": [
+        {
+          "key": "offense",
+          "pts": -0.56
+        },
+        {
+          "key": "defense",
+          "pts": -3.61
+        },
+        {
+          "key": "pace",
+          "pts": 0.02
+        },
+        {
+          "key": "home",
+          "pts": 1.74
+        },
+        {
+          "key": "rest_travel",
+          "pts": -0.02
+        },
+        {
+          "key": "injuries",
+          "pts": 0
+        }
+      ],
+      "sample": {
+        "awayGP": 22,
+        "homeGP": 21,
+        "priorWeight": 0.3175
+      },
+      "flags": [
+        "long_travel_home"
+      ],
+      "spots": {
+        "away": {
+          "restDays": 3,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 1352.2,
+          "atAltitude": false
+        },
+        "home": {
+          "restDays": 3,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 1632.4,
+          "atAltitude": false
+        }
+      },
+      "availability": {
+        "reportPulledAt": null,
+        "source": null,
+        "away": [],
+        "home": []
+      }
+    },
+    {
+      "gameId": "20261210-DEN-GSW",
+      "generatedAt": "2026-12-03T05:03:18Z",
+      "ratingsAsOf": "2026-12-03T05:03:18Z",
+      "modelVersion": "v2.0",
+      "awayPts": 111.0,
+      "homePts": 113.7,
+      "margin": 2.7,
+      "spreadHome": -2.7,
+      "total": 224.8,
+      "pace": 99.8,
+      "homeWinProb": 0.5762,
+      "fairMlHome": -136,
+      "fairMlAway": 136,
+      "contributions": [
+        {
+          "key": "offense",
+          "pts": -2.75
+        },
+        {
+          "key": "defense",
+          "pts": 3.96
+        },
+        {
+          "key": "pace",
+          "pts": -0.03
+        },
+        {
+          "key": "home",
+          "pts": 1.74
+        },
+        {
+          "key": "rest_travel",
+          "pts": -0.21
+        },
+        {
+          "key": "injuries",
+          "pts": 0
+        }
+      ],
+      "sample": {
+        "awayGP": 20,
+        "homeGP": 21,
+        "priorWeight": 0.3279
+      },
+      "flags": [
+        "long_travel_away",
+        "long_travel_home"
+      ],
+      "spots": {
+        "away": {
+          "restDays": 3,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 1523.6,
+          "atAltitude": false
+        },
+        "home": {
+          "restDays": 2,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 3093.1,
+          "atAltitude": false
+        }
+      },
+      "availability": {
+        "reportPulledAt": null,
+        "source": null,
+        "away": [],
+        "home": []
+      }
+    },
+    {
+      "gameId": "20261210-MIN-SAC",
+      "generatedAt": "2026-12-03T05:03:18Z",
+      "ratingsAsOf": "2026-12-03T05:03:18Z",
+      "modelVersion": "v2.0",
+      "awayPts": 119.1,
+      "homePts": 103.3,
+      "margin": -15.79,
+      "spreadHome": 15.8,
+      "total": 222.3,
+      "pace": 102.5,
+      "homeWinProb": 0.1304,
+      "fairMlHome": 667,
+      "fairMlAway": -667,
+      "contributions": [
+        {
+          "key": "offense",
+          "pts": -5.9
+        },
+        {
+          "key": "defense",
+          "pts": -11.46
+        },
+        {
+          "key": "pace",
+          "pts": -0.23
+        },
+        {
+          "key": "home",
+          "pts": 1.74
+        },
+        {
+          "key": "rest_travel",
+          "pts": 0.06
+        },
+        {
+          "key": "injuries",
+          "pts": 0
+        }
+      ],
+      "sample": {
+        "awayGP": 22,
+        "homeGP": 21,
+        "priorWeight": 0.3175
+      },
+      "flags": [
+        "long_travel_away"
+      ],
+      "spots": {
+        "away": {
+          "restDays": 3,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 2432.2,
+          "atAltitude": false
+        },
+        "home": {
+          "restDays": 3,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 1427.2,
+          "atAltitude": false
+        }
+      },
+      "availability": {
+        "reportPulledAt": null,
+        "source": null,
+        "away": [],
+        "home": []
+      }
+    },
+    {
+      "gameId": "20261210-UTA-LAL",
+      "generatedAt": "2026-12-03T05:03:18Z",
+      "ratingsAsOf": "2026-12-03T05:03:18Z",
+      "modelVersion": "v2.0",
+      "awayPts": 106.8,
+      "homePts": 120.4,
+      "margin": 13.6,
+      "spreadHome": -13.6,
+      "total": 227.2,
+      "pace": 101.7,
+      "homeWinProb": 0.8336,
+      "fairMlHome": -501,
+      "fairMlAway": 501,
+      "contributions": [
+        {
+          "key": "offense",
+          "pts": 8.18
+        },
+        {
+          "key": "defense",
+          "pts": 3.66
+        },
+        {
+          "key": "pace",
+          "pts": 0.09
+        },
+        {
+          "key": "home",
+          "pts": 1.74
+        },
+        {
+          "key": "rest_travel",
+          "pts": -0.06
+        },
+        {
+          "key": "injuries",
+          "pts": 0
+        }
+      ],
+      "sample": {
+        "awayGP": 22,
+        "homeGP": 22,
+        "priorWeight": 0.3125
+      },
+      "flags": [
+        "long_travel_home"
+      ],
+      "spots": {
+        "away": {
+          "restDays": 3,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 932.8,
+          "atAltitude": false
+        },
+        "home": {
+          "restDays": 3,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 1896.3,
+          "atAltitude": false
+        }
+      },
+      "availability": {
+        "reportPulledAt": null,
+        "source": null,
+        "away": [],
+        "home": []
+      }
+    },
+    {
+      "gameId": "20261210-HOU-LAC",
+      "generatedAt": "2026-12-03T05:03:18Z",
+      "ratingsAsOf": "2026-12-03T05:03:18Z",
+      "modelVersion": "v2.0",
+      "awayPts": 115.7,
+      "homePts": 106.3,
+      "margin": -9.33,
+      "spreadHome": 9.3,
+      "total": 222.0,
+      "pace": 97.7,
+      "homeWinProb": 0.2533,
+      "fairMlHome": 295,
+      "fairMlAway": -295,
+      "contributions": [
+        {
+          "key": "offense",
+          "pts": -7.93
+        },
+        {
+          "key": "defense",
+          "pts": -3.43
+        },
+        {
+          "key": "pace",
+          "pts": 0.31
+        },
+        {
+          "key": "home",
+          "pts": 1.74
+        },
+        {
+          "key": "rest_travel",
+          "pts": -0.02
+        },
+        {
+          "key": "injuries",
+          "pts": 0
+        }
+      ],
+      "sample": {
+        "awayGP": 22,
+        "homeGP": 20,
+        "priorWeight": 0.3229
+      },
+      "flags": [
+        "long_travel_away",
+        "long_travel_home"
+      ],
+      "spots": {
+        "away": {
+          "restDays": 3,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 2215.4,
+          "atAltitude": false
+        },
+        "home": {
+          "restDays": 3,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 2462.9,
+          "atAltitude": false
+        }
+      },
+      "availability": {
+        "reportPulledAt": null,
+        "source": null,
+        "away": [],
+        "home": []
+      }
+    }
+  ]
+}
