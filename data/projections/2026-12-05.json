@@ -3,30 +3,30 @@
   "games": [
     {
       "gameId": "20261205-BOS-DET",
-      "generatedAt": "2026-12-02T06:39:00Z",
-      "ratingsAsOf": "2026-12-02T06:39:00Z",
+      "generatedAt": "2026-12-03T04:53:12Z",
+      "ratingsAsOf": "2026-12-03T04:53:12Z",
       "modelVersion": "v2.0",
-      "awayPts": 104.4,
-      "homePts": 104.1,
-      "margin": -0.39,
-      "spreadHome": 0.4,
-      "total": 208.5,
-      "pace": 97.6,
-      "homeWinProb": 0.489,
-      "fairMlHome": 105,
-      "fairMlAway": -105,
+      "awayPts": 103.8,
+      "homePts": 103.7,
+      "margin": -0.08,
+      "spreadHome": 0.1,
+      "total": 207.4,
+      "pace": 97.5,
+      "homeWinProb": 0.4977,
+      "fairMlHome": 101,
+      "fairMlAway": -101,
       "contributions": [
         {
           "key": "offense",
-          "pts": -1.48
+          "pts": -1.73
         },
         {
           "key": "defense",
-          "pts": -0.72
+          "pts": -0.15
         },
         {
           "key": "pace",
-          "pts": 0.01
+          "pts": 0.0
         },
         {
           "key": "home",
@@ -42,9 +42,9 @@
         }
       ],
       "sample": {
-        "awayGP": 21,
-        "homeGP": 20,
-        "priorWeight": 0.3279
+        "awayGP": 22,
+        "homeGP": 21,
+        "priorWeight": 0.3175
       },
       "flags": [],
       "spots": {
@@ -72,30 +72,30 @@
     },
     {
       "gameId": "20261205-MEM-POR",
-      "generatedAt": "2026-12-02T06:39:00Z",
-      "ratingsAsOf": "2026-12-02T06:39:00Z",
+      "generatedAt": "2026-12-03T04:53:12Z",
+      "ratingsAsOf": "2026-12-03T04:53:12Z",
       "modelVersion": "v2.0",
-      "awayPts": 111.9,
-      "homePts": 116.4,
-      "margin": 4.55,
+      "awayPts": 111.3,
+      "homePts": 115.8,
+      "margin": 4.54,
       "spreadHome": -4.5,
-      "total": 228.3,
-      "pace": 102.5,
-      "homeWinProb": 0.627,
+      "total": 227.1,
+      "pace": 102.3,
+      "homeWinProb": 0.6267,
       "fairMlHome": -168,
       "fairMlAway": 168,
       "contributions": [
         {
           "key": "offense",
-          "pts": -0.55
+          "pts": -0.11
         },
         {
           "key": "defense",
-          "pts": 3.21
+          "pts": 2.77
         },
         {
           "key": "pace",
-          "pts": 0.07
+          "pts": 0.06
         },
         {
           "key": "home",
@@ -111,9 +111,9 @@
         }
       ],
       "sample": {
-        "awayGP": 22,
+        "awayGP": 23,
         "homeGP": 21,
-        "priorWeight": 0.3175
+        "priorWeight": 0.3128
       },
       "flags": [
         "long_travel_away"
