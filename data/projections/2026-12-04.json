@@ -3,18 +3,18 @@
   "games": [
     {
       "gameId": "20261204-PHI-ATL",
-      "generatedAt": "2026-12-04T05:53:40Z",
+      "generatedAt": "2026-12-04T14:43:26Z",
       "ratingsAsOf": "2026-12-04T05:53:40Z",
       "modelVersion": "v2.0",
-      "awayPts": 112.0,
-      "homePts": 115.3,
-      "margin": 3.23,
-      "spreadHome": -3.2,
-      "total": 227.3,
+      "awayPts": 108.9,
+      "homePts": 113.5,
+      "margin": 4.57,
+      "spreadHome": -4.6,
+      "total": 222.4,
       "pace": 103.8,
-      "homeWinProb": 0.5909,
-      "fairMlHome": -144,
-      "fairMlAway": 144,
+      "homeWinProb": 0.6275,
+      "fairMlHome": -168,
+      "fairMlAway": 168,
       "contributions": [
         {
           "key": "offense",
@@ -38,7 +38,7 @@
         },
         {
           "key": "injuries",
-          "pts": 0
+          "pts": 1.34
         }
       ],
       "sample": {
@@ -67,26 +67,105 @@
         }
       },
       "availability": {
-        "reportPulledAt": null,
-        "source": null,
-        "away": [],
-        "home": []
+        "reportPulledAt": "2026-12-04T14:43:26Z",
+        "source": "espn",
+        "away": [
+          {
+            "player": "Jaylen Brown",
+            "team": "PHI",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Hamstring",
+            "matched": true,
+            "expMin": 31.2,
+            "value": 7.24,
+            "impactPts": 3.11
+          },
+          {
+            "player": "Dean Wade",
+            "team": "PHI",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Hamstring",
+            "matched": true,
+            "expMin": 23.8,
+            "value": 0.0,
+            "impactPts": 0.0
+          },
+          {
+            "player": "Ariel Hukporti",
+            "team": "PHI",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Achilles Surgery",
+            "matched": true,
+            "expMin": 9.3,
+            "value": 0.0,
+            "impactPts": 0.0
+          }
+        ],
+        "home": [
+          {
+            "player": "CJ McCollum",
+            "team": "ATL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Calf Strain",
+            "matched": true,
+            "expMin": 27.2,
+            "value": 3.86,
+            "impactPts": 1.66
+          },
+          {
+            "player": "Mouhamed Gueye",
+            "team": "ATL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Foot Fracture",
+            "matched": true,
+            "expMin": 15.3,
+            "value": 0.26,
+            "impactPts": 0.11
+          },
+          {
+            "player": "Asa Newell",
+            "team": "ATL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Toe",
+            "matched": true,
+            "expMin": 7.7,
+            "value": 0.52,
+            "impactPts": 0.0
+          },
+          {
+            "player": "Henri Veesaar",
+            "team": "ATL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee",
+            "matched": true,
+            "expMin": 0.0,
+            "value": 0.0,
+            "impactPts": 0.0
+          }
+        ]
       }
     },
     {
       "gameId": "20261204-SAS-DAL",
-      "generatedAt": "2026-12-04T05:53:40Z",
+      "generatedAt": "2026-12-04T14:43:26Z",
       "ratingsAsOf": "2026-12-04T05:53:40Z",
       "modelVersion": "v2.0",
-      "awayPts": 115.9,
-      "homePts": 108.2,
-      "margin": -7.67,
-      "spreadHome": 7.7,
-      "total": 224.1,
+      "awayPts": 114.6,
+      "homePts": 107.8,
+      "margin": -6.81,
+      "spreadHome": 6.8,
+      "total": 222.4,
       "pace": 102.0,
-      "homeWinProb": 0.2924,
-      "fairMlHome": 242,
-      "fairMlAway": -242,
+      "homeWinProb": 0.3138,
+      "fairMlHome": 219,
+      "fairMlAway": -219,
       "contributions": [
         {
           "key": "offense",
@@ -110,7 +189,7 @@
         },
         {
           "key": "injuries",
-          "pts": 0
+          "pts": 0.86
         }
       ],
       "sample": {
@@ -136,10 +215,100 @@
         }
       },
       "availability": {
-        "reportPulledAt": null,
-        "source": null,
-        "away": [],
-        "home": []
+        "reportPulledAt": "2026-12-04T14:43:26Z",
+        "source": "espn",
+        "away": [
+          {
+            "player": "Tobias Harris",
+            "team": "SAS",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Calf Strain",
+            "matched": true,
+            "expMin": 27.8,
+            "value": 3.07,
+            "impactPts": 1.32
+          },
+          {
+            "player": "Jayden Quaintance",
+            "team": "SAS",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee Surgery",
+            "matched": true,
+            "expMin": 0.0,
+            "value": 0.0,
+            "impactPts": 0.0
+          }
+        ],
+        "home": [
+          {
+            "player": "Dereck Lively II",
+            "team": "DAL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Foot Surgery",
+            "matched": true,
+            "expMin": 16.4,
+            "value": 1.07,
+            "impactPts": 0.46
+          },
+          {
+            "player": "Marcus Sasser",
+            "team": "DAL",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Leg",
+            "matched": true,
+            "expMin": 4.8,
+            "value": 0.0,
+            "impactPts": 0.0
+          },
+          {
+            "player": "Caleb Martin",
+            "team": "DAL",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Ankle Sprain",
+            "matched": true,
+            "expMin": 21.9,
+            "value": 0.0,
+            "impactPts": 0.0
+          },
+          {
+            "player": "Tobi Lawal",
+            "team": "DAL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Groin Strain",
+            "matched": true,
+            "expMin": 3.1,
+            "value": 0.3,
+            "impactPts": 0.0
+          },
+          {
+            "player": "Tarik Biberovic",
+            "team": "DAL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Heel Inflammation",
+            "matched": true,
+            "expMin": 0.0,
+            "value": 0.0,
+            "impactPts": 0.0
+          },
+          {
+            "player": "Sergio de Larrea",
+            "team": "DAL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee Strain",
+            "matched": true,
+            "expMin": 5.3,
+            "value": 0.47,
+            "impactPts": 0.0
+          }
+        ]
       }
     }
   ]
