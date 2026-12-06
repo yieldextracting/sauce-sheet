@@ -3,18 +3,18 @@
   "games": [
     {
       "gameId": "20261207-MIA-IND",
-      "generatedAt": "2026-12-06T11:45:05Z",
+      "generatedAt": "2026-12-06T20:24:25Z",
       "ratingsAsOf": "2026-12-06T11:45:05Z",
       "modelVersion": "v2.0",
-      "awayPts": 120.0,
-      "homePts": 114.1,
-      "margin": -5.9,
-      "spreadHome": 5.9,
-      "total": 234.2,
+      "awayPts": 119.8,
+      "homePts": 113.3,
+      "margin": -6.43,
+      "spreadHome": 6.4,
+      "total": 233.1,
       "pace": 105.3,
-      "homeWinProb": 0.3371,
-      "fairMlHome": 197,
-      "fairMlAway": -197,
+      "homeWinProb": 0.3234,
+      "fairMlHome": 209,
+      "fairMlAway": -209,
       "contributions": [
         {
           "key": "offense",
@@ -38,7 +38,7 @@
         },
         {
           "key": "injuries",
-          "pts": -1.99
+          "pts": -2.52
         }
       ],
       "sample": {
@@ -66,9 +66,21 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-06T02:31:11Z",
+        "reportPulledAt": "2026-12-06T20:24:25Z",
         "source": "espn",
-        "away": [],
+        "away": [
+          {
+            "player": "Pelle Larsson",
+            "team": "MIA",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Ankle Sprain",
+            "matched": true,
+            "expMin": 25.3,
+            "value": 1.26,
+            "impactPts": 0.27
+          }
+        ],
         "home": [
           {
             "player": "Tyrese Haliburton",
@@ -93,6 +105,17 @@
             "impactPts": 0.89
           },
           {
+            "player": "T.J. McConnell",
+            "team": "IND",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Hamstring",
+            "matched": true,
+            "expMin": 13.8,
+            "value": 3.7,
+            "impactPts": 0.8
+          },
+          {
             "player": "Ben Sheppard",
             "team": "IND",
             "status": "out",
@@ -108,7 +131,7 @@
     },
     {
       "gameId": "20261207-CHA-TOR",
-      "generatedAt": "2026-12-06T11:45:05Z",
+      "generatedAt": "2026-12-06T20:24:25Z",
       "ratingsAsOf": "2026-12-06T11:45:05Z",
       "modelVersion": "v2.0",
       "awayPts": 100.9,
@@ -171,7 +194,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-06T02:31:11Z",
+        "reportPulledAt": "2026-12-06T20:24:25Z",
         "source": "espn",
         "away": [
           {
@@ -219,13 +242,24 @@
             "expMin": 34.5,
             "value": 5.64,
             "impactPts": 2.42
+          },
+          {
+            "player": "Trayce Jackson-Davis",
+            "team": "TOR",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Ankle Sprain",
+            "matched": true,
+            "expMin": 7.0,
+            "value": 1.0,
+            "impactPts": 0.0
           }
         ]
       }
     },
     {
       "gameId": "20261207-BKN-CHI",
-      "generatedAt": "2026-12-06T11:45:05Z",
+      "generatedAt": "2026-12-06T20:24:25Z",
       "ratingsAsOf": "2026-12-06T11:45:05Z",
       "modelVersion": "v2.0",
       "awayPts": 113.8,
@@ -286,7 +320,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-06T02:31:11Z",
+        "reportPulledAt": "2026-12-06T20:24:25Z",
         "source": "espn",
         "away": [
           {
@@ -340,18 +374,18 @@
     },
     {
       "gameId": "20261207-GSW-NOP",
-      "generatedAt": "2026-12-06T11:45:05Z",
+      "generatedAt": "2026-12-06T20:24:25Z",
       "ratingsAsOf": "2026-12-06T11:45:05Z",
       "modelVersion": "v2.0",
       "awayPts": 103.0,
-      "homePts": 112.0,
-      "margin": 8.97,
-      "spreadHome": -9.0,
-      "total": 214.9,
+      "homePts": 111.4,
+      "margin": 8.44,
+      "spreadHome": -8.4,
+      "total": 214.4,
       "pace": 102.1,
-      "homeWinProb": 0.7386,
-      "fairMlHome": -282,
-      "fairMlAway": 282,
+      "homeWinProb": 0.7261,
+      "fairMlHome": -265,
+      "fairMlAway": 265,
       "contributions": [
         {
           "key": "offense",
@@ -375,7 +409,7 @@
         },
         {
           "key": "injuries",
-          "pts": 12.35
+          "pts": 11.82
         }
       ],
       "sample": {
@@ -403,7 +437,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-06T02:31:11Z",
+        "reportPulledAt": "2026-12-06T20:24:25Z",
         "source": "espn",
         "away": [
           {
@@ -451,7 +485,52 @@
             "impactPts": 0.82
           }
         ],
-        "home": []
+        "home": [
+          {
+            "player": "Jalen Green",
+            "team": "NOP",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Illness",
+            "matched": true,
+            "expMin": 25.9,
+            "value": 1.64,
+            "impactPts": 0.35
+          },
+          {
+            "player": "Bennedict Mathurin",
+            "team": "NOP",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Foot",
+            "matched": true,
+            "expMin": 16.0,
+            "value": 0.84,
+            "impactPts": 0.18
+          },
+          {
+            "player": "Herbert Jones",
+            "team": "NOP",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Knee Tendinitis",
+            "matched": true,
+            "expMin": 27.8,
+            "value": 0.0,
+            "impactPts": 0.0
+          },
+          {
+            "player": "Julian Reese",
+            "team": "NOP",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Knee",
+            "matched": true,
+            "expMin": 6.7,
+            "value": 0.4,
+            "impactPts": 0.0
+          }
+        ]
       }
     }
   ]
