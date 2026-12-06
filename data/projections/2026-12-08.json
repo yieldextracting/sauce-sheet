@@ -1,0 +1,269 @@
+{
+  "etDate": "2026-12-08",
+  "games": [
+    {
+      "gameId": "20261208-BOS-ATL",
+      "generatedAt": "2026-12-06T11:45:05Z",
+      "ratingsAsOf": "2026-12-06T11:45:05Z",
+      "modelVersion": "v2.0",
+      "awayPts": 109.9,
+      "homePts": 104.9,
+      "margin": -4.93,
+      "spreadHome": 4.9,
+      "total": 214.8,
+      "pace": 100.9,
+      "homeWinProb": 0.3628,
+      "fairMlHome": 176,
+      "fairMlAway": -176,
+      "contributions": [
+        {
+          "key": "offense",
+          "pts": -2.81
+        },
+        {
+          "key": "defense",
+          "pts": -2.26
+        },
+        {
+          "key": "pace",
+          "pts": 0.0
+        },
+        {
+          "key": "home",
+          "pts": 1.74
+        },
+        {
+          "key": "rest_travel",
+          "pts": 0.17
+        },
+        {
+          "key": "injuries",
+          "pts": -1.77
+        }
+      ],
+      "sample": {
+        "awayGP": 23,
+        "homeGP": 22,
+        "priorWeight": 0.3077
+      },
+      "flags": [],
+      "spots": {
+        "away": {
+          "restDays": 2,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 960.9,
+          "atAltitude": false
+        },
+        "home": {
+          "restDays": 3,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 0.0,
+          "atAltitude": false
+        }
+      },
+      "availability": {
+        "reportPulledAt": "2026-12-06T02:31:11Z",
+        "source": "espn",
+        "away": [],
+        "home": [
+          {
+            "player": "CJ McCollum",
+            "team": "ATL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Calf Strain",
+            "matched": true,
+            "expMin": 27.2,
+            "value": 3.86,
+            "impactPts": 1.66
+          },
+          {
+            "player": "Mouhamed Gueye",
+            "team": "ATL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Foot Fracture",
+            "matched": true,
+            "expMin": 15.3,
+            "value": 0.26,
+            "impactPts": 0.11
+          },
+          {
+            "player": "Asa Newell",
+            "team": "ATL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Toe",
+            "matched": true,
+            "expMin": 7.7,
+            "value": 0.52,
+            "impactPts": 0.0
+          },
+          {
+            "player": "Henri Veesaar",
+            "team": "ATL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee",
+            "matched": true,
+            "expMin": 0.0,
+            "value": 0.0,
+            "impactPts": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "gameId": "20261208-SAS-MEM",
+      "generatedAt": "2026-12-06T11:45:05Z",
+      "ratingsAsOf": "2026-12-06T11:45:05Z",
+      "modelVersion": "v2.0",
+      "awayPts": 113.0,
+      "homePts": 106.6,
+      "margin": -6.4,
+      "spreadHome": 6.4,
+      "total": 219.6,
+      "pace": 100.8,
+      "homeWinProb": 0.3243,
+      "fairMlHome": 208,
+      "fairMlAway": -208,
+      "contributions": [
+        {
+          "key": "offense",
+          "pts": -2.55
+        },
+        {
+          "key": "defense",
+          "pts": -2.59
+        },
+        {
+          "key": "pace",
+          "pts": 0.01
+        },
+        {
+          "key": "home",
+          "pts": 1.74
+        },
+        {
+          "key": "rest_travel",
+          "pts": -0.26
+        },
+        {
+          "key": "injuries",
+          "pts": -2.74
+        }
+      ],
+      "sample": {
+        "awayGP": 24,
+        "homeGP": 24,
+        "priorWeight": 0.2941
+      },
+      "flags": [
+        "long_travel_home"
+      ],
+      "spots": {
+        "away": {
+          "restDays": 3,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 675.4,
+          "atAltitude": false
+        },
+        "home": {
+          "restDays": 2,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 2970.3,
+          "atAltitude": false
+        }
+      },
+      "availability": {
+        "reportPulledAt": "2026-12-06T02:31:11Z",
+        "source": "espn",
+        "away": [
+          {
+            "player": "Tobias Harris",
+            "team": "SAS",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Calf Strain",
+            "matched": true,
+            "expMin": 27.8,
+            "value": 3.07,
+            "impactPts": 1.32
+          },
+          {
+            "player": "Jayden Quaintance",
+            "team": "SAS",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee Surgery",
+            "matched": true,
+            "expMin": 0.0,
+            "value": 0.0,
+            "impactPts": 0.0
+          }
+        ],
+        "home": [
+          {
+            "player": "Cameron Boozer",
+            "team": "MEM",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Ankle Sprain",
+            "matched": true,
+            "expMin": 26.4,
+            "value": 3.85,
+            "impactPts": 1.65
+          },
+          {
+            "player": "Jerami Grant",
+            "team": "MEM",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Calf Not Specified",
+            "matched": true,
+            "expMin": 21.4,
+            "value": 2.2,
+            "impactPts": 0.95
+          },
+          {
+            "player": "Scotty Pippen Jr.",
+            "team": "MEM",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Back Soreness",
+            "matched": true,
+            "expMin": 18.5,
+            "value": 2.0,
+            "impactPts": 0.86
+          },
+          {
+            "player": "GG Jackson",
+            "team": "MEM",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Foot Surgery",
+            "matched": true,
+            "expMin": 14.3,
+            "value": 1.39,
+            "impactPts": 0.6
+          },
+          {
+            "player": "Richie Saunders",
+            "team": "MEM",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee Surgery",
+            "matched": true,
+            "expMin": 0.0,
+            "value": 0.0,
+            "impactPts": 0.0
+          }
+        ]
+      }
+    }
+  ]
+}
