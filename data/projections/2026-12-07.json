@@ -3,18 +3,18 @@
   "games": [
     {
       "gameId": "20261207-MIA-IND",
-      "generatedAt": "2026-12-06T22:04:57Z",
+      "generatedAt": "2026-12-06T22:15:00Z",
       "ratingsAsOf": "2026-12-06T11:45:05Z",
       "modelVersion": "v2.0",
       "awayPts": 116.3,
-      "homePts": 113.3,
-      "margin": -2.93,
-      "spreadHome": 2.9,
-      "total": 229.6,
+      "homePts": 115.2,
+      "margin": -1.03,
+      "spreadHome": 1.0,
+      "total": 231.5,
       "pace": 105.3,
-      "homeWinProb": 0.4173,
-      "fairMlHome": 140,
-      "fairMlAway": -140,
+      "homeWinProb": 0.4707,
+      "fairMlHome": 112,
+      "fairMlAway": -112,
       "contributions": [
         {
           "key": "offense",
@@ -38,7 +38,7 @@
         },
         {
           "key": "injuries",
-          "pts": 0.98
+          "pts": 2.88
         }
       ],
       "sample": {
@@ -66,7 +66,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-06T22:04:57Z",
+        "reportPulledAt": "2026-12-06T22:15:00Z",
         "source": "espn",
         "away": [
           {
@@ -94,17 +94,6 @@
         ],
         "home": [
           {
-            "player": "Tyrese Haliburton",
-            "team": "IND",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Hamstring",
-            "matched": true,
-            "expMin": 14.3,
-            "value": 2.56,
-            "impactPts": 1.1
-          },
-          {
             "player": "Quenton Jackson",
             "team": "IND",
             "status": "out",
@@ -116,15 +105,15 @@
             "impactPts": 0.89
           },
           {
-            "player": "T.J. McConnell",
+            "player": "Johnny Furphy",
             "team": "IND",
-            "status": "questionable",
-            "pPlay": 0.5,
-            "reason": "Hamstring",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee",
             "matched": true,
-            "expMin": 13.8,
-            "value": 3.7,
-            "impactPts": 0.8
+            "expMin": 18.3,
+            "value": 0.0,
+            "impactPts": 0.0
           },
           {
             "player": "Ben Sheppard",
@@ -142,7 +131,7 @@
     },
     {
       "gameId": "20261207-CHA-TOR",
-      "generatedAt": "2026-12-06T22:04:57Z",
+      "generatedAt": "2026-12-06T22:15:00Z",
       "ratingsAsOf": "2026-12-06T11:45:05Z",
       "modelVersion": "v2.0",
       "awayPts": 100.9,
@@ -205,7 +194,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-06T22:04:57Z",
+        "reportPulledAt": "2026-12-06T22:15:00Z",
         "source": "espn",
         "away": [
           {
@@ -270,7 +259,7 @@
     },
     {
       "gameId": "20261207-BKN-CHI",
-      "generatedAt": "2026-12-06T22:04:57Z",
+      "generatedAt": "2026-12-06T22:15:00Z",
       "ratingsAsOf": "2026-12-06T11:45:05Z",
       "modelVersion": "v2.0",
       "awayPts": 113.8,
@@ -331,7 +320,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-06T22:04:57Z",
+        "reportPulledAt": "2026-12-06T22:15:00Z",
         "source": "espn",
         "away": [
           {
@@ -396,7 +385,7 @@
     },
     {
       "gameId": "20261207-GSW-NOP",
-      "generatedAt": "2026-12-06T22:04:57Z",
+      "generatedAt": "2026-12-06T22:15:00Z",
       "ratingsAsOf": "2026-12-06T11:45:05Z",
       "modelVersion": "v2.0",
       "awayPts": 103.0,
@@ -459,7 +448,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-06T22:04:57Z",
+        "reportPulledAt": "2026-12-06T22:15:00Z",
         "source": "espn",
         "away": [
           {
