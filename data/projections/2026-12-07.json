@@ -3,18 +3,18 @@
   "games": [
     {
       "gameId": "20261207-MIA-IND",
-      "generatedAt": "2026-12-06T20:44:31Z",
+      "generatedAt": "2026-12-06T21:04:37Z",
       "ratingsAsOf": "2026-12-06T11:45:05Z",
       "modelVersion": "v2.0",
-      "awayPts": 119.8,
+      "awayPts": 116.3,
       "homePts": 113.3,
-      "margin": -6.43,
-      "spreadHome": 6.4,
-      "total": 233.1,
+      "margin": -2.93,
+      "spreadHome": 2.9,
+      "total": 229.6,
       "pace": 105.3,
-      "homeWinProb": 0.3234,
-      "fairMlHome": 209,
-      "fairMlAway": -209,
+      "homeWinProb": 0.4173,
+      "fairMlHome": 140,
+      "fairMlAway": -140,
       "contributions": [
         {
           "key": "offense",
@@ -38,7 +38,7 @@
         },
         {
           "key": "injuries",
-          "pts": -2.52
+          "pts": 0.98
         }
       ],
       "sample": {
@@ -66,9 +66,20 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-06T20:44:31Z",
+        "reportPulledAt": "2026-12-06T21:04:37Z",
         "source": "espn",
         "away": [
+          {
+            "player": "Giannis Antetokounmpo",
+            "team": "MIA",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Toe Soreness",
+            "matched": true,
+            "expMin": 32.3,
+            "value": 16.3,
+            "impactPts": 3.5
+          },
           {
             "player": "Pelle Larsson",
             "team": "MIA",
@@ -131,7 +142,7 @@
     },
     {
       "gameId": "20261207-CHA-TOR",
-      "generatedAt": "2026-12-06T20:44:31Z",
+      "generatedAt": "2026-12-06T21:04:37Z",
       "ratingsAsOf": "2026-12-06T11:45:05Z",
       "modelVersion": "v2.0",
       "awayPts": 100.9,
@@ -194,7 +205,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-06T20:44:31Z",
+        "reportPulledAt": "2026-12-06T21:04:37Z",
         "source": "espn",
         "away": [
           {
@@ -259,7 +270,7 @@
     },
     {
       "gameId": "20261207-BKN-CHI",
-      "generatedAt": "2026-12-06T20:44:31Z",
+      "generatedAt": "2026-12-06T21:04:37Z",
       "ratingsAsOf": "2026-12-06T11:45:05Z",
       "modelVersion": "v2.0",
       "awayPts": 113.8,
@@ -320,7 +331,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-06T20:44:31Z",
+        "reportPulledAt": "2026-12-06T21:04:37Z",
         "source": "espn",
         "away": [
           {
@@ -385,7 +396,7 @@
     },
     {
       "gameId": "20261207-GSW-NOP",
-      "generatedAt": "2026-12-06T20:44:31Z",
+      "generatedAt": "2026-12-06T21:04:37Z",
       "ratingsAsOf": "2026-12-06T11:45:05Z",
       "modelVersion": "v2.0",
       "awayPts": 103.0,
@@ -448,7 +459,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-06T20:44:31Z",
+        "reportPulledAt": "2026-12-06T21:04:37Z",
         "source": "espn",
         "away": [
           {
