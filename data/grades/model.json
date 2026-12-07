@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T02:44:19Z",
+  "generatedAt": "2026-12-07T04:24:35Z",
   "grades": [
     {
       "source": "model",
@@ -5787,14 +5787,14 @@
       "line": -14.5,
       "price": -110,
       "units": 1.0,
-      "result": "pending",
-      "profitU": 0.0,
+      "result": "loss",
+      "profitU": -1.0,
       "edge": 2.8,
       "closingLine": -14.5,
       "clvPts": 0.0,
       "clvProb": null,
       "closeMinutesBeforeTip": 34,
-      "finalScore": null
+      "finalScore": "102-115"
     },
     {
       "source": "model",
@@ -5819,27 +5819,27 @@
   "summary": {
     "all": {
       "w": 150,
-      "l": 155,
+      "l": 156,
       "p": 0,
-      "pending": 1,
-      "units": -18.635,
-      "risked": 305.0,
-      "roi": -0.0611,
+      "pending": 0,
+      "units": -19.635,
+      "risked": 306.0,
+      "roi": -0.0642,
       "clvPtsAvg": 0.098,
-      "beatClosePct": 0.3082,
-      "clvN": 305
+      "beatClosePct": 0.3072,
+      "clvN": 306
     },
     "edge1.5": {
       "w": 105,
-      "l": 96,
+      "l": 97,
       "p": 0,
-      "pending": 1,
-      "units": -0.544,
-      "risked": 201.0,
-      "roi": -0.0027,
-      "clvPtsAvg": 0.229,
-      "beatClosePct": 0.3433,
-      "clvN": 201
+      "pending": 0,
+      "units": -1.544,
+      "risked": 202.0,
+      "roi": -0.0076,
+      "clvPtsAvg": 0.228,
+      "beatClosePct": 0.3416,
+      "clvN": 202
     },
     "edge3": {
       "w": 65,
