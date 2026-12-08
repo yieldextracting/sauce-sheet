@@ -1,0 +1,259 @@
+{
+  "etDate": "2026-12-15",
+  "games": [
+    {
+      "gameId": "20261215-SAS-CLE",
+      "generatedAt": "2026-12-08T11:50:38Z",
+      "ratingsAsOf": "2026-12-08T11:50:38Z",
+      "modelVersion": "v2.0",
+      "awayPts": 117.7,
+      "homePts": 109.0,
+      "margin": -8.67,
+      "spreadHome": 8.7,
+      "total": 226.7,
+      "pace": 101.4,
+      "homeWinProb": 0.2685,
+      "fairMlHome": 272,
+      "fairMlAway": -272,
+      "contributions": [
+        {
+          "key": "offense",
+          "pts": -1.99
+        },
+        {
+          "key": "defense",
+          "pts": -6.83
+        },
+        {
+          "key": "pace",
+          "pts": -0.03
+        },
+        {
+          "key": "home",
+          "pts": 1.74
+        },
+        {
+          "key": "rest_travel",
+          "pts": 0.24
+        },
+        {
+          "key": "injuries",
+          "pts": -1.8
+        }
+      ],
+      "sample": {
+        "awayGP": 24,
+        "homeGP": 23,
+        "priorWeight": 0.2985
+      },
+      "flags": [
+        "long_travel_away"
+      ],
+      "spots": {
+        "away": {
+          "restDays": 1,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 2022.6,
+          "atAltitude": false
+        },
+        "home": {
+          "restDays": 2,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 0.0,
+          "atAltitude": false
+        }
+      },
+      "availability": {
+        "reportPulledAt": "2026-12-08T00:46:36Z",
+        "source": "espn",
+        "away": [
+          {
+            "player": "Tobias Harris",
+            "team": "SAS",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Calf Strain",
+            "matched": true,
+            "expMin": 27.8,
+            "value": 3.07,
+            "impactPts": 1.32
+          },
+          {
+            "player": "Jayden Quaintance",
+            "team": "SAS",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee Surgery",
+            "matched": true,
+            "expMin": 0.0,
+            "value": 0.0,
+            "impactPts": 0.0
+          }
+        ],
+        "home": [
+          {
+            "player": "Evan Mobley",
+            "team": "CLE",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Toe Sprain",
+            "matched": true,
+            "expMin": 31.5,
+            "value": 6.77,
+            "impactPts": 2.91
+          },
+          {
+            "player": "Nae'Qwan Tomlin",
+            "team": "CLE",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Back",
+            "matched": true,
+            "expMin": 13.7,
+            "value": 0.5,
+            "impactPts": 0.21
+          },
+          {
+            "player": "Norchad Omier",
+            "team": "CLE",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Foot Surgery",
+            "matched": true,
+            "expMin": 6.2,
+            "value": 0.68,
+            "impactPts": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "gameId": "20261215-DEN-POR",
+      "generatedAt": "2026-12-08T11:50:38Z",
+      "ratingsAsOf": "2026-12-08T11:50:38Z",
+      "modelVersion": "v2.0",
+      "awayPts": 109.6,
+      "homePts": 114.3,
+      "margin": 4.66,
+      "spreadHome": -4.7,
+      "total": 223.9,
+      "pace": 101.2,
+      "homeWinProb": 0.63,
+      "fairMlHome": -170,
+      "fairMlAway": 170,
+      "contributions": [
+        {
+          "key": "offense",
+          "pts": -0.58
+        },
+        {
+          "key": "defense",
+          "pts": 6.66
+        },
+        {
+          "key": "pace",
+          "pts": 0.02
+        },
+        {
+          "key": "home",
+          "pts": 1.74
+        },
+        {
+          "key": "rest_travel",
+          "pts": 0.06
+        },
+        {
+          "key": "injuries",
+          "pts": -3.24
+        }
+      ],
+      "sample": {
+        "awayGP": 21,
+        "homeGP": 23,
+        "priorWeight": 0.3128
+      },
+      "flags": [],
+      "spots": {
+        "away": {
+          "restDays": 2,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 1021.6,
+          "atAltitude": false
+        },
+        "home": {
+          "restDays": 2,
+          "b2b": false,
+          "threeInFour": false,
+          "travelKm": 0.0,
+          "atAltitude": false
+        }
+      },
+      "availability": {
+        "reportPulledAt": "2026-12-08T00:46:36Z",
+        "source": "espn",
+        "away": [
+          {
+            "player": "Spencer Jones",
+            "team": "DEN",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Thumb Sprain",
+            "matched": true,
+            "expMin": 18.5,
+            "value": 0.0,
+            "impactPts": 0.0
+          }
+        ],
+        "home": [
+          {
+            "player": "Shaedon Sharpe",
+            "team": "POR",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee Surgery",
+            "matched": true,
+            "expMin": 29.4,
+            "value": 4.47,
+            "impactPts": 1.92
+          },
+          {
+            "player": "Damian Lillard",
+            "team": "POR",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Calf Soreness",
+            "matched": true,
+            "expMin": 18.6,
+            "value": 3.07,
+            "impactPts": 1.32
+          },
+          {
+            "player": "Yang Hansen",
+            "team": "POR",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Ankle Sprain",
+            "matched": true,
+            "expMin": 4.9,
+            "value": 0.0,
+            "impactPts": 0.0
+          },
+          {
+            "player": "Vit Krejci",
+            "team": "POR",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Ankle",
+            "matched": true,
+            "expMin": 14.5,
+            "value": 0.0,
+            "impactPts": 0.0
+          }
+        ]
+      }
+    }
+  ]
+}
