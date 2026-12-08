@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261208-BOS-ATL",
-      "generatedAt": "2026-12-08T11:50:38Z",
+      "generatedAt": "2026-12-08T23:30:06Z",
       "ratingsAsOf": "2026-12-08T11:50:38Z",
       "modelVersion": "v2.0",
       "awayPts": 109.8,
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-08T00:46:36Z",
+        "reportPulledAt": "2026-12-08T23:30:06Z",
         "source": "espn",
         "away": [],
         "home": [
@@ -128,18 +128,18 @@
     },
     {
       "gameId": "20261208-SAS-MEM",
-      "generatedAt": "2026-12-08T11:50:38Z",
+      "generatedAt": "2026-12-08T23:30:06Z",
       "ratingsAsOf": "2026-12-08T11:50:38Z",
       "modelVersion": "v2.0",
-      "awayPts": 113.0,
-      "homePts": 103.8,
-      "margin": -9.16,
-      "spreadHome": 9.2,
-      "total": 216.8,
+      "awayPts": 112.3,
+      "homePts": 101.9,
+      "margin": -10.4,
+      "spreadHome": 10.4,
+      "total": 214.3,
       "pace": 100.8,
-      "homeWinProb": 0.2572,
-      "fairMlHome": 289,
-      "fairMlAway": -289,
+      "homeWinProb": 0.2295,
+      "fairMlHome": 336,
+      "fairMlAway": -336,
       "contributions": [
         {
           "key": "offense",
@@ -163,7 +163,7 @@
         },
         {
           "key": "injuries",
-          "pts": -5.56
+          "pts": -6.8
         }
       ],
       "sample": {
@@ -191,7 +191,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-08T00:46:36Z",
+        "reportPulledAt": "2026-12-08T23:30:06Z",
         "source": "espn",
         "away": [
           {
@@ -204,6 +204,17 @@
             "expMin": 27.8,
             "value": 3.07,
             "impactPts": 1.32
+          },
+          {
+            "player": "Luke Kornet",
+            "team": "SAS",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Personal",
+            "matched": true,
+            "expMin": 15.2,
+            "value": 1.49,
+            "impactPts": 0.64
           },
           {
             "player": "Jayden Quaintance",
@@ -221,13 +232,13 @@
           {
             "player": "Ty Jerome",
             "team": "MEM",
-            "status": "questionable",
-            "pPlay": 0.5,
-            "reason": "Hamstring",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Hamstring Strain",
             "matched": true,
             "expMin": 27.7,
             "value": 8.77,
-            "impactPts": 1.88
+            "impactPts": 3.76
           },
           {
             "player": "Cameron Boozer",
