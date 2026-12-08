@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261214-BKN-DET",
-      "generatedAt": "2026-12-07T11:28:11Z",
+      "generatedAt": "2026-12-08T00:46:36Z",
       "ratingsAsOf": "2026-12-07T11:28:11Z",
       "modelVersion": "v2.0",
       "awayPts": 100.9,
@@ -67,7 +67,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-07T00:05:34Z",
+        "reportPulledAt": "2026-12-08T00:46:36Z",
         "source": "espn",
         "away": [
           {
@@ -132,7 +132,7 @@
     },
     {
       "gameId": "20261214-PHI-ORL",
-      "generatedAt": "2026-12-07T11:28:11Z",
+      "generatedAt": "2026-12-08T00:46:36Z",
       "ratingsAsOf": "2026-12-07T11:28:11Z",
       "modelVersion": "v2.0",
       "awayPts": 106.7,
@@ -193,7 +193,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-07T00:05:34Z",
+        "reportPulledAt": "2026-12-08T00:46:36Z",
         "source": "espn",
         "away": [
           {
@@ -212,7 +212,7 @@
             "team": "PHI",
             "status": "out",
             "pPlay": 0.0,
-            "reason": "Hamstring",
+            "reason": "Illness",
             "matched": true,
             "expMin": 23.8,
             "value": 0.0,
@@ -280,7 +280,7 @@
     },
     {
       "gameId": "20261214-TOR-CHA",
-      "generatedAt": "2026-12-07T11:28:11Z",
+      "generatedAt": "2026-12-08T00:46:36Z",
       "ratingsAsOf": "2026-12-07T11:28:11Z",
       "modelVersion": "v2.0",
       "awayPts": 101.0,
@@ -344,7 +344,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-07T00:05:34Z",
+        "reportPulledAt": "2026-12-08T00:46:36Z",
         "source": "espn",
         "away": [
           {
@@ -363,7 +363,7 @@
             "team": "TOR",
             "status": "out",
             "pPlay": 0.0,
-            "reason": "Hamstring Strain",
+            "reason": "Hamstring",
             "matched": true,
             "expMin": 34.5,
             "value": 5.64,
@@ -398,18 +398,18 @@
     },
     {
       "gameId": "20261214-WAS-BOS",
-      "generatedAt": "2026-12-07T11:28:11Z",
+      "generatedAt": "2026-12-08T00:46:36Z",
       "ratingsAsOf": "2026-12-07T11:28:11Z",
       "modelVersion": "v2.0",
-      "awayPts": 98.9,
+      "awayPts": 99.5,
       "homePts": 115.8,
-      "margin": 16.88,
-      "spreadHome": -16.9,
-      "total": 214.8,
+      "margin": 16.37,
+      "spreadHome": -16.4,
+      "total": 215.3,
       "pace": 98.7,
-      "homeWinProb": 0.8854,
-      "fairMlHome": -772,
-      "fairMlAway": 772,
+      "homeWinProb": 0.8782,
+      "fairMlHome": -721,
+      "fairMlAway": 721,
       "contributions": [
         {
           "key": "offense",
@@ -433,7 +433,7 @@
         },
         {
           "key": "injuries",
-          "pts": 3.02
+          "pts": 2.51
         }
       ],
       "sample": {
@@ -461,7 +461,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-07T00:05:34Z",
+        "reportPulledAt": "2026-12-08T00:46:36Z",
         "source": "espn",
         "away": [
           {
@@ -487,17 +487,6 @@
             "impactPts": 1.11
           },
           {
-            "player": "Deandre Ayton",
-            "team": "WAS",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Illness",
-            "matched": true,
-            "expMin": 11.7,
-            "value": 1.18,
-            "impactPts": 0.51
-          },
-          {
             "player": "Jamir Watkins",
             "team": "WAS",
             "status": "out",
@@ -514,18 +503,18 @@
     },
     {
       "gameId": "20261214-GSW-MEM",
-      "generatedAt": "2026-12-07T11:28:11Z",
+      "generatedAt": "2026-12-08T00:46:36Z",
       "ratingsAsOf": "2026-12-07T11:28:11Z",
       "modelVersion": "v2.0",
-      "awayPts": 96.1,
+      "awayPts": 100.4,
       "homePts": 109.6,
-      "margin": 13.46,
-      "spreadHome": -13.5,
-      "total": 205.7,
+      "margin": 9.15,
+      "spreadHome": -9.2,
+      "total": 210.0,
       "pace": 100.5,
-      "homeWinProb": 0.8311,
-      "fairMlHome": -492,
-      "fairMlAway": 492,
+      "homeWinProb": 0.7427,
+      "fairMlHome": -289,
+      "fairMlAway": 289,
       "contributions": [
         {
           "key": "offense",
@@ -549,7 +538,7 @@
         },
         {
           "key": "injuries",
-          "pts": 8.29
+          "pts": 3.98
         }
       ],
       "sample": {
@@ -575,20 +564,9 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-07T00:05:34Z",
+        "reportPulledAt": "2026-12-08T00:46:36Z",
         "source": "espn",
         "away": [
-          {
-            "player": "Stephen Curry",
-            "team": "GSW",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Abdomen",
-            "matched": true,
-            "expMin": 26.5,
-            "value": 11.35,
-            "impactPts": 4.87
-          },
           {
             "player": "Jimmy Butler III",
             "team": "GSW",
@@ -621,6 +599,17 @@
             "expMin": 25.7,
             "value": 1.9,
             "impactPts": 0.82
+          },
+          {
+            "player": "Gary Payton II",
+            "team": "GSW",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee",
+            "matched": true,
+            "expMin": 14.1,
+            "value": 1.32,
+            "impactPts": 0.56
           }
         ],
         "home": [
@@ -640,7 +629,7 @@
             "team": "MEM",
             "status": "out",
             "pPlay": 0.0,
-            "reason": "Calf Not Specified",
+            "reason": "Calf Strain",
             "matched": true,
             "expMin": 21.4,
             "value": 2.2,
@@ -684,18 +673,18 @@
     },
     {
       "gameId": "20261214-MIA-CHI",
-      "generatedAt": "2026-12-07T11:28:11Z",
+      "generatedAt": "2026-12-08T00:46:36Z",
       "ratingsAsOf": "2026-12-07T11:28:11Z",
       "modelVersion": "v2.0",
-      "awayPts": 125.7,
-      "homePts": 115.5,
-      "margin": -10.19,
-      "spreadHome": 10.2,
-      "total": 241.1,
+      "awayPts": 118.7,
+      "homePts": 113.7,
+      "margin": -5.0,
+      "spreadHome": 5.0,
+      "total": 232.3,
       "pace": 107.4,
-      "homeWinProb": 0.234,
-      "fairMlHome": 327,
-      "fairMlAway": -327,
+      "homeWinProb": 0.3609,
+      "fairMlHome": 177,
+      "fairMlAway": -177,
       "contributions": [
         {
           "key": "offense",
@@ -719,7 +708,7 @@
         },
         {
           "key": "injuries",
-          "pts": -3.56
+          "pts": 1.63
         }
       ],
       "sample": {
@@ -748,9 +737,21 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-07T00:05:34Z",
+        "reportPulledAt": "2026-12-08T00:46:36Z",
         "source": "espn",
-        "away": [],
+        "away": [
+          {
+            "player": "Giannis Antetokounmpo",
+            "team": "MIA",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Toe Soreness",
+            "matched": true,
+            "expMin": 32.3,
+            "value": 16.3,
+            "impactPts": 7.0
+          }
+        ],
         "home": [
           {
             "player": "Norman Powell",
@@ -762,6 +763,17 @@
             "expMin": 29.8,
             "value": 5.85,
             "impactPts": 2.51
+          },
+          {
+            "player": "Josh Giddey",
+            "team": "CHI",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Hamstring",
+            "matched": true,
+            "expMin": 29.2,
+            "value": 4.22,
+            "impactPts": 1.81
           },
           {
             "player": "Caleb Wilson",
@@ -779,7 +791,7 @@
     },
     {
       "gameId": "20261214-MIL-DAL",
-      "generatedAt": "2026-12-07T11:28:11Z",
+      "generatedAt": "2026-12-08T00:46:36Z",
       "ratingsAsOf": "2026-12-07T11:28:11Z",
       "modelVersion": "v2.0",
       "awayPts": 110.1,
@@ -840,7 +852,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-07T00:05:34Z",
+        "reportPulledAt": "2026-12-08T00:46:36Z",
         "source": "espn",
         "away": [
           {
@@ -905,18 +917,18 @@
     },
     {
       "gameId": "20261214-NYK-HOU",
-      "generatedAt": "2026-12-07T11:28:11Z",
+      "generatedAt": "2026-12-08T00:46:36Z",
       "ratingsAsOf": "2026-12-07T11:28:11Z",
       "modelVersion": "v2.0",
-      "awayPts": 104.2,
+      "awayPts": 105.6,
       "homePts": 109.9,
-      "margin": 5.68,
-      "spreadHome": -5.7,
-      "total": 214.1,
+      "margin": 4.3,
+      "spreadHome": -4.3,
+      "total": 215.5,
       "pace": 96.0,
-      "homeWinProb": 0.6571,
-      "fairMlHome": -192,
-      "fairMlAway": 192,
+      "homeWinProb": 0.6203,
+      "fairMlHome": -163,
+      "fairMlAway": 163,
       "contributions": [
         {
           "key": "offense",
@@ -940,7 +952,7 @@
         },
         {
           "key": "injuries",
-          "pts": 1.49
+          "pts": 0.11
         }
       ],
       "sample": {
@@ -970,20 +982,9 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-07T00:05:34Z",
+        "reportPulledAt": "2026-12-08T00:46:36Z",
         "source": "espn",
         "away": [
-          {
-            "player": "OG Anunoby",
-            "team": "NYK",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Hamstring Soreness",
-            "matched": true,
-            "expMin": 34.7,
-            "value": 3.22,
-            "impactPts": 1.38
-          },
           {
             "player": "Jordan Clarkson",
             "team": "NYK",
@@ -1001,7 +1002,7 @@
     },
     {
       "gameId": "20261214-ATL-PHX",
-      "generatedAt": "2026-12-07T11:28:11Z",
+      "generatedAt": "2026-12-08T00:46:36Z",
       "ratingsAsOf": "2026-12-07T11:28:11Z",
       "modelVersion": "v2.0",
       "awayPts": 111.3,
@@ -1064,7 +1065,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-07T00:05:34Z",
+        "reportPulledAt": "2026-12-08T00:46:36Z",
         "source": "espn",
         "away": [
           {
@@ -1088,6 +1089,17 @@
             "expMin": 15.3,
             "value": 0.26,
             "impactPts": 0.11
+          },
+          {
+            "player": "Luguentz Dort",
+            "team": "ATL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Shoulder Sprain",
+            "matched": true,
+            "expMin": 23.5,
+            "value": 0.0,
+            "impactPts": 0.0
           },
           {
             "player": "Asa Newell",
@@ -1140,18 +1152,18 @@
     },
     {
       "gameId": "20261214-MIN-UTA",
-      "generatedAt": "2026-12-07T11:28:11Z",
+      "generatedAt": "2026-12-08T00:46:36Z",
       "ratingsAsOf": "2026-12-07T11:28:11Z",
       "modelVersion": "v2.0",
-      "awayPts": 105.5,
+      "awayPts": 107.1,
       "homePts": 103.0,
-      "margin": -2.51,
-      "spreadHome": 2.5,
-      "total": 208.4,
+      "margin": -4.12,
+      "spreadHome": 4.1,
+      "total": 210.0,
       "pace": 103.1,
-      "homeWinProb": 0.4291,
-      "fairMlHome": 133,
-      "fairMlAway": -133,
+      "homeWinProb": 0.3846,
+      "fairMlHome": 160,
+      "fairMlAway": -160,
       "contributions": [
         {
           "key": "offense",
@@ -1175,7 +1187,7 @@
         },
         {
           "key": "injuries",
-          "pts": 4.19
+          "pts": 2.58
         }
       ],
       "sample": {
@@ -1203,7 +1215,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-07T00:05:34Z",
+        "reportPulledAt": "2026-12-08T00:46:36Z",
         "source": "espn",
         "away": [
           {
@@ -1227,17 +1239,6 @@
             "expMin": 29.5,
             "value": 5.2,
             "impactPts": 2.23
-          },
-          {
-            "player": "Jaden McDaniels",
-            "team": "MIN",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Illness",
-            "matched": true,
-            "expMin": 29.1,
-            "value": 3.75,
-            "impactPts": 1.61
           },
           {
             "player": "Donte DiVincenzo",
@@ -1312,18 +1313,18 @@
     },
     {
       "gameId": "20261214-NOP-LAL",
-      "generatedAt": "2026-12-07T11:28:11Z",
+      "generatedAt": "2026-12-08T00:46:36Z",
       "ratingsAsOf": "2026-12-07T11:28:11Z",
       "modelVersion": "v2.0",
-      "awayPts": 109.5,
+      "awayPts": 108.9,
       "homePts": 123.3,
-      "margin": 13.8,
-      "spreadHome": -13.8,
-      "total": 232.9,
+      "margin": 14.4,
+      "spreadHome": -14.4,
+      "total": 232.3,
       "pace": 102.3,
-      "homeWinProb": 0.8372,
-      "fairMlHome": -514,
-      "fairMlAway": 514,
+      "homeWinProb": 0.8475,
+      "fairMlHome": -556,
+      "fairMlAway": 556,
       "contributions": [
         {
           "key": "offense",
@@ -1347,7 +1348,7 @@
         },
         {
           "key": "injuries",
-          "pts": 0
+          "pts": 0.6
         }
       ],
       "sample": {
@@ -1375,9 +1376,32 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-07T00:05:34Z",
+        "reportPulledAt": "2026-12-08T00:46:36Z",
         "source": "espn",
-        "away": [],
+        "away": [
+          {
+            "player": "Bennedict Mathurin",
+            "team": "NOP",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Foot",
+            "matched": true,
+            "expMin": 16.0,
+            "value": 0.84,
+            "impactPts": 0.36
+          },
+          {
+            "player": "Karlo Matkovic",
+            "team": "NOP",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Achilles Soreness",
+            "matched": true,
+            "expMin": 10.3,
+            "value": 0.55,
+            "impactPts": 0.24
+          }
+        ],
         "home": []
       }
     }
