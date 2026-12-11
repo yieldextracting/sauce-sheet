@@ -3,18 +3,18 @@
   "games": [
     {
       "gameId": "20261215-SAS-CLE",
-      "generatedAt": "2026-12-11T06:04:43Z",
+      "generatedAt": "2026-12-11T21:54:50Z",
       "ratingsAsOf": "2026-12-11T06:04:43Z",
       "modelVersion": "v2.0",
-      "awayPts": 119.4,
-      "homePts": 110.7,
-      "margin": -8.66,
-      "spreadHome": 8.7,
-      "total": 230.1,
+      "awayPts": 116.7,
+      "homePts": 110.5,
+      "margin": -6.15,
+      "spreadHome": 6.1,
+      "total": 227.2,
       "pace": 101.3,
-      "homeWinProb": 0.2687,
-      "fairMlHome": 272,
-      "fairMlAway": -272,
+      "homeWinProb": 0.3307,
+      "fairMlHome": 202,
+      "fairMlAway": -202,
       "contributions": [
         {
           "key": "offense",
@@ -38,7 +38,7 @@
         },
         {
           "key": "injuries",
-          "pts": 0
+          "pts": 2.51
         }
       ],
       "sample": {
@@ -66,26 +66,94 @@
         }
       },
       "availability": {
-        "reportPulledAt": null,
-        "source": null,
-        "away": [],
-        "home": []
+        "reportPulledAt": "2026-12-11T21:54:49Z",
+        "source": "espn",
+        "away": [
+          {
+            "player": "Tobias Harris",
+            "team": "SAS",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Calf Strain",
+            "matched": true,
+            "expMin": 27.8,
+            "value": 3.07,
+            "impactPts": 1.32
+          },
+          {
+            "player": "Keldon Johnson",
+            "team": "SAS",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Hamstring Strain",
+            "matched": true,
+            "expMin": 21.9,
+            "value": 1.78,
+            "impactPts": 0.76
+          },
+          {
+            "player": "Luke Kornet",
+            "team": "SAS",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Personal",
+            "matched": true,
+            "expMin": 15.2,
+            "value": 1.49,
+            "impactPts": 0.64
+          },
+          {
+            "player": "Jayden Quaintance",
+            "team": "SAS",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee Surgery",
+            "matched": true,
+            "expMin": 0.0,
+            "value": 0.0,
+            "impactPts": 0.0
+          }
+        ],
+        "home": [
+          {
+            "player": "Nae'Qwan Tomlin",
+            "team": "CLE",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Back",
+            "matched": true,
+            "expMin": 13.7,
+            "value": 0.5,
+            "impactPts": 0.21
+          },
+          {
+            "player": "Norchad Omier",
+            "team": "CLE",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Foot Surgery",
+            "matched": true,
+            "expMin": 7.6,
+            "value": 0.86,
+            "impactPts": 0.0
+          }
+        ]
       }
     },
     {
       "gameId": "20261215-DEN-POR",
-      "generatedAt": "2026-12-11T06:04:43Z",
+      "generatedAt": "2026-12-11T21:54:50Z",
       "ratingsAsOf": "2026-12-11T06:04:43Z",
       "modelVersion": "v2.0",
       "awayPts": 110.3,
-      "homePts": 117.8,
-      "margin": 7.47,
-      "spreadHome": -7.5,
-      "total": 228.1,
+      "homePts": 114.7,
+      "margin": 4.4,
+      "spreadHome": -4.4,
+      "total": 225.0,
       "pace": 101.5,
-      "homeWinProb": 0.7026,
-      "fairMlHome": -236,
-      "fairMlAway": 236,
+      "homeWinProb": 0.623,
+      "fairMlHome": -165,
+      "fairMlAway": 165,
       "contributions": [
         {
           "key": "offense",
@@ -109,7 +177,7 @@
         },
         {
           "key": "injuries",
-          "pts": 0
+          "pts": -3.07
         }
       ],
       "sample": {
@@ -135,10 +203,56 @@
         }
       },
       "availability": {
-        "reportPulledAt": null,
-        "source": null,
-        "away": [],
-        "home": []
+        "reportPulledAt": "2026-12-11T21:54:49Z",
+        "source": "espn",
+        "away": [
+          {
+            "player": "Spencer Jones",
+            "team": "DEN",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Thumb Sprain",
+            "matched": true,
+            "expMin": 18.5,
+            "value": 0.0,
+            "impactPts": 0.0
+          }
+        ],
+        "home": [
+          {
+            "player": "Shaedon Sharpe",
+            "team": "POR",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee Surgery",
+            "matched": true,
+            "expMin": 29.4,
+            "value": 4.47,
+            "impactPts": 1.92
+          },
+          {
+            "player": "Damian Lillard",
+            "team": "POR",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Calf Soreness",
+            "matched": true,
+            "expMin": 16.2,
+            "value": 2.67,
+            "impactPts": 1.15
+          },
+          {
+            "player": "Vit Krejci",
+            "team": "POR",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Ankle",
+            "matched": true,
+            "expMin": 14.5,
+            "value": 0.0,
+            "impactPts": 0.0
+          }
+        ]
       }
     }
   ]
