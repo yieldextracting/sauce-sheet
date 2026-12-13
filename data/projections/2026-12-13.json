@@ -299,18 +299,18 @@
     },
     {
       "gameId": "20261213-DET-IND",
-      "generatedAt": "2026-12-13T20:09:59Z",
+      "generatedAt": "2026-12-13T20:30:06Z",
       "ratingsAsOf": "2026-12-13T05:30:11Z",
       "modelVersion": "v2.0",
       "awayPts": 102.9,
-      "homePts": 104.2,
-      "margin": 1.31,
-      "spreadHome": -1.3,
-      "total": 207.0,
+      "homePts": 103.4,
+      "margin": 0.57,
+      "spreadHome": -0.6,
+      "total": 206.3,
       "pace": 101.2,
-      "homeWinProb": 0.5373,
-      "fairMlHome": -116,
-      "fairMlAway": 116,
+      "homeWinProb": 0.5163,
+      "fairMlHome": -107,
+      "fairMlAway": 107,
       "contributions": [
         {
           "key": "offense",
@@ -334,7 +334,7 @@
         },
         {
           "key": "injuries",
-          "pts": 8.23
+          "pts": 7.49
         }
       ],
       "sample": {
@@ -360,7 +360,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-13T20:09:58Z",
+        "reportPulledAt": "2026-12-13T20:30:06Z",
         "source": "espn",
         "away": [
           {
@@ -421,6 +421,17 @@
         ],
         "home": [
           {
+            "player": "Tyrese Haliburton",
+            "team": "IND",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Calf Soreness",
+            "matched": true,
+            "expMin": 16.6,
+            "value": 3.44,
+            "impactPts": 1.48
+          },
+          {
             "player": "Quenton Jackson",
             "team": "IND",
             "status": "out",
@@ -430,17 +441,6 @@
             "expMin": 19.9,
             "value": 2.07,
             "impactPts": 0.89
-          },
-          {
-            "player": "Tyrese Haliburton",
-            "team": "IND",
-            "status": "questionable",
-            "pPlay": 0.5,
-            "reason": "Calf Soreness",
-            "matched": true,
-            "expMin": 16.6,
-            "value": 3.44,
-            "impactPts": 0.74
           },
           {
             "player": "Johnny Furphy",
@@ -469,7 +469,7 @@
     },
     {
       "gameId": "20261213-HOU-CHI",
-      "generatedAt": "2026-12-13T20:09:59Z",
+      "generatedAt": "2026-12-13T20:30:06Z",
       "ratingsAsOf": "2026-12-13T05:30:11Z",
       "modelVersion": "v2.0",
       "awayPts": 122.5,
@@ -533,7 +533,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-13T20:09:58Z",
+        "reportPulledAt": "2026-12-13T20:30:06Z",
         "source": "espn",
         "away": [],
         "home": [
@@ -575,7 +575,7 @@
     },
     {
       "gameId": "20261213-LAC-SAS",
-      "generatedAt": "2026-12-13T20:09:59Z",
+      "generatedAt": "2026-12-13T20:30:06Z",
       "ratingsAsOf": "2026-12-13T05:30:11Z",
       "modelVersion": "v2.0",
       "awayPts": 102.7,
@@ -639,7 +639,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-13T20:09:58Z",
+        "reportPulledAt": "2026-12-13T20:30:06Z",
         "source": "espn",
         "away": [
           {
@@ -748,7 +748,7 @@
     },
     {
       "gameId": "20261213-NOP-SAC",
-      "generatedAt": "2026-12-13T20:09:59Z",
+      "generatedAt": "2026-12-13T20:30:06Z",
       "ratingsAsOf": "2026-12-13T05:30:11Z",
       "modelVersion": "v2.0",
       "awayPts": 115.5,
@@ -811,7 +811,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-13T20:09:58Z",
+        "reportPulledAt": "2026-12-13T20:30:06Z",
         "source": "espn",
         "away": [
           {

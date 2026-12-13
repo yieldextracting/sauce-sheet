@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261217-DAL-PHI",
-      "generatedAt": "2026-12-13T20:09:59Z",
+      "generatedAt": "2026-12-13T20:30:06Z",
       "ratingsAsOf": "2026-12-13T05:30:11Z",
       "modelVersion": "v2.0",
       "awayPts": 110.0,
@@ -67,7 +67,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-13T20:09:58Z",
+        "reportPulledAt": "2026-12-13T20:30:06Z",
         "source": "espn",
         "away": [
           {
@@ -143,18 +143,18 @@
     },
     {
       "gameId": "20261217-POR-IND",
-      "generatedAt": "2026-12-13T20:09:59Z",
+      "generatedAt": "2026-12-13T20:30:06Z",
       "ratingsAsOf": "2026-12-13T05:30:11Z",
       "modelVersion": "v2.0",
       "awayPts": 111.9,
-      "homePts": 108.7,
-      "margin": -3.2,
-      "spreadHome": 3.2,
-      "total": 220.7,
+      "homePts": 107.3,
+      "margin": -4.68,
+      "spreadHome": 4.7,
+      "total": 219.2,
       "pace": 103.3,
-      "homeWinProb": 0.4098,
-      "fairMlHome": 144,
-      "fairMlAway": -144,
+      "homeWinProb": 0.3694,
+      "fairMlHome": 171,
+      "fairMlAway": -171,
       "contributions": [
         {
           "key": "offense",
@@ -178,7 +178,7 @@
         },
         {
           "key": "injuries",
-          "pts": 3.39
+          "pts": 1.91
         }
       ],
       "sample": {
@@ -207,7 +207,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-13T20:09:58Z",
+        "reportPulledAt": "2026-12-13T20:30:06Z",
         "source": "espn",
         "away": [
           {
@@ -257,6 +257,17 @@
         ],
         "home": [
           {
+            "player": "Tyrese Haliburton",
+            "team": "IND",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Calf Soreness",
+            "matched": true,
+            "expMin": 16.6,
+            "value": 3.44,
+            "impactPts": 1.48
+          },
+          {
             "player": "Quenton Jackson",
             "team": "IND",
             "status": "out",
@@ -294,7 +305,7 @@
     },
     {
       "gameId": "20261217-ATL-DEN",
-      "generatedAt": "2026-12-13T20:09:59Z",
+      "generatedAt": "2026-12-13T20:30:06Z",
       "ratingsAsOf": "2026-12-13T05:30:11Z",
       "modelVersion": "v2.0",
       "awayPts": 112.1,
@@ -358,7 +369,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-13T20:09:58Z",
+        "reportPulledAt": "2026-12-13T20:30:06Z",
         "source": "espn",
         "away": [
           {
