@@ -3,18 +3,18 @@
   "games": [
     {
       "gameId": "20261219-POR-CHA",
-      "generatedAt": "2026-12-13T05:30:11Z",
+      "generatedAt": "2026-12-13T19:29:43Z",
       "ratingsAsOf": "2026-12-13T05:30:11Z",
       "modelVersion": "v2.0",
-      "awayPts": 109.1,
+      "awayPts": 107.8,
       "homePts": 101.1,
-      "margin": -8.05,
-      "spreadHome": 8.1,
-      "total": 210.2,
+      "margin": -6.69,
+      "spreadHome": 6.7,
+      "total": 208.8,
       "pace": 99.0,
-      "homeWinProb": 0.2831,
-      "fairMlHome": 253,
-      "fairMlAway": -253,
+      "homeWinProb": 0.3168,
+      "fairMlHome": 216,
+      "fairMlAway": -216,
       "contributions": [
         {
           "key": "offense",
@@ -38,7 +38,7 @@
         },
         {
           "key": "injuries",
-          "pts": 1.03
+          "pts": 2.39
         }
       ],
       "sample": {
@@ -67,7 +67,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-12T00:45:42Z",
+        "reportPulledAt": "2026-12-13T19:29:42Z",
         "source": "espn",
         "away": [
           {
@@ -80,6 +80,17 @@
             "expMin": 29.4,
             "value": 4.47,
             "impactPts": 1.92
+          },
+          {
+            "player": "Jrue Holiday",
+            "team": "POR",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Shoulder Strain",
+            "matched": true,
+            "expMin": 22.4,
+            "value": 3.17,
+            "impactPts": 1.36
           },
           {
             "player": "Damian Lillard",
@@ -121,7 +132,7 @@
     },
     {
       "gameId": "20261219-ORL-ATL",
-      "generatedAt": "2026-12-13T05:30:11Z",
+      "generatedAt": "2026-12-13T19:29:43Z",
       "ratingsAsOf": "2026-12-13T05:30:11Z",
       "modelVersion": "v2.0",
       "awayPts": 103.4,
@@ -186,7 +197,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-12T00:45:42Z",
+        "reportPulledAt": "2026-12-13T19:29:42Z",
         "source": "espn",
         "away": [
           {
@@ -199,6 +210,17 @@
             "expMin": 34.3,
             "value": 7.91,
             "impactPts": 3.4
+          },
+          {
+            "player": "Alex Morales",
+            "team": "ORL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Thumb Sprain",
+            "matched": true,
+            "expMin": 3.6,
+            "value": 0.17,
+            "impactPts": 0.0
           },
           {
             "player": "Izaiyah Nelson",
@@ -295,18 +317,18 @@
     },
     {
       "gameId": "20261219-CHI-DAL",
-      "generatedAt": "2026-12-13T05:30:11Z",
+      "generatedAt": "2026-12-13T19:29:43Z",
       "ratingsAsOf": "2026-12-13T05:30:11Z",
       "modelVersion": "v2.0",
-      "awayPts": 111.0,
+      "awayPts": 108.7,
       "homePts": 121.2,
-      "margin": 10.18,
-      "spreadHome": -10.2,
-      "total": 232.3,
+      "margin": 12.55,
+      "spreadHome": -12.5,
+      "total": 229.9,
       "pace": 105.1,
-      "homeWinProb": 0.7657,
-      "fairMlHome": -327,
-      "fairMlAway": 327,
+      "homeWinProb": 0.8142,
+      "fairMlHome": -438,
+      "fairMlAway": 438,
       "contributions": [
         {
           "key": "offense",
@@ -330,7 +352,7 @@
         },
         {
           "key": "injuries",
-          "pts": 0.59
+          "pts": 2.96
         }
       ],
       "sample": {
@@ -361,9 +383,20 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-12T00:45:42Z",
+        "reportPulledAt": "2026-12-13T19:29:42Z",
         "source": "espn",
         "away": [
+          {
+            "player": "Norman Powell",
+            "team": "CHI",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Hamstring",
+            "matched": true,
+            "expMin": 29.3,
+            "value": 5.52,
+            "impactPts": 2.37
+          },
           {
             "player": "Caleb Wilson",
             "team": "CHI",
@@ -374,6 +407,17 @@
             "expMin": 21.6,
             "value": 2.44,
             "impactPts": 1.05
+          },
+          {
+            "player": "Leonard Miller",
+            "team": "CHI",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Illness",
+            "matched": true,
+            "expMin": 5.5,
+            "value": 0.5,
+            "impactPts": 0.0
           }
         ],
         "home": [
@@ -415,7 +459,7 @@
     },
     {
       "gameId": "20261219-LAL-DEN",
-      "generatedAt": "2026-12-13T05:30:11Z",
+      "generatedAt": "2026-12-13T19:29:43Z",
       "ratingsAsOf": "2026-12-13T05:30:11Z",
       "modelVersion": "v2.0",
       "awayPts": 113.5,
@@ -480,7 +524,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-12T00:45:42Z",
+        "reportPulledAt": "2026-12-13T19:29:42Z",
         "source": "espn",
         "away": [],
         "home": [
