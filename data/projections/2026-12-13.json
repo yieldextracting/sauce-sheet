@@ -575,18 +575,18 @@
     },
     {
       "gameId": "20261213-LAC-SAS",
-      "generatedAt": "2026-12-13T23:21:09Z",
+      "generatedAt": "2026-12-13T23:31:13Z",
       "ratingsAsOf": "2026-12-13T23:11:06Z",
       "modelVersion": "v2.0",
       "awayPts": 102.7,
-      "homePts": 108.4,
-      "margin": 5.68,
-      "spreadHome": -5.7,
-      "total": 211.1,
+      "homePts": 112.6,
+      "margin": 9.92,
+      "spreadHome": -9.9,
+      "total": 215.3,
       "pace": 99.8,
-      "homeWinProb": 0.657,
-      "fairMlHome": -192,
-      "fairMlAway": 192,
+      "homeWinProb": 0.76,
+      "fairMlHome": -317,
+      "fairMlAway": 317,
       "contributions": [
         {
           "key": "offense",
@@ -610,7 +610,7 @@
         },
         {
           "key": "injuries",
-          "pts": -7.37
+          "pts": -3.13
         }
       ],
       "sample": {
@@ -639,7 +639,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-13T23:21:09Z",
+        "reportPulledAt": "2026-12-13T23:31:13Z",
         "source": "espn",
         "away": [
           {
@@ -678,15 +678,15 @@
         ],
         "home": [
           {
-            "player": "Victor Wembanyama",
+            "player": "Dylan Harper",
             "team": "SAS",
-            "status": "questionable",
-            "pPlay": 0.5,
-            "reason": null,
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Ankle Soreness",
             "matched": true,
-            "expMin": 33.6,
-            "value": 18.72,
-            "impactPts": 4.02
+            "expMin": 28.0,
+            "value": 5.13,
+            "impactPts": 2.2
           },
           {
             "player": "De'Aaron Fox",
@@ -698,28 +698,6 @@
             "expMin": 29.1,
             "value": 3.55,
             "impactPts": 1.52
-          },
-          {
-            "player": "Tobias Harris",
-            "team": "SAS",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Calf Strain",
-            "matched": true,
-            "expMin": 27.8,
-            "value": 3.07,
-            "impactPts": 1.32
-          },
-          {
-            "player": "Dylan Harper",
-            "team": "SAS",
-            "status": "questionable",
-            "pPlay": 0.5,
-            "reason": "Ankle Soreness",
-            "matched": true,
-            "expMin": 28.0,
-            "value": 5.13,
-            "impactPts": 1.1
           },
           {
             "player": "Keldon Johnson",
@@ -748,7 +726,7 @@
     },
     {
       "gameId": "20261213-NOP-SAC",
-      "generatedAt": "2026-12-13T23:21:09Z",
+      "generatedAt": "2026-12-13T23:31:13Z",
       "ratingsAsOf": "2026-12-13T23:11:06Z",
       "modelVersion": "v2.0",
       "awayPts": 115.5,
@@ -811,7 +789,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-13T23:21:09Z",
+        "reportPulledAt": "2026-12-13T23:31:13Z",
         "source": "espn",
         "away": [
           {

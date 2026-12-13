@@ -3,18 +3,18 @@
   "games": [
     {
       "gameId": "20261215-SAS-CLE",
-      "generatedAt": "2026-12-13T23:21:09Z",
+      "generatedAt": "2026-12-13T23:31:13Z",
       "ratingsAsOf": "2026-12-13T23:11:06Z",
       "modelVersion": "v2.0",
-      "awayPts": 115.1,
+      "awayPts": 114.2,
       "homePts": 109.5,
-      "margin": -5.57,
-      "spreadHome": 5.6,
-      "total": 224.6,
+      "margin": -4.69,
+      "spreadHome": 4.7,
+      "total": 223.7,
       "pace": 101.2,
-      "homeWinProb": 0.3459,
-      "fairMlHome": 189,
-      "fairMlAway": -189,
+      "homeWinProb": 0.3693,
+      "fairMlHome": 171,
+      "fairMlAway": -171,
       "contributions": [
         {
           "key": "offense",
@@ -38,7 +38,7 @@
         },
         {
           "key": "injuries",
-          "pts": 3.01
+          "pts": 3.89
         }
       ],
       "sample": {
@@ -66,9 +66,20 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-13T23:21:09Z",
+        "reportPulledAt": "2026-12-13T23:31:13Z",
         "source": "espn",
         "away": [
+          {
+            "player": "Dylan Harper",
+            "team": "SAS",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Ankle Soreness",
+            "matched": true,
+            "expMin": 28.0,
+            "value": 5.13,
+            "impactPts": 2.2
+          },
           {
             "player": "De'Aaron Fox",
             "team": "SAS",
@@ -79,17 +90,6 @@
             "expMin": 29.1,
             "value": 3.55,
             "impactPts": 1.52
-          },
-          {
-            "player": "Tobias Harris",
-            "team": "SAS",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Calf Strain",
-            "matched": true,
-            "expMin": 27.8,
-            "value": 3.07,
-            "impactPts": 1.32
           },
           {
             "player": "Keldon Johnson",
@@ -142,7 +142,7 @@
     },
     {
       "gameId": "20261215-DEN-POR",
-      "generatedAt": "2026-12-13T23:21:09Z",
+      "generatedAt": "2026-12-13T23:31:13Z",
       "ratingsAsOf": "2026-12-13T23:11:06Z",
       "modelVersion": "v2.0",
       "awayPts": 111.2,
@@ -203,7 +203,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-13T23:21:09Z",
+        "reportPulledAt": "2026-12-13T23:31:13Z",
         "source": "espn",
         "away": [
           {
