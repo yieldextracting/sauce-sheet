@@ -3,16 +3,16 @@
   "games": [
     {
       "gameId": "20261217-DAL-PHI",
-      "generatedAt": "2026-12-13T05:00:04Z",
-      "ratingsAsOf": "2026-12-13T05:00:04Z",
+      "generatedAt": "2026-12-13T05:30:11Z",
+      "ratingsAsOf": "2026-12-13T05:30:11Z",
       "modelVersion": "v2.0",
       "awayPts": 110.0,
       "homePts": 111.4,
-      "margin": 1.46,
+      "margin": 1.48,
       "spreadHome": -1.5,
       "total": 221.4,
       "pace": 101.9,
-      "homeWinProb": 0.5414,
+      "homeWinProb": 0.5419,
       "fairMlHome": -118,
       "fairMlAway": 118,
       "contributions": [
@@ -22,7 +22,7 @@
         },
         {
           "key": "defense",
-          "pts": -1.18
+          "pts": -1.16
         },
         {
           "key": "pace",
@@ -143,30 +143,30 @@
     },
     {
       "gameId": "20261217-POR-IND",
-      "generatedAt": "2026-12-13T05:00:04Z",
-      "ratingsAsOf": "2026-12-13T05:00:04Z",
+      "generatedAt": "2026-12-13T05:30:11Z",
+      "ratingsAsOf": "2026-12-13T05:30:11Z",
       "modelVersion": "v2.0",
-      "awayPts": 113.2,
-      "homePts": 108.5,
-      "margin": -4.72,
-      "spreadHome": 4.7,
-      "total": 221.6,
+      "awayPts": 113.3,
+      "homePts": 108.7,
+      "margin": -4.56,
+      "spreadHome": 4.6,
+      "total": 222.0,
       "pace": 103.3,
-      "homeWinProb": 0.3684,
-      "fairMlHome": 171,
-      "fairMlAway": -171,
+      "homeWinProb": 0.3726,
+      "fairMlHome": 168,
+      "fairMlAway": -168,
       "contributions": [
         {
           "key": "offense",
-          "pts": -2.43
+          "pts": -2.46
         },
         {
           "key": "defense",
-          "pts": -4.26
+          "pts": -3.94
         },
         {
           "key": "pace",
-          "pts": -0.16
+          "pts": -0.15
         },
         {
           "key": "home",
@@ -178,13 +178,13 @@
         },
         {
           "key": "injuries",
-          "pts": 2.18
+          "pts": 2.03
         }
       ],
       "sample": {
-        "awayGP": 24,
+        "awayGP": 25,
         "homeGP": 24,
-        "priorWeight": 0.2941
+        "priorWeight": 0.2899
       },
       "flags": [
         "long_travel_away",
@@ -228,9 +228,9 @@
             "pPlay": 0.0,
             "reason": "Calf Soreness",
             "matched": true,
-            "expMin": 16.2,
-            "value": 2.67,
-            "impactPts": 1.15
+            "expMin": 14.1,
+            "value": 2.32,
+            "impactPts": 1.0
           },
           {
             "player": "Vit Krejci",
@@ -272,30 +272,30 @@
     },
     {
       "gameId": "20261217-ATL-DEN",
-      "generatedAt": "2026-12-13T05:00:04Z",
-      "ratingsAsOf": "2026-12-13T05:00:04Z",
+      "generatedAt": "2026-12-13T05:30:11Z",
+      "ratingsAsOf": "2026-12-13T05:30:11Z",
       "modelVersion": "v2.0",
-      "awayPts": 111.9,
+      "awayPts": 112.1,
       "homePts": 116.9,
-      "margin": 5.02,
-      "spreadHome": -5.0,
-      "total": 228.7,
-      "pace": 103.1,
-      "homeWinProb": 0.6396,
-      "fairMlHome": -177,
-      "fairMlAway": 177,
+      "margin": 4.72,
+      "spreadHome": -4.7,
+      "total": 229.0,
+      "pace": 103.0,
+      "homeWinProb": 0.6315,
+      "fairMlHome": -171,
+      "fairMlAway": 171,
       "contributions": [
         {
           "key": "offense",
-          "pts": 3.02
+          "pts": 2.7
         },
         {
           "key": "defense",
-          "pts": -6.99
+          "pts": -6.96
         },
         {
           "key": "pace",
-          "pts": 0.07
+          "pts": 0.06
         },
         {
           "key": "home",
@@ -311,9 +311,9 @@
         }
       ],
       "sample": {
-        "awayGP": 23,
+        "awayGP": 24,
         "homeGP": 23,
-        "priorWeight": 0.303
+        "priorWeight": 0.2985
       },
       "flags": [
         "long_travel_home",
