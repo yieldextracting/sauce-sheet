@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261217-DAL-PHI",
-      "generatedAt": "2026-12-14T00:01:24Z",
+      "generatedAt": "2026-12-14T00:11:28Z",
       "ratingsAsOf": "2026-12-13T23:11:06Z",
       "modelVersion": "v2.0",
       "awayPts": 110.0,
@@ -67,7 +67,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-14T00:01:24Z",
+        "reportPulledAt": "2026-12-14T00:11:28Z",
         "source": "espn",
         "away": [
           {
@@ -143,7 +143,7 @@
     },
     {
       "gameId": "20261217-POR-IND",
-      "generatedAt": "2026-12-14T00:01:24Z",
+      "generatedAt": "2026-12-14T00:11:28Z",
       "ratingsAsOf": "2026-12-13T23:11:06Z",
       "modelVersion": "v2.0",
       "awayPts": 111.9,
@@ -207,7 +207,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-14T00:01:24Z",
+        "reportPulledAt": "2026-12-14T00:11:28Z",
         "source": "espn",
         "away": [
           {
@@ -305,18 +305,18 @@
     },
     {
       "gameId": "20261217-ATL-DEN",
-      "generatedAt": "2026-12-14T00:01:24Z",
+      "generatedAt": "2026-12-14T00:11:28Z",
       "ratingsAsOf": "2026-12-13T23:11:06Z",
       "modelVersion": "v2.0",
-      "awayPts": 112.1,
+      "awayPts": 109.0,
       "homePts": 116.8,
-      "margin": 4.71,
-      "spreadHome": -4.7,
-      "total": 229.0,
+      "margin": 7.79,
+      "spreadHome": -7.8,
+      "total": 225.9,
       "pace": 103.0,
-      "homeWinProb": 0.6314,
-      "fairMlHome": -171,
-      "fairMlAway": 171,
+      "homeWinProb": 0.7106,
+      "fairMlHome": -245,
+      "fairMlAway": 245,
       "contributions": [
         {
           "key": "offense",
@@ -340,7 +340,7 @@
         },
         {
           "key": "injuries",
-          "pts": 1.77
+          "pts": 4.85
         }
       ],
       "sample": {
@@ -369,9 +369,20 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-14T00:01:24Z",
+        "reportPulledAt": "2026-12-14T00:11:28Z",
         "source": "espn",
         "away": [
+          {
+            "player": "Jalen Johnson",
+            "team": "ATL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Ankle Sprain",
+            "matched": true,
+            "expMin": 31.3,
+            "value": 7.18,
+            "impactPts": 3.08
+          },
           {
             "player": "CJ McCollum",
             "team": "ATL",

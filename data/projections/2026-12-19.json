@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261219-POR-CHA",
-      "generatedAt": "2026-12-14T00:01:24Z",
+      "generatedAt": "2026-12-14T00:11:28Z",
       "ratingsAsOf": "2026-12-13T23:11:06Z",
       "modelVersion": "v2.0",
       "awayPts": 107.8,
@@ -67,7 +67,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-14T00:01:24Z",
+        "reportPulledAt": "2026-12-14T00:11:28Z",
         "source": "espn",
         "away": [
           {
@@ -132,18 +132,18 @@
     },
     {
       "gameId": "20261219-ORL-ATL",
-      "generatedAt": "2026-12-14T00:01:24Z",
+      "generatedAt": "2026-12-14T00:11:28Z",
       "ratingsAsOf": "2026-12-13T23:11:06Z",
       "modelVersion": "v2.0",
       "awayPts": 99.8,
-      "homePts": 112.6,
-      "margin": 12.76,
-      "spreadHome": -12.8,
-      "total": 212.3,
+      "homePts": 109.5,
+      "margin": 9.68,
+      "spreadHome": -9.7,
+      "total": 209.3,
       "pace": 102.1,
-      "homeWinProb": 0.8183,
-      "fairMlHome": -450,
-      "fairMlAway": 450,
+      "homeWinProb": 0.7548,
+      "fairMlHome": -308,
+      "fairMlAway": 308,
       "contributions": [
         {
           "key": "offense",
@@ -167,7 +167,7 @@
         },
         {
           "key": "injuries",
-          "pts": 5.24
+          "pts": 2.16
         }
       ],
       "sample": {
@@ -197,7 +197,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-14T00:01:24Z",
+        "reportPulledAt": "2026-12-14T00:11:28Z",
         "source": "espn",
         "away": [
           {
@@ -258,6 +258,17 @@
         ],
         "home": [
           {
+            "player": "Jalen Johnson",
+            "team": "ATL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Ankle Sprain",
+            "matched": true,
+            "expMin": 31.3,
+            "value": 7.18,
+            "impactPts": 3.08
+          },
+          {
             "player": "CJ McCollum",
             "team": "ATL",
             "status": "out",
@@ -317,7 +328,7 @@
     },
     {
       "gameId": "20261219-CHI-DAL",
-      "generatedAt": "2026-12-14T00:01:24Z",
+      "generatedAt": "2026-12-14T00:11:28Z",
       "ratingsAsOf": "2026-12-13T23:11:06Z",
       "modelVersion": "v2.0",
       "awayPts": 108.7,
@@ -383,7 +394,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-14T00:01:24Z",
+        "reportPulledAt": "2026-12-14T00:11:28Z",
         "source": "espn",
         "away": [
           {
@@ -459,7 +470,7 @@
     },
     {
       "gameId": "20261219-LAL-DEN",
-      "generatedAt": "2026-12-14T00:01:24Z",
+      "generatedAt": "2026-12-14T00:11:28Z",
       "ratingsAsOf": "2026-12-13T23:11:06Z",
       "modelVersion": "v2.0",
       "awayPts": 113.5,
@@ -524,7 +535,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-14T00:01:24Z",
+        "reportPulledAt": "2026-12-14T00:11:28Z",
         "source": "espn",
         "away": [],
         "home": [
