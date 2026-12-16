@@ -3,18 +3,18 @@
   "games": [
     {
       "gameId": "20261222-TOR-WAS",
-      "generatedAt": "2026-12-16T23:21:10Z",
+      "generatedAt": "2026-12-16T23:31:14Z",
       "ratingsAsOf": "2026-12-16T06:59:09Z",
       "modelVersion": "v2.0",
-      "awayPts": 111.1,
+      "awayPts": 110.7,
       "homePts": 107.5,
-      "margin": -3.59,
-      "spreadHome": 3.6,
-      "total": 218.5,
+      "margin": -3.28,
+      "spreadHome": 3.3,
+      "total": 218.2,
       "pace": 100.5,
-      "homeWinProb": 0.3991,
-      "fairMlHome": 151,
-      "fairMlAway": -151,
+      "homeWinProb": 0.4076,
+      "fairMlHome": 145,
+      "fairMlAway": -145,
       "contributions": [
         {
           "key": "offense",
@@ -38,7 +38,7 @@
         },
         {
           "key": "injuries",
-          "pts": 2.77
+          "pts": 3.08
         }
       ],
       "sample": {
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-16T23:21:10Z",
+        "reportPulledAt": "2026-12-16T23:31:14Z",
         "source": "espn",
         "away": [
           {
@@ -88,6 +88,17 @@
             "expMin": 19.3,
             "value": 1.71,
             "impactPts": 0.74
+          },
+          {
+            "player": "Jamison Battle",
+            "team": "TOR",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Back Soreness",
+            "matched": true,
+            "expMin": 22.2,
+            "value": 0.73,
+            "impactPts": 0.31
           },
           {
             "player": "Trayce Jackson-Davis",
@@ -140,7 +151,7 @@
     },
     {
       "gameId": "20261222-DET-OKC",
-      "generatedAt": "2026-12-16T23:21:10Z",
+      "generatedAt": "2026-12-16T23:31:14Z",
       "ratingsAsOf": "2026-12-16T06:59:09Z",
       "modelVersion": "v2.0",
       "awayPts": 99.5,
@@ -203,7 +214,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-16T23:21:10Z",
+        "reportPulledAt": "2026-12-16T23:31:14Z",
         "source": "espn",
         "away": [
           {
@@ -312,7 +323,7 @@
     },
     {
       "gameId": "20261222-DAL-GSW",
-      "generatedAt": "2026-12-16T23:21:10Z",
+      "generatedAt": "2026-12-16T23:31:14Z",
       "ratingsAsOf": "2026-12-16T06:59:09Z",
       "modelVersion": "v2.0",
       "awayPts": 110.3,
@@ -376,7 +387,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-16T23:21:10Z",
+        "reportPulledAt": "2026-12-16T23:31:14Z",
         "source": "espn",
         "away": [
           {
