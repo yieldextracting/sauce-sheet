@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261222-TOR-WAS",
-      "generatedAt": "2026-12-16T14:13:36Z",
+      "generatedAt": "2026-12-16T22:20:48Z",
       "ratingsAsOf": "2026-12-16T06:59:09Z",
       "modelVersion": "v2.0",
       "awayPts": 111.8,
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-16T14:13:36Z",
+        "reportPulledAt": "2026-12-16T22:20:47Z",
         "source": "espn",
         "away": [
           {
@@ -129,7 +129,7 @@
     },
     {
       "gameId": "20261222-DET-OKC",
-      "generatedAt": "2026-12-16T14:13:36Z",
+      "generatedAt": "2026-12-16T22:20:48Z",
       "ratingsAsOf": "2026-12-16T06:59:09Z",
       "modelVersion": "v2.0",
       "awayPts": 97.0,
@@ -192,7 +192,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-16T14:13:36Z",
+        "reportPulledAt": "2026-12-16T22:20:47Z",
         "source": "espn",
         "away": [
           {
@@ -301,18 +301,18 @@
     },
     {
       "gameId": "20261222-DAL-GSW",
-      "generatedAt": "2026-12-16T14:13:36Z",
+      "generatedAt": "2026-12-16T22:20:48Z",
       "ratingsAsOf": "2026-12-16T06:59:09Z",
       "modelVersion": "v2.0",
-      "awayPts": 111.1,
-      "homePts": 105.8,
-      "margin": -5.22,
-      "spreadHome": 5.2,
-      "total": 216.9,
+      "awayPts": 110.3,
+      "homePts": 100.3,
+      "margin": -9.94,
+      "spreadHome": 9.9,
+      "total": 210.6,
       "pace": 101.9,
-      "homeWinProb": 0.3549,
-      "fairMlHome": 182,
-      "fairMlAway": -182,
+      "homeWinProb": 0.2394,
+      "fairMlHome": 318,
+      "fairMlAway": -318,
       "contributions": [
         {
           "key": "offense",
@@ -336,7 +336,7 @@
         },
         {
           "key": "injuries",
-          "pts": -7.02
+          "pts": -11.74
         }
       ],
       "sample": {
@@ -365,9 +365,20 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-16T14:13:36Z",
+        "reportPulledAt": "2026-12-16T22:20:47Z",
         "source": "espn",
         "away": [
+          {
+            "player": "P.J. Washington",
+            "team": "DAL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Finger Sprain",
+            "matched": true,
+            "expMin": 29.8,
+            "value": 1.78,
+            "impactPts": 0.76
+          },
           {
             "player": "Dereck Lively II",
             "team": "DAL",
@@ -378,6 +389,28 @@
             "expMin": 16.4,
             "value": 1.07,
             "impactPts": 0.46
+          },
+          {
+            "player": "Tobi Lawal",
+            "team": "DAL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Ankle Sprain",
+            "matched": true,
+            "expMin": 2.4,
+            "value": 0.23,
+            "impactPts": 0.0
+          },
+          {
+            "player": "Jett Howard",
+            "team": "DAL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee",
+            "matched": true,
+            "expMin": 2.1,
+            "value": 0.03,
+            "impactPts": 0.0
           },
           {
             "player": "Sergio de Larrea",
@@ -403,6 +436,17 @@
           }
         ],
         "home": [
+          {
+            "player": "Stephen Curry",
+            "team": "GSW",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Elbow Inflammation",
+            "matched": true,
+            "expMin": 28.1,
+            "value": 12.76,
+            "impactPts": 5.48
+          },
           {
             "player": "Jimmy Butler III",
             "team": "GSW",

@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261219-POR-CHA",
-      "generatedAt": "2026-12-16T14:13:36Z",
+      "generatedAt": "2026-12-16T22:20:48Z",
       "ratingsAsOf": "2026-12-16T06:59:09Z",
       "modelVersion": "v2.0",
       "awayPts": 107.4,
@@ -67,7 +67,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-16T14:13:36Z",
+        "reportPulledAt": "2026-12-16T22:20:47Z",
         "source": "espn",
         "away": [
           {
@@ -143,7 +143,7 @@
     },
     {
       "gameId": "20261219-ORL-ATL",
-      "generatedAt": "2026-12-16T14:13:36Z",
+      "generatedAt": "2026-12-16T22:20:48Z",
       "ratingsAsOf": "2026-12-16T06:59:09Z",
       "modelVersion": "v2.0",
       "awayPts": 100.7,
@@ -208,7 +208,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-16T14:13:36Z",
+        "reportPulledAt": "2026-12-16T22:20:47Z",
         "source": "espn",
         "away": [
           {
@@ -328,18 +328,18 @@
     },
     {
       "gameId": "20261219-CHI-DAL",
-      "generatedAt": "2026-12-16T14:13:36Z",
+      "generatedAt": "2026-12-16T22:20:48Z",
       "ratingsAsOf": "2026-12-16T06:59:09Z",
       "modelVersion": "v2.0",
       "awayPts": 111.0,
-      "homePts": 120.7,
-      "margin": 9.69,
-      "spreadHome": -9.7,
-      "total": 231.7,
+      "homePts": 119.9,
+      "margin": 8.93,
+      "spreadHome": -8.9,
+      "total": 231.0,
       "pace": 104.8,
-      "homeWinProb": 0.7548,
-      "fairMlHome": -308,
-      "fairMlAway": 308,
+      "homeWinProb": 0.7375,
+      "fairMlHome": -281,
+      "fairMlAway": 281,
       "contributions": [
         {
           "key": "offense",
@@ -363,7 +363,7 @@
         },
         {
           "key": "injuries",
-          "pts": 0.59
+          "pts": -0.17
         }
       ],
       "sample": {
@@ -394,7 +394,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-16T14:13:36Z",
+        "reportPulledAt": "2026-12-16T22:20:47Z",
         "source": "espn",
         "away": [
           {
@@ -407,20 +407,20 @@
             "expMin": 21.6,
             "value": 2.44,
             "impactPts": 1.05
-          },
-          {
-            "player": "Leonard Miller",
-            "team": "CHI",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Illness",
-            "matched": true,
-            "expMin": 5.5,
-            "value": 0.5,
-            "impactPts": 0.0
           }
         ],
         "home": [
+          {
+            "player": "P.J. Washington",
+            "team": "DAL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Finger Sprain",
+            "matched": true,
+            "expMin": 29.8,
+            "value": 1.78,
+            "impactPts": 0.76
+          },
           {
             "player": "Dereck Lively II",
             "team": "DAL",
@@ -431,6 +431,28 @@
             "expMin": 16.4,
             "value": 1.07,
             "impactPts": 0.46
+          },
+          {
+            "player": "Tobi Lawal",
+            "team": "DAL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Ankle Sprain",
+            "matched": true,
+            "expMin": 2.4,
+            "value": 0.23,
+            "impactPts": 0.0
+          },
+          {
+            "player": "Jett Howard",
+            "team": "DAL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee",
+            "matched": true,
+            "expMin": 2.1,
+            "value": 0.03,
+            "impactPts": 0.0
           },
           {
             "player": "Sergio de Larrea",
@@ -459,7 +481,7 @@
     },
     {
       "gameId": "20261219-LAL-DEN",
-      "generatedAt": "2026-12-16T14:13:36Z",
+      "generatedAt": "2026-12-16T22:20:48Z",
       "ratingsAsOf": "2026-12-16T06:59:09Z",
       "modelVersion": "v2.0",
       "awayPts": 112.9,
@@ -524,7 +546,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-16T14:13:36Z",
+        "reportPulledAt": "2026-12-16T22:20:47Z",
         "source": "espn",
         "away": [
           {
