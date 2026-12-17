@@ -3,26 +3,26 @@
   "games": [
     {
       "gameId": "20261222-TOR-WAS",
-      "generatedAt": "2026-12-17T02:22:17Z",
-      "ratingsAsOf": "2026-12-17T02:22:17Z",
+      "generatedAt": "2026-12-17T02:32:21Z",
+      "ratingsAsOf": "2026-12-17T02:32:21Z",
       "modelVersion": "v2.0",
       "awayPts": 110.7,
       "homePts": 107.5,
-      "margin": -3.22,
+      "margin": -3.19,
       "spreadHome": 3.2,
-      "total": 218.3,
+      "total": 218.2,
       "pace": 100.5,
-      "homeWinProb": 0.4094,
+      "homeWinProb": 0.4101,
       "fairMlHome": 144,
       "fairMlAway": -144,
       "contributions": [
         {
           "key": "offense",
-          "pts": -3.89
+          "pts": -3.91
         },
         {
           "key": "defense",
-          "pts": -4.18
+          "pts": -4.14
         },
         {
           "key": "pace",
@@ -151,30 +151,30 @@
     },
     {
       "gameId": "20261222-DET-OKC",
-      "generatedAt": "2026-12-17T02:22:17Z",
-      "ratingsAsOf": "2026-12-17T02:22:17Z",
+      "generatedAt": "2026-12-17T02:32:21Z",
+      "ratingsAsOf": "2026-12-17T02:32:21Z",
       "modelVersion": "v2.0",
-      "awayPts": 99.6,
-      "homePts": 101.3,
-      "margin": 1.79,
-      "spreadHome": -1.8,
-      "total": 200.9,
-      "pace": 99.8,
-      "homeWinProb": 0.5507,
-      "fairMlHome": -123,
-      "fairMlAway": 123,
+      "awayPts": 99.4,
+      "homePts": 101.8,
+      "margin": 2.39,
+      "spreadHome": -2.4,
+      "total": 201.2,
+      "pace": 99.7,
+      "homeWinProb": 0.5677,
+      "fairMlHome": -131,
+      "fairMlAway": 131,
       "contributions": [
         {
           "key": "offense",
-          "pts": 1.0
+          "pts": 1.11
         },
         {
           "key": "defense",
-          "pts": -1.69
+          "pts": -1.19
         },
         {
           "key": "pace",
-          "pts": -0.01
+          "pts": -0.02
         },
         {
           "key": "home",
@@ -190,9 +190,9 @@
         }
       ],
       "sample": {
-        "awayGP": 25,
+        "awayGP": 26,
         "homeGP": 25,
-        "priorWeight": 0.2857
+        "priorWeight": 0.2818
       },
       "flags": [
         "long_travel_away"
@@ -334,30 +334,30 @@
     },
     {
       "gameId": "20261222-DAL-GSW",
-      "generatedAt": "2026-12-17T02:22:17Z",
-      "ratingsAsOf": "2026-12-17T02:22:17Z",
+      "generatedAt": "2026-12-17T02:32:21Z",
+      "ratingsAsOf": "2026-12-17T02:32:21Z",
       "modelVersion": "v2.0",
-      "awayPts": 110.3,
-      "homePts": 99.6,
-      "margin": -10.72,
-      "spreadHome": 10.7,
-      "total": 209.9,
+      "awayPts": 110.7,
+      "homePts": 100.2,
+      "margin": -10.58,
+      "spreadHome": 10.6,
+      "total": 210.9,
       "pace": 101.9,
-      "homeWinProb": 0.2226,
-      "fairMlHome": 349,
-      "fairMlAway": -349,
+      "homeWinProb": 0.2255,
+      "fairMlHome": 343,
+      "fairMlAway": -343,
       "contributions": [
         {
           "key": "offense",
-          "pts": 0.67
+          "pts": 0.45
         },
         {
           "key": "defense",
-          "pts": -0.5
+          "pts": -0.95
         },
         {
           "key": "pace",
-          "pts": 0.02
+          "pts": 0.01
         },
         {
           "key": "home",
@@ -369,13 +369,13 @@
         },
         {
           "key": "injuries",
-          "pts": -12.49
+          "pts": -11.68
         }
       ],
       "sample": {
         "awayGP": 24,
-        "homeGP": 25,
-        "priorWeight": 0.2899
+        "homeGP": 26,
+        "priorWeight": 0.2859
       },
       "flags": [
         "long_travel_away",
@@ -476,9 +476,9 @@
             "pPlay": 0.0,
             "reason": "Elbow Inflammation",
             "matched": true,
-            "expMin": 28.1,
-            "value": 12.76,
-            "impactPts": 5.48
+            "expMin": 24.5,
+            "value": 11.11,
+            "impactPts": 4.77
           },
           {
             "player": "Jimmy Butler III",
@@ -520,9 +520,9 @@
             "pPlay": 0.0,
             "reason": "Knee Soreness",
             "matched": true,
-            "expMin": 21.9,
-            "value": 1.74,
-            "impactPts": 0.75
+            "expMin": 19.0,
+            "value": 1.52,
+            "impactPts": 0.65
           }
         ]
       }
