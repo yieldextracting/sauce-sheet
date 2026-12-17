@@ -1599,7 +1599,7 @@
     },
     {
       "gameId": "20261216-MIL-HOU",
-      "generatedAt": "2026-12-17T00:51:44Z",
+      "generatedAt": "2026-12-17T01:01:48Z",
       "ratingsAsOf": "2026-12-16T06:59:09Z",
       "modelVersion": "v2.0",
       "awayPts": 103.6,
@@ -1662,7 +1662,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-17T00:51:44Z",
+        "reportPulledAt": "2026-12-17T01:01:48Z",
         "source": "espn",
         "away": [
           {
@@ -1726,18 +1726,18 @@
     },
     {
       "gameId": "20261216-LAL-MIN",
-      "generatedAt": "2026-12-17T00:51:44Z",
+      "generatedAt": "2026-12-17T01:01:48Z",
       "ratingsAsOf": "2026-12-16T06:59:09Z",
       "modelVersion": "v2.0",
-      "awayPts": 106.8,
+      "awayPts": 110.2,
       "homePts": 106.7,
-      "margin": -0.09,
-      "spreadHome": 0.1,
-      "total": 213.4,
+      "margin": -3.57,
+      "spreadHome": 3.6,
+      "total": 216.9,
       "pace": 102.0,
-      "homeWinProb": 0.4975,
-      "fairMlHome": 101,
-      "fairMlAway": -101,
+      "homeWinProb": 0.3997,
+      "fairMlHome": 150,
+      "fairMlAway": -150,
       "contributions": [
         {
           "key": "offense",
@@ -1761,7 +1761,7 @@
         },
         {
           "key": "injuries",
-          "pts": -4.79
+          "pts": -8.27
         }
       ],
       "sample": {
@@ -1790,25 +1790,14 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-17T00:51:44Z",
+        "reportPulledAt": "2026-12-17T01:01:48Z",
         "source": "espn",
         "away": [
           {
-            "player": "Luka Doncic",
-            "team": "LAL",
-            "status": "questionable",
-            "pPlay": 0.5,
-            "reason": null,
-            "matched": true,
-            "expMin": 36.8,
-            "value": 16.19,
-            "impactPts": 3.48
-          },
-          {
             "player": "Cameron Carr",
             "team": "LAL",
-            "status": "questionable",
-            "pPlay": 0.5,
+            "status": "out",
+            "pPlay": 0.0,
             "reason": "Illness",
             "matched": true,
             "expMin": 1.9,
