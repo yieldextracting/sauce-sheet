@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261219-POR-CHA",
-      "generatedAt": "2026-12-17T16:30:12Z",
+      "generatedAt": "2026-12-17T20:46:17Z",
       "ratingsAsOf": "2026-12-17T05:14:34Z",
       "modelVersion": "v2.0",
       "awayPts": 106.7,
@@ -67,7 +67,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-17T16:30:12Z",
+        "reportPulledAt": "2026-12-17T20:46:17Z",
         "source": "espn",
         "away": [
           {
@@ -143,7 +143,7 @@
     },
     {
       "gameId": "20261219-ORL-ATL",
-      "generatedAt": "2026-12-17T16:30:12Z",
+      "generatedAt": "2026-12-17T20:46:17Z",
       "ratingsAsOf": "2026-12-17T05:14:34Z",
       "modelVersion": "v2.0",
       "awayPts": 100.4,
@@ -208,7 +208,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-17T16:30:12Z",
+        "reportPulledAt": "2026-12-17T20:46:17Z",
         "source": "espn",
         "away": [
           {
@@ -328,18 +328,18 @@
     },
     {
       "gameId": "20261219-CHI-DAL",
-      "generatedAt": "2026-12-17T16:30:12Z",
+      "generatedAt": "2026-12-17T20:46:17Z",
       "ratingsAsOf": "2026-12-17T05:14:34Z",
       "modelVersion": "v2.0",
       "awayPts": 111.6,
-      "homePts": 119.6,
-      "margin": 7.96,
-      "spreadHome": -8.0,
-      "total": 231.2,
+      "homePts": 117.7,
+      "margin": 6.02,
+      "spreadHome": -6.0,
+      "total": 229.3,
       "pace": 104.6,
-      "homeWinProb": 0.7146,
-      "fairMlHome": -250,
-      "fairMlAway": 250,
+      "homeWinProb": 0.6659,
+      "fairMlHome": -199,
+      "fairMlAway": 199,
       "contributions": [
         {
           "key": "offense",
@@ -363,7 +363,7 @@
         },
         {
           "key": "injuries",
-          "pts": -0.17
+          "pts": -2.11
         }
       ],
       "sample": {
@@ -394,7 +394,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-17T16:30:12Z",
+        "reportPulledAt": "2026-12-17T20:46:17Z",
         "source": "espn",
         "away": [
           {
@@ -410,6 +410,17 @@
           }
         ],
         "home": [
+          {
+            "player": "Kyrie Irving",
+            "team": "DAL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee Not Specified",
+            "matched": true,
+            "expMin": 28.6,
+            "value": 4.51,
+            "impactPts": 1.94
+          },
           {
             "player": "P.J. Washington",
             "team": "DAL",
@@ -444,6 +455,17 @@
             "impactPts": 0.0
           },
           {
+            "player": "Jett Howard",
+            "team": "DAL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee",
+            "matched": true,
+            "expMin": 2.1,
+            "value": 0.03,
+            "impactPts": 0.0
+          },
+          {
             "player": "Tarik Biberovic",
             "team": "DAL",
             "status": "out",
@@ -459,18 +481,18 @@
     },
     {
       "gameId": "20261219-LAL-DEN",
-      "generatedAt": "2026-12-17T16:30:12Z",
+      "generatedAt": "2026-12-17T20:46:17Z",
       "ratingsAsOf": "2026-12-17T05:14:34Z",
       "modelVersion": "v2.0",
       "awayPts": 113.2,
-      "homePts": 118.4,
-      "margin": 5.29,
-      "spreadHome": -5.3,
-      "total": 231.6,
+      "homePts": 117.3,
+      "margin": 4.16,
+      "spreadHome": -4.2,
+      "total": 230.5,
       "pace": 100.4,
-      "homeWinProb": 0.6468,
-      "fairMlHome": -183,
-      "fairMlAway": 183,
+      "homeWinProb": 0.6165,
+      "fairMlHome": -161,
+      "fairMlAway": 161,
       "contributions": [
         {
           "key": "offense",
@@ -494,7 +516,7 @@
         },
         {
           "key": "injuries",
-          "pts": 0.0
+          "pts": -1.13
         }
       ],
       "sample": {
@@ -524,10 +546,43 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-17T16:30:12Z",
+        "reportPulledAt": "2026-12-17T20:46:17Z",
         "source": "espn",
         "away": [],
         "home": [
+          {
+            "player": "Derrick Jones Jr.",
+            "team": "DEN",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Not Injury Related",
+            "matched": true,
+            "expMin": 26.9,
+            "value": 1.35,
+            "impactPts": 0.58
+          },
+          {
+            "player": "Rui Hachimura",
+            "team": "DEN",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Not Injury Related",
+            "matched": true,
+            "expMin": 28.3,
+            "value": 1.13,
+            "impactPts": 0.48
+          },
+          {
+            "player": "Kris Dunn",
+            "team": "DEN",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Not Injury Related",
+            "matched": true,
+            "expMin": 27.2,
+            "value": 0.16,
+            "impactPts": 0.07
+          },
           {
             "player": "Spencer Jones",
             "team": "DEN",

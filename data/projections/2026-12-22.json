@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261222-TOR-WAS",
-      "generatedAt": "2026-12-17T16:30:12Z",
+      "generatedAt": "2026-12-17T20:46:17Z",
       "ratingsAsOf": "2026-12-17T05:14:34Z",
       "modelVersion": "v2.0",
       "awayPts": 110.6,
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-17T16:30:12Z",
+        "reportPulledAt": "2026-12-17T20:46:17Z",
         "source": "espn",
         "away": [
           {
@@ -72,7 +72,7 @@
             "team": "TOR",
             "status": "out",
             "pPlay": 0.0,
-            "reason": "Knee Inflammation",
+            "reason": "Knee Surgery",
             "matched": true,
             "expMin": 26.7,
             "value": 10.57,
@@ -140,7 +140,7 @@
     },
     {
       "gameId": "20261222-DET-OKC",
-      "generatedAt": "2026-12-17T16:30:12Z",
+      "generatedAt": "2026-12-17T20:46:17Z",
       "ratingsAsOf": "2026-12-17T05:14:34Z",
       "modelVersion": "v2.0",
       "awayPts": 100.9,
@@ -203,7 +203,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-17T16:30:12Z",
+        "reportPulledAt": "2026-12-17T20:46:17Z",
         "source": "espn",
         "away": [
           {
@@ -301,18 +301,18 @@
     },
     {
       "gameId": "20261222-DAL-GSW",
-      "generatedAt": "2026-12-17T16:30:12Z",
+      "generatedAt": "2026-12-17T20:46:17Z",
       "ratingsAsOf": "2026-12-17T05:14:34Z",
       "modelVersion": "v2.0",
-      "awayPts": 111.0,
+      "awayPts": 109.1,
       "homePts": 105.9,
-      "margin": -5.15,
-      "spreadHome": 5.2,
-      "total": 216.9,
+      "margin": -3.21,
+      "spreadHome": 3.2,
+      "total": 215.0,
       "pace": 101.8,
-      "homeWinProb": 0.3568,
-      "fairMlHome": 180,
-      "fairMlAway": -180,
+      "homeWinProb": 0.4095,
+      "fairMlHome": 144,
+      "fairMlAway": -144,
       "contributions": [
         {
           "key": "offense",
@@ -336,7 +336,7 @@
         },
         {
           "key": "injuries",
-          "pts": -6.26
+          "pts": -4.32
         }
       ],
       "sample": {
@@ -365,9 +365,20 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-17T16:30:12Z",
+        "reportPulledAt": "2026-12-17T20:46:17Z",
         "source": "espn",
         "away": [
+          {
+            "player": "Kyrie Irving",
+            "team": "DAL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee Not Specified",
+            "matched": true,
+            "expMin": 28.6,
+            "value": 4.51,
+            "impactPts": 1.94
+          },
           {
             "player": "P.J. Washington",
             "team": "DAL",
@@ -399,6 +410,17 @@
             "matched": true,
             "expMin": 5.3,
             "value": 0.47,
+            "impactPts": 0.0
+          },
+          {
+            "player": "Jett Howard",
+            "team": "DAL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee",
+            "matched": true,
+            "expMin": 2.1,
+            "value": 0.03,
             "impactPts": 0.0
           },
           {
