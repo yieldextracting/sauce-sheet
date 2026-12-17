@@ -3,18 +3,18 @@
   "games": [
     {
       "gameId": "20261219-POR-CHA",
-      "generatedAt": "2026-12-17T22:16:45Z",
+      "generatedAt": "2026-12-17T22:26:48Z",
       "ratingsAsOf": "2026-12-17T05:14:34Z",
       "modelVersion": "v2.0",
       "awayPts": 106.7,
-      "homePts": 101.4,
-      "margin": -5.29,
-      "spreadHome": 5.3,
-      "total": 208.1,
+      "homePts": 99.3,
+      "margin": -7.37,
+      "spreadHome": 7.4,
+      "total": 206.0,
       "pace": 98.8,
-      "homeWinProb": 0.3532,
-      "fairMlHome": 183,
-      "fairMlAway": -183,
+      "homeWinProb": 0.2999,
+      "fairMlHome": 233,
+      "fairMlAway": -233,
       "contributions": [
         {
           "key": "offense",
@@ -38,7 +38,7 @@
         },
         {
           "key": "injuries",
-          "pts": 2.26
+          "pts": 0.18
         }
       ],
       "sample": {
@@ -67,7 +67,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-17T22:16:45Z",
+        "reportPulledAt": "2026-12-17T22:26:48Z",
         "source": "espn",
         "away": [
           {
@@ -128,6 +128,17 @@
         ],
         "home": [
           {
+            "player": "Coby White",
+            "team": "CHA",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Calf",
+            "matched": true,
+            "expMin": 28.3,
+            "value": 4.84,
+            "impactPts": 2.08
+          },
+          {
             "player": "Kon Knueppel",
             "team": "CHA",
             "status": "out",
@@ -143,7 +154,7 @@
     },
     {
       "gameId": "20261219-ORL-ATL",
-      "generatedAt": "2026-12-17T22:16:45Z",
+      "generatedAt": "2026-12-17T22:26:48Z",
       "ratingsAsOf": "2026-12-17T05:14:34Z",
       "modelVersion": "v2.0",
       "awayPts": 100.4,
@@ -208,7 +219,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-17T22:16:45Z",
+        "reportPulledAt": "2026-12-17T22:26:48Z",
         "source": "espn",
         "away": [
           {
@@ -328,7 +339,7 @@
     },
     {
       "gameId": "20261219-CHI-DAL",
-      "generatedAt": "2026-12-17T22:16:45Z",
+      "generatedAt": "2026-12-17T22:26:48Z",
       "ratingsAsOf": "2026-12-17T05:14:34Z",
       "modelVersion": "v2.0",
       "awayPts": 111.6,
@@ -394,7 +405,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-17T22:16:45Z",
+        "reportPulledAt": "2026-12-17T22:26:48Z",
         "source": "espn",
         "away": [
           {
@@ -481,7 +492,7 @@
     },
     {
       "gameId": "20261219-LAL-DEN",
-      "generatedAt": "2026-12-17T22:16:45Z",
+      "generatedAt": "2026-12-17T22:26:48Z",
       "ratingsAsOf": "2026-12-17T05:14:34Z",
       "modelVersion": "v2.0",
       "awayPts": 113.2,
@@ -546,7 +557,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-17T22:16:45Z",
+        "reportPulledAt": "2026-12-17T22:26:48Z",
         "source": "espn",
         "away": [],
         "home": [
