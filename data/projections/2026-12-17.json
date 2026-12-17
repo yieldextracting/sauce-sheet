@@ -3,18 +3,18 @@
   "games": [
     {
       "gameId": "20261217-DAL-PHI",
-      "generatedAt": "2026-12-17T23:27:06Z",
+      "generatedAt": "2026-12-17T23:37:10Z",
       "ratingsAsOf": "2026-12-17T05:14:34Z",
       "modelVersion": "v2.0",
       "awayPts": 108.0,
-      "homePts": 111.1,
-      "margin": 3.01,
-      "spreadHome": -3.0,
-      "total": 219.1,
+      "homePts": 114.2,
+      "margin": 6.12,
+      "spreadHome": -6.1,
+      "total": 222.2,
       "pace": 101.5,
-      "homeWinProb": 0.5848,
-      "fairMlHome": -141,
-      "fairMlAway": 141,
+      "homeWinProb": 0.6685,
+      "fairMlHome": -202,
+      "fairMlAway": 202,
       "contributions": [
         {
           "key": "offense",
@@ -38,7 +38,7 @@
         },
         {
           "key": "injuries",
-          "pts": -0.18
+          "pts": 2.93
         }
       ],
       "sample": {
@@ -67,7 +67,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-17T23:27:06Z",
+        "reportPulledAt": "2026-12-17T23:37:10Z",
         "source": "espn",
         "away": [
           {
@@ -150,17 +150,6 @@
         ],
         "home": [
           {
-            "player": "Jaylen Brown",
-            "team": "PHI",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Hamstring",
-            "matched": true,
-            "expMin": 31.2,
-            "value": 7.24,
-            "impactPts": 3.11
-          },
-          {
             "player": "Jabari Walker",
             "team": "PHI",
             "status": "out",
@@ -170,17 +159,6 @@
             "expMin": 13.9,
             "value": 0.54,
             "impactPts": 0.23
-          },
-          {
-            "player": "Dean Wade",
-            "team": "PHI",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Hamstring",
-            "matched": true,
-            "expMin": 23.8,
-            "value": 0.0,
-            "impactPts": 0.0
           },
           {
             "player": "Ariel Hukporti",
@@ -198,7 +176,7 @@
     },
     {
       "gameId": "20261217-POR-IND",
-      "generatedAt": "2026-12-17T23:27:06Z",
+      "generatedAt": "2026-12-17T23:37:10Z",
       "ratingsAsOf": "2026-12-17T05:14:34Z",
       "modelVersion": "v2.0",
       "awayPts": 111.4,
@@ -262,7 +240,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-17T23:27:06Z",
+        "reportPulledAt": "2026-12-17T23:37:10Z",
         "source": "espn",
         "away": [
           {
@@ -371,7 +349,7 @@
     },
     {
       "gameId": "20261217-ATL-DEN",
-      "generatedAt": "2026-12-17T23:27:06Z",
+      "generatedAt": "2026-12-17T23:37:10Z",
       "ratingsAsOf": "2026-12-17T05:14:34Z",
       "modelVersion": "v2.0",
       "awayPts": 108.6,
@@ -435,7 +413,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-17T23:27:06Z",
+        "reportPulledAt": "2026-12-17T23:37:10Z",
         "source": "espn",
         "away": [
           {
