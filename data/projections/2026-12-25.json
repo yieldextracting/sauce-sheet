@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261225-SAS-NYK",
-      "generatedAt": "2026-12-18T22:14:18Z",
+      "generatedAt": "2026-12-18T22:34:24Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 105.8,
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T22:14:17Z",
+        "reportPulledAt": "2026-12-18T22:34:24Z",
         "source": "espn",
         "away": [
           {
@@ -140,7 +140,7 @@
     },
     {
       "gameId": "20261225-MIA-BOS",
-      "generatedAt": "2026-12-18T22:14:18Z",
+      "generatedAt": "2026-12-18T22:34:24Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 107.4,
@@ -203,7 +203,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T22:14:17Z",
+        "reportPulledAt": "2026-12-18T22:34:24Z",
         "source": "espn",
         "away": [
           {
@@ -235,7 +235,7 @@
     },
     {
       "gameId": "20261225-PHI-LAL",
-      "generatedAt": "2026-12-18T22:14:18Z",
+      "generatedAt": "2026-12-18T22:34:24Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 110.2,
@@ -298,7 +298,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T22:14:17Z",
+        "reportPulledAt": "2026-12-18T22:34:24Z",
         "source": "espn",
         "away": [
           {
@@ -330,7 +330,7 @@
     },
     {
       "gameId": "20261225-OKC-MIN",
-      "generatedAt": "2026-12-18T22:14:18Z",
+      "generatedAt": "2026-12-18T22:34:24Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 101.6,
@@ -394,7 +394,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T22:14:17Z",
+        "reportPulledAt": "2026-12-18T22:34:24Z",
         "source": "espn",
         "away": [
           {
@@ -503,18 +503,18 @@
     },
     {
       "gameId": "20261225-DEN-GSW",
-      "generatedAt": "2026-12-18T22:14:18Z",
+      "generatedAt": "2026-12-18T22:34:24Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 113.3,
-      "homePts": 108.2,
-      "margin": -5.1,
-      "spreadHome": 5.1,
-      "total": 221.5,
+      "homePts": 107.6,
+      "margin": -5.75,
+      "spreadHome": 5.8,
+      "total": 220.9,
       "pace": 100.6,
-      "homeWinProb": 0.3581,
-      "fairMlHome": 179,
-      "fairMlAway": -179,
+      "homeWinProb": 0.341,
+      "fairMlHome": 193,
+      "fairMlAway": -193,
       "contributions": [
         {
           "key": "offense",
@@ -538,7 +538,7 @@
         },
         {
           "key": "injuries",
-          "pts": -7.48
+          "pts": -8.13
         }
       ],
       "sample": {
@@ -566,7 +566,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T22:14:17Z",
+        "reportPulledAt": "2026-12-18T22:34:24Z",
         "source": "espn",
         "away": [
           {
@@ -614,6 +614,17 @@
             "expMin": 25.7,
             "value": 1.9,
             "impactPts": 0.82
+          },
+          {
+            "player": "De'Anthony Melton",
+            "team": "GSW",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee Soreness",
+            "matched": true,
+            "expMin": 19.0,
+            "value": 1.52,
+            "impactPts": 0.65
           },
           {
             "player": "Draymond Green",

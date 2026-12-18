@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-18T22:14:17Z",
+  "pulledAt": "2026-12-18T22:34:24Z",
   "source": "espn",
   "reportStamp": null,
   "ok": true,
@@ -347,6 +347,17 @@
       "source": "espn"
     },
     {
+      "player": "De'Anthony Melton",
+      "key": "deanthonymelton",
+      "team": "GSW",
+      "status": "out",
+      "pPlay": 0.0,
+      "reason": "Knee Soreness",
+      "espnId": "4066436",
+      "gameId": "20261218-GSW-TOR",
+      "source": "espn"
+    },
+    {
       "player": "Draymond Green",
       "key": "draymondgreen",
       "team": "GSW",
@@ -354,17 +365,6 @@
       "pPlay": 0.0,
       "reason": "Abdomen",
       "espnId": "6589",
-      "gameId": "20261218-GSW-TOR",
-      "source": "espn"
-    },
-    {
-      "player": "De'Anthony Melton",
-      "key": "deanthonymelton",
-      "team": "GSW",
-      "status": "questionable",
-      "pPlay": 0.5,
-      "reason": "Knee Soreness",
-      "espnId": "4066436",
       "gameId": "20261218-GSW-TOR",
       "source": "espn"
     },
@@ -996,17 +996,6 @@
       "source": "espn"
     },
     {
-      "player": "Jrue Holiday",
-      "key": "jrueholiday",
-      "team": "POR",
-      "status": "out",
-      "pPlay": 0.0,
-      "reason": "Shoulder Strain",
-      "espnId": "3995",
-      "gameId": "20261219-POR-CHA",
-      "source": "espn"
-    },
-    {
       "player": "Yang Hansen",
       "key": "yanghansen",
       "team": "POR",
@@ -1014,6 +1003,17 @@
       "pPlay": 0.0,
       "reason": "Ankle Sprain",
       "espnId": "5217746",
+      "gameId": "20261219-POR-CHA",
+      "source": "espn"
+    },
+    {
+      "player": "Jrue Holiday",
+      "key": "jrueholiday",
+      "team": "POR",
+      "status": "out",
+      "pPlay": 0.0,
+      "reason": "Shoulder Strain",
+      "espnId": "3995",
       "gameId": "20261219-POR-CHA",
       "source": "espn"
     },
@@ -1111,7 +1111,7 @@
       "team": "TOR",
       "status": "out",
       "pPlay": 0.0,
-      "reason": "Lower Leg Bruise",
+      "reason": null,
       "espnId": "5093267",
       "gameId": "20261218-GSW-TOR",
       "source": "espn"
