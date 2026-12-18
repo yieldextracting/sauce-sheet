@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261219-POR-CHA",
-      "generatedAt": "2026-12-18T05:53:29Z",
+      "generatedAt": "2026-12-18T17:53:24Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 106.6,
@@ -67,7 +67,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T00:17:22Z",
+        "reportPulledAt": "2026-12-18T17:53:24Z",
         "source": "espn",
         "away": [
           {
@@ -154,18 +154,18 @@
     },
     {
       "gameId": "20261219-ORL-ATL",
-      "generatedAt": "2026-12-18T05:53:29Z",
+      "generatedAt": "2026-12-18T17:53:24Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 100.4,
-      "homePts": 109.8,
-      "margin": 9.38,
-      "spreadHome": -9.4,
-      "total": 210.2,
+      "homePts": 109.5,
+      "margin": 9.11,
+      "spreadHome": -9.1,
+      "total": 209.9,
       "pace": 102.1,
-      "homeWinProb": 0.748,
-      "fairMlHome": -297,
-      "fairMlAway": 297,
+      "homeWinProb": 0.7418,
+      "fairMlHome": -287,
+      "fairMlAway": 287,
       "contributions": [
         {
           "key": "offense",
@@ -189,7 +189,7 @@
         },
         {
           "key": "injuries",
-          "pts": 2.16
+          "pts": 1.89
         }
       ],
       "sample": {
@@ -219,7 +219,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T00:17:22Z",
+        "reportPulledAt": "2026-12-18T17:53:24Z",
         "source": "espn",
         "away": [
           {
@@ -302,6 +302,17 @@
             "impactPts": 1.66
           },
           {
+            "player": "Aaron Wiggins",
+            "team": "ATL",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Achilles Tendinitis",
+            "matched": true,
+            "expMin": 25.3,
+            "value": 1.28,
+            "impactPts": 0.27
+          },
+          {
             "player": "Mouhamed Gueye",
             "team": "ATL",
             "status": "out",
@@ -339,18 +350,18 @@
     },
     {
       "gameId": "20261219-CHI-DAL",
-      "generatedAt": "2026-12-18T05:53:29Z",
+      "generatedAt": "2026-12-18T17:53:24Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 111.6,
-      "homePts": 117.6,
-      "margin": 5.99,
-      "spreadHome": -6.0,
-      "total": 229.2,
+      "homePts": 118.5,
+      "margin": 6.96,
+      "spreadHome": -7.0,
+      "total": 230.1,
       "pace": 104.4,
-      "homeWinProb": 0.6652,
-      "fairMlHome": -199,
-      "fairMlAway": 199,
+      "homeWinProb": 0.69,
+      "fairMlHome": -223,
+      "fairMlAway": 223,
       "contributions": [
         {
           "key": "offense",
@@ -374,7 +385,7 @@
         },
         {
           "key": "injuries",
-          "pts": -2.11
+          "pts": -1.14
         }
       ],
       "sample": {
@@ -405,7 +416,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T00:17:22Z",
+        "reportPulledAt": "2026-12-18T17:53:24Z",
         "source": "espn",
         "away": [
           {
@@ -424,13 +435,13 @@
           {
             "player": "Kyrie Irving",
             "team": "DAL",
-            "status": "out",
-            "pPlay": 0.0,
+            "status": "questionable",
+            "pPlay": 0.5,
             "reason": "Knee Not Specified",
             "matched": true,
             "expMin": 28.6,
             "value": 4.51,
-            "impactPts": 1.94
+            "impactPts": 0.97
           },
           {
             "player": "P.J. Washington",
@@ -457,12 +468,23 @@
           {
             "player": "Tobi Lawal",
             "team": "DAL",
-            "status": "out",
-            "pPlay": 0.0,
+            "status": "questionable",
+            "pPlay": 0.5,
             "reason": "Ankle Sprain",
             "matched": true,
             "expMin": 2.4,
             "value": 0.23,
+            "impactPts": 0.0
+          },
+          {
+            "player": "Jett Howard",
+            "team": "DAL",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Knee",
+            "matched": true,
+            "expMin": 2.1,
+            "value": 0.03,
             "impactPts": 0.0
           },
           {
@@ -474,17 +496,6 @@
             "matched": true,
             "expMin": 4.6,
             "value": 0.41,
-            "impactPts": 0.0
-          },
-          {
-            "player": "Jett Howard",
-            "team": "DAL",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Knee",
-            "matched": true,
-            "expMin": 2.1,
-            "value": 0.03,
             "impactPts": 0.0
           },
           {
@@ -503,18 +514,18 @@
     },
     {
       "gameId": "20261219-LAL-DEN",
-      "generatedAt": "2026-12-18T05:53:29Z",
+      "generatedAt": "2026-12-18T17:53:24Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 113.4,
-      "homePts": 117.3,
-      "margin": 3.87,
-      "spreadHome": -3.9,
-      "total": 230.7,
+      "homePts": 117.9,
+      "margin": 4.43,
+      "spreadHome": -4.4,
+      "total": 231.3,
       "pace": 100.5,
-      "homeWinProb": 0.6087,
-      "fairMlHome": -156,
-      "fairMlAway": 156,
+      "homeWinProb": 0.6239,
+      "fairMlHome": -166,
+      "fairMlAway": 166,
       "contributions": [
         {
           "key": "offense",
@@ -538,7 +549,7 @@
         },
         {
           "key": "injuries",
-          "pts": -1.13
+          "pts": -0.57
         }
       ],
       "sample": {
@@ -568,7 +579,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T00:17:22Z",
+        "reportPulledAt": "2026-12-18T17:53:24Z",
         "source": "espn",
         "away": [
           {
@@ -587,35 +598,35 @@
           {
             "player": "Derrick Jones Jr.",
             "team": "DEN",
-            "status": "out",
-            "pPlay": 0.0,
+            "status": "questionable",
+            "pPlay": 0.5,
             "reason": "Not Injury Related",
             "matched": true,
             "expMin": 26.9,
             "value": 1.35,
-            "impactPts": 0.58
+            "impactPts": 0.29
           },
           {
             "player": "Rui Hachimura",
             "team": "DEN",
-            "status": "out",
-            "pPlay": 0.0,
+            "status": "questionable",
+            "pPlay": 0.5,
             "reason": "Not Injury Related",
             "matched": true,
             "expMin": 28.3,
             "value": 1.13,
-            "impactPts": 0.48
+            "impactPts": 0.24
           },
           {
             "player": "Kris Dunn",
             "team": "DEN",
-            "status": "out",
-            "pPlay": 0.0,
+            "status": "questionable",
+            "pPlay": 0.5,
             "reason": "Not Injury Related",
             "matched": true,
             "expMin": 27.2,
             "value": 0.16,
-            "impactPts": 0.07
+            "impactPts": 0.04
           },
           {
             "player": "Spencer Jones",

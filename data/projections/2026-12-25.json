@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261225-SAS-NYK",
-      "generatedAt": "2026-12-18T05:53:29Z",
+      "generatedAt": "2026-12-18T17:53:24Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 105.8,
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T00:17:22Z",
+        "reportPulledAt": "2026-12-18T17:53:24Z",
         "source": "espn",
         "away": [
           {
@@ -123,13 +123,24 @@
             "expMin": 8.4,
             "value": 0.25,
             "impactPts": 0.11
+          },
+          {
+            "player": "Mohamed Diawara",
+            "team": "NYK",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Calf Strain",
+            "matched": true,
+            "expMin": 9.7,
+            "value": 0.0,
+            "impactPts": 0.0
           }
         ]
       }
     },
     {
       "gameId": "20261225-MIA-BOS",
-      "generatedAt": "2026-12-18T05:53:29Z",
+      "generatedAt": "2026-12-18T17:53:24Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 107.7,
@@ -192,7 +203,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T00:17:22Z",
+        "reportPulledAt": "2026-12-18T17:53:24Z",
         "source": "espn",
         "away": [],
         "home": [
@@ -212,18 +223,18 @@
     },
     {
       "gameId": "20261225-PHI-LAL",
-      "generatedAt": "2026-12-18T05:53:29Z",
+      "generatedAt": "2026-12-18T17:53:24Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
-      "awayPts": 109.9,
+      "awayPts": 110.2,
       "homePts": 116.8,
-      "margin": 6.83,
-      "spreadHome": -6.8,
-      "total": 226.7,
+      "margin": 6.6,
+      "spreadHome": -6.6,
+      "total": 227.0,
       "pace": 100.4,
-      "homeWinProb": 0.6867,
-      "fairMlHome": -219,
-      "fairMlAway": 219,
+      "homeWinProb": 0.6808,
+      "fairMlHome": -213,
+      "fairMlAway": 213,
       "contributions": [
         {
           "key": "offense",
@@ -247,7 +258,7 @@
         },
         {
           "key": "injuries",
-          "pts": 0.23
+          "pts": 0.0
         }
       ],
       "sample": {
@@ -275,20 +286,9 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T00:17:22Z",
+        "reportPulledAt": "2026-12-18T17:53:24Z",
         "source": "espn",
         "away": [
-          {
-            "player": "Jabari Walker",
-            "team": "PHI",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Illness",
-            "matched": true,
-            "expMin": 13.9,
-            "value": 0.54,
-            "impactPts": 0.23
-          },
           {
             "player": "Ariel Hukporti",
             "team": "PHI",
@@ -318,7 +318,7 @@
     },
     {
       "gameId": "20261225-OKC-MIN",
-      "generatedAt": "2026-12-18T05:53:29Z",
+      "generatedAt": "2026-12-18T17:53:24Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 101.6,
@@ -382,7 +382,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T00:17:22Z",
+        "reportPulledAt": "2026-12-18T17:53:24Z",
         "source": "espn",
         "away": [
           {
@@ -491,18 +491,18 @@
     },
     {
       "gameId": "20261225-DEN-GSW",
-      "generatedAt": "2026-12-18T05:53:29Z",
+      "generatedAt": "2026-12-18T17:53:24Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
-      "awayPts": 112.2,
+      "awayPts": 113.3,
       "homePts": 108.2,
-      "margin": -3.97,
-      "spreadHome": 4.0,
-      "total": 220.4,
+      "margin": -5.1,
+      "spreadHome": 5.1,
+      "total": 221.5,
       "pace": 100.6,
-      "homeWinProb": 0.3886,
-      "fairMlHome": 157,
-      "fairMlAway": -157,
+      "homeWinProb": 0.3581,
+      "fairMlHome": 179,
+      "fairMlAway": -179,
       "contributions": [
         {
           "key": "offense",
@@ -526,7 +526,7 @@
         },
         {
           "key": "injuries",
-          "pts": -6.35
+          "pts": -7.48
         }
       ],
       "sample": {
@@ -554,42 +554,9 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T00:17:22Z",
+        "reportPulledAt": "2026-12-18T17:53:24Z",
         "source": "espn",
         "away": [
-          {
-            "player": "Derrick Jones Jr.",
-            "team": "DEN",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Not Injury Related",
-            "matched": true,
-            "expMin": 26.9,
-            "value": 1.35,
-            "impactPts": 0.58
-          },
-          {
-            "player": "Rui Hachimura",
-            "team": "DEN",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Not Injury Related",
-            "matched": true,
-            "expMin": 28.3,
-            "value": 1.13,
-            "impactPts": 0.48
-          },
-          {
-            "player": "Kris Dunn",
-            "team": "DEN",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Not Injury Related",
-            "matched": true,
-            "expMin": 27.2,
-            "value": 0.16,
-            "impactPts": 0.07
-          },
           {
             "player": "Spencer Jones",
             "team": "DEN",

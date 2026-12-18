@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261222-TOR-WAS",
-      "generatedAt": "2026-12-18T05:53:29Z",
+      "generatedAt": "2026-12-18T17:53:24Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 106.5,
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T00:17:22Z",
+        "reportPulledAt": "2026-12-18T17:53:24Z",
         "source": "espn",
         "away": [
           {
@@ -151,7 +151,7 @@
     },
     {
       "gameId": "20261222-DET-OKC",
-      "generatedAt": "2026-12-18T05:53:29Z",
+      "generatedAt": "2026-12-18T17:53:24Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 101.0,
@@ -214,7 +214,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T00:17:22Z",
+        "reportPulledAt": "2026-12-18T17:53:24Z",
         "source": "espn",
         "away": [
           {
@@ -323,18 +323,18 @@
     },
     {
       "gameId": "20261222-DAL-GSW",
-      "generatedAt": "2026-12-18T05:53:29Z",
+      "generatedAt": "2026-12-18T17:53:24Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
-      "awayPts": 109.0,
+      "awayPts": 111.0,
       "homePts": 105.8,
-      "margin": -3.22,
-      "spreadHome": 3.2,
-      "total": 214.8,
+      "margin": -5.16,
+      "spreadHome": 5.2,
+      "total": 216.8,
       "pace": 101.6,
-      "homeWinProb": 0.4093,
-      "fairMlHome": 144,
-      "fairMlAway": -144,
+      "homeWinProb": 0.3566,
+      "fairMlHome": 180,
+      "fairMlAway": -180,
       "contributions": [
         {
           "key": "offense",
@@ -358,7 +358,7 @@
         },
         {
           "key": "injuries",
-          "pts": -4.32
+          "pts": -6.26
         }
       ],
       "sample": {
@@ -387,20 +387,9 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T00:17:22Z",
+        "reportPulledAt": "2026-12-18T17:53:24Z",
         "source": "espn",
         "away": [
-          {
-            "player": "Kyrie Irving",
-            "team": "DAL",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Knee Not Specified",
-            "matched": true,
-            "expMin": 28.6,
-            "value": 4.51,
-            "impactPts": 1.94
-          },
           {
             "player": "P.J. Washington",
             "team": "DAL",
@@ -424,17 +413,6 @@
             "impactPts": 0.46
           },
           {
-            "player": "Tobi Lawal",
-            "team": "DAL",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Ankle Sprain",
-            "matched": true,
-            "expMin": 2.4,
-            "value": 0.23,
-            "impactPts": 0.0
-          },
-          {
             "player": "Sergio de Larrea",
             "team": "DAL",
             "status": "out",
@@ -443,17 +421,6 @@
             "matched": true,
             "expMin": 4.6,
             "value": 0.41,
-            "impactPts": 0.0
-          },
-          {
-            "player": "Jett Howard",
-            "team": "DAL",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Knee",
-            "matched": true,
-            "expMin": 2.1,
-            "value": 0.03,
             "impactPts": 0.0
           },
           {
