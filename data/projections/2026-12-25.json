@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261225-SAS-NYK",
-      "generatedAt": "2026-12-18T23:24:41Z",
+      "generatedAt": "2026-12-18T23:34:45Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 105.8,
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T23:24:41Z",
+        "reportPulledAt": "2026-12-18T23:34:44Z",
         "source": "espn",
         "away": [
           {
@@ -151,18 +151,18 @@
     },
     {
       "gameId": "20261225-MIA-BOS",
-      "generatedAt": "2026-12-18T23:24:41Z",
+      "generatedAt": "2026-12-18T23:34:45Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
-      "awayPts": 107.4,
+      "awayPts": 105.9,
       "homePts": 115.2,
-      "margin": 7.77,
-      "spreadHome": -7.8,
-      "total": 222.5,
+      "margin": 9.29,
+      "spreadHome": -9.3,
+      "total": 221.0,
       "pace": 101.0,
-      "homeWinProb": 0.7099,
-      "fairMlHome": -245,
-      "fairMlAway": 245,
+      "homeWinProb": 0.7458,
+      "fairMlHome": -293,
+      "fairMlAway": 293,
       "contributions": [
         {
           "key": "offense",
@@ -186,7 +186,7 @@
         },
         {
           "key": "injuries",
-          "pts": -0.66
+          "pts": 0.86
         }
       ],
       "sample": {
@@ -214,9 +214,20 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T23:24:41Z",
+        "reportPulledAt": "2026-12-18T23:34:44Z",
         "source": "espn",
         "away": [
+          {
+            "player": "Davion Mitchell",
+            "team": "MIA",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Hamstring",
+            "matched": true,
+            "expMin": 35.0,
+            "value": 3.54,
+            "impactPts": 1.52
+          },
           {
             "player": "Andrew Wiggins",
             "team": "MIA",
@@ -246,7 +257,7 @@
     },
     {
       "gameId": "20261225-PHI-LAL",
-      "generatedAt": "2026-12-18T23:24:41Z",
+      "generatedAt": "2026-12-18T23:34:45Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 110.2,
@@ -309,7 +320,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T23:24:41Z",
+        "reportPulledAt": "2026-12-18T23:34:44Z",
         "source": "espn",
         "away": [
           {
@@ -341,7 +352,7 @@
     },
     {
       "gameId": "20261225-OKC-MIN",
-      "generatedAt": "2026-12-18T23:24:41Z",
+      "generatedAt": "2026-12-18T23:34:45Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 101.6,
@@ -405,7 +416,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T23:24:41Z",
+        "reportPulledAt": "2026-12-18T23:34:44Z",
         "source": "espn",
         "away": [
           {
@@ -514,7 +525,7 @@
     },
     {
       "gameId": "20261225-DEN-GSW",
-      "generatedAt": "2026-12-18T23:24:41Z",
+      "generatedAt": "2026-12-18T23:34:45Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 113.3,
@@ -577,7 +588,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T23:24:41Z",
+        "reportPulledAt": "2026-12-18T23:34:44Z",
         "source": "espn",
         "away": [
           {
