@@ -3,30 +3,30 @@
   "games": [
     {
       "gameId": "20261222-TOR-WAS",
-      "generatedAt": "2026-12-19T02:35:32Z",
-      "ratingsAsOf": "2026-12-19T02:35:32Z",
+      "generatedAt": "2026-12-19T02:55:39Z",
+      "ratingsAsOf": "2026-12-19T02:55:39Z",
       "modelVersion": "v2.0",
       "awayPts": 106.7,
       "homePts": 103.1,
-      "margin": -3.62,
-      "spreadHome": 3.6,
-      "total": 209.7,
-      "pace": 100.6,
-      "homeWinProb": 0.3983,
-      "fairMlHome": 151,
-      "fairMlAway": -151,
+      "margin": -3.67,
+      "spreadHome": 3.7,
+      "total": 209.8,
+      "pace": 100.5,
+      "homeWinProb": 0.3969,
+      "fairMlHome": 152,
+      "fairMlAway": -152,
       "contributions": [
         {
           "key": "offense",
-          "pts": -3.19
+          "pts": -3.34
         },
         {
           "key": "defense",
-          "pts": -3.95
+          "pts": -3.81
         },
         {
           "key": "pace",
-          "pts": 0.01
+          "pts": 0.02
         },
         {
           "key": "home",
@@ -38,13 +38,13 @@
         },
         {
           "key": "injuries",
-          "pts": 1.75
+          "pts": 1.72
         }
       ],
       "sample": {
-        "awayGP": 26,
+        "awayGP": 27,
         "homeGP": 28,
-        "priorWeight": 0.2705
+        "priorWeight": 0.2667
       },
       "flags": [],
       "spots": {
@@ -96,9 +96,9 @@
             "pPlay": 0.0,
             "reason": "Back Soreness",
             "matched": true,
-            "expMin": 19.3,
-            "value": 0.64,
-            "impactPts": 0.27
+            "expMin": 16.8,
+            "value": 0.55,
+            "impactPts": 0.24
           },
           {
             "player": "Trayce Jackson-Davis",
@@ -162,26 +162,26 @@
     },
     {
       "gameId": "20261222-DET-OKC",
-      "generatedAt": "2026-12-19T02:35:32Z",
-      "ratingsAsOf": "2026-12-19T02:35:32Z",
+      "generatedAt": "2026-12-19T02:55:39Z",
+      "ratingsAsOf": "2026-12-19T02:55:39Z",
       "modelVersion": "v2.0",
       "awayPts": 101.5,
       "homePts": 102.3,
-      "margin": 0.83,
+      "margin": 0.84,
       "spreadHome": -0.8,
       "total": 203.9,
       "pace": 99.6,
-      "homeWinProb": 0.5236,
+      "homeWinProb": 0.5238,
       "fairMlHome": -110,
       "fairMlAway": 110,
       "contributions": [
         {
           "key": "offense",
-          "pts": 1.11
+          "pts": 1.14
         },
         {
           "key": "defense",
-          "pts": -1.85
+          "pts": -1.87
         },
         {
           "key": "pace",
@@ -334,26 +334,26 @@
     },
     {
       "gameId": "20261222-DAL-GSW",
-      "generatedAt": "2026-12-19T02:35:32Z",
-      "ratingsAsOf": "2026-12-19T02:35:32Z",
+      "generatedAt": "2026-12-19T02:55:39Z",
+      "ratingsAsOf": "2026-12-19T02:55:39Z",
       "modelVersion": "v2.0",
       "awayPts": 109.0,
       "homePts": 105.2,
-      "margin": -3.86,
-      "spreadHome": 3.9,
+      "margin": -3.8,
+      "spreadHome": 3.8,
       "total": 214.2,
-      "pace": 101.6,
-      "homeWinProb": 0.3917,
-      "fairMlHome": 155,
-      "fairMlAway": -155,
+      "pace": 101.5,
+      "homeWinProb": 0.3934,
+      "fairMlHome": 154,
+      "fairMlAway": -154,
       "contributions": [
         {
           "key": "offense",
-          "pts": -0.13
+          "pts": 0.01
         },
         {
           "key": "defense",
-          "pts": -0.36
+          "pts": -0.5
         },
         {
           "key": "pace",
@@ -369,13 +369,13 @@
         },
         {
           "key": "injuries",
-          "pts": -4.97
+          "pts": -4.89
         }
       ],
       "sample": {
         "awayGP": 26,
-        "homeGP": 26,
-        "priorWeight": 0.2778
+        "homeGP": 27,
+        "priorWeight": 0.2741
       },
       "flags": [
         "long_travel_away",
@@ -509,9 +509,9 @@
             "pPlay": 0.0,
             "reason": "Knee Soreness",
             "matched": true,
-            "expMin": 19.0,
-            "value": 1.52,
-            "impactPts": 0.65
+            "expMin": 16.6,
+            "value": 1.32,
+            "impactPts": 0.57
           },
           {
             "player": "Draymond Green",
@@ -520,7 +520,7 @@
             "pPlay": 0.0,
             "reason": "Abdomen",
             "matched": true,
-            "expMin": 21.3,
+            "expMin": 18.6,
             "value": 0.0,
             "impactPts": 0.0
           }
