@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261220-WAS-BKN",
-      "generatedAt": "2026-12-18T23:44:48Z",
+      "generatedAt": "2026-12-19T00:04:55Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 105.0,
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T23:44:48Z",
+        "reportPulledAt": "2026-12-19T00:04:54Z",
         "source": "espn",
         "away": [
           {
@@ -140,18 +140,18 @@
     },
     {
       "gameId": "20261220-HOU-TOR",
-      "generatedAt": "2026-12-18T23:44:48Z",
+      "generatedAt": "2026-12-19T00:04:55Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
-      "awayPts": 114.2,
+      "awayPts": 113.9,
       "homePts": 100.7,
-      "margin": -13.5,
-      "spreadHome": 13.5,
-      "total": 214.9,
+      "margin": -13.2,
+      "spreadHome": 13.2,
+      "total": 214.6,
       "pace": 98.7,
-      "homeWinProb": 0.1682,
-      "fairMlHome": 495,
-      "fairMlAway": -495,
+      "homeWinProb": 0.1736,
+      "fairMlHome": 476,
+      "fairMlAway": -476,
       "contributions": [
         {
           "key": "offense",
@@ -175,7 +175,7 @@
         },
         {
           "key": "injuries",
-          "pts": -8.95
+          "pts": -8.65
         }
       ],
       "sample": {
@@ -201,9 +201,21 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T23:44:48Z",
+        "reportPulledAt": "2026-12-19T00:04:54Z",
         "source": "espn",
-        "away": [],
+        "away": [
+          {
+            "player": "Steven Adams",
+            "team": "HOU",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Back",
+            "matched": true,
+            "expMin": 9.6,
+            "value": 0.71,
+            "impactPts": 0.3
+          }
+        ],
         "home": [
           {
             "player": "Kawhi Leonard",
@@ -254,7 +266,7 @@
     },
     {
       "gameId": "20261220-PHX-MEM",
-      "generatedAt": "2026-12-18T23:44:48Z",
+      "generatedAt": "2026-12-19T00:04:55Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 106.2,
@@ -315,7 +327,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T23:44:48Z",
+        "reportPulledAt": "2026-12-19T00:04:54Z",
         "source": "espn",
         "away": [
           {
@@ -424,7 +436,7 @@
     },
     {
       "gameId": "20261220-SAC-MIA",
-      "generatedAt": "2026-12-18T23:44:48Z",
+      "generatedAt": "2026-12-19T00:04:55Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 110.1,
@@ -485,7 +497,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T23:44:48Z",
+        "reportPulledAt": "2026-12-19T00:04:54Z",
         "source": "espn",
         "away": [
           {
@@ -539,7 +551,7 @@
     },
     {
       "gameId": "20261220-UTA-CLE",
-      "generatedAt": "2026-12-18T23:44:48Z",
+      "generatedAt": "2026-12-19T00:04:55Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 111.0,
@@ -600,7 +612,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T23:44:48Z",
+        "reportPulledAt": "2026-12-19T00:04:54Z",
         "source": "espn",
         "away": [
           {
@@ -643,7 +655,7 @@
     },
     {
       "gameId": "20261220-OKC-ATL",
-      "generatedAt": "2026-12-18T23:44:48Z",
+      "generatedAt": "2026-12-19T00:04:55Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 107.0,
@@ -707,7 +719,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T23:44:48Z",
+        "reportPulledAt": "2026-12-19T00:04:54Z",
         "source": "espn",
         "away": [
           {
@@ -838,7 +850,7 @@
     },
     {
       "gameId": "20261220-SAS-NOP",
-      "generatedAt": "2026-12-18T23:44:48Z",
+      "generatedAt": "2026-12-19T00:04:55Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 116.7,
@@ -899,7 +911,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T23:44:48Z",
+        "reportPulledAt": "2026-12-19T00:04:54Z",
         "source": "espn",
         "away": [
           {
@@ -975,7 +987,7 @@
     },
     {
       "gameId": "20261220-DET-BOS",
-      "generatedAt": "2026-12-18T23:44:48Z",
+      "generatedAt": "2026-12-19T00:04:55Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 95.4,
@@ -1036,7 +1048,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T23:44:48Z",
+        "reportPulledAt": "2026-12-19T00:04:54Z",
         "source": "espn",
         "away": [
           {
@@ -1101,7 +1113,7 @@
     },
     {
       "gameId": "20261220-GSW-MIL",
-      "generatedAt": "2026-12-18T23:44:48Z",
+      "generatedAt": "2026-12-19T00:04:55Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 109.3,
@@ -1162,7 +1174,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T23:44:48Z",
+        "reportPulledAt": "2026-12-19T00:04:54Z",
         "source": "espn",
         "away": [
           {
@@ -1260,7 +1272,7 @@
     },
     {
       "gameId": "20261220-IND-LAC",
-      "generatedAt": "2026-12-18T23:44:48Z",
+      "generatedAt": "2026-12-19T00:04:55Z",
       "ratingsAsOf": "2026-12-18T05:53:29Z",
       "modelVersion": "v2.0",
       "awayPts": 109.2,
@@ -1324,7 +1336,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-18T23:44:48Z",
+        "reportPulledAt": "2026-12-19T00:04:54Z",
         "source": "espn",
         "away": [
           {
