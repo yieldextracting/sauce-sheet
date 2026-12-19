@@ -3,26 +3,26 @@
   "games": [
     {
       "gameId": "20261220-WAS-BKN",
-      "generatedAt": "2026-12-19T03:27:16Z",
-      "ratingsAsOf": "2026-12-19T03:27:16Z",
+      "generatedAt": "2026-12-19T03:37:21Z",
+      "ratingsAsOf": "2026-12-19T03:37:21Z",
       "modelVersion": "v2.0",
       "awayPts": 104.7,
       "homePts": 114.0,
-      "margin": 9.29,
+      "margin": 9.25,
       "spreadHome": -9.3,
       "total": 218.7,
       "pace": 100.2,
-      "homeWinProb": 0.7459,
-      "fairMlHome": -294,
-      "fairMlAway": 294,
+      "homeWinProb": 0.745,
+      "fairMlHome": -292,
+      "fairMlAway": 292,
       "contributions": [
         {
           "key": "offense",
-          "pts": 0.73
+          "pts": 0.68
         },
         {
           "key": "defense",
-          "pts": 0.1
+          "pts": 0.11
         },
         {
           "key": "pace",
@@ -140,8 +140,8 @@
     },
     {
       "gameId": "20261220-HOU-TOR",
-      "generatedAt": "2026-12-19T03:27:16Z",
-      "ratingsAsOf": "2026-12-19T03:27:16Z",
+      "generatedAt": "2026-12-19T03:37:21Z",
+      "ratingsAsOf": "2026-12-19T03:37:21Z",
       "modelVersion": "v2.0",
       "awayPts": 114.4,
       "homePts": 100.6,
@@ -149,17 +149,17 @@
       "spreadHome": 13.8,
       "total": 215.0,
       "pace": 98.7,
-      "homeWinProb": 0.1627,
+      "homeWinProb": 0.1626,
       "fairMlHome": 515,
       "fairMlAway": -515,
       "contributions": [
         {
           "key": "offense",
-          "pts": -4.98
+          "pts": -5.0
         },
         {
           "key": "defense",
-          "pts": -2.1
+          "pts": -2.08
         },
         {
           "key": "pace",
@@ -266,26 +266,26 @@
     },
     {
       "gameId": "20261220-PHX-MEM",
-      "generatedAt": "2026-12-19T03:27:16Z",
-      "ratingsAsOf": "2026-12-19T03:27:16Z",
+      "generatedAt": "2026-12-19T03:37:21Z",
+      "ratingsAsOf": "2026-12-19T03:37:21Z",
       "modelVersion": "v2.0",
       "awayPts": 106.6,
       "homePts": 109.0,
-      "margin": 2.43,
+      "margin": 2.42,
       "spreadHome": -2.4,
       "total": 215.6,
-      "pace": 99.8,
-      "homeWinProb": 0.5687,
+      "pace": 99.9,
+      "homeWinProb": 0.5684,
       "fairMlHome": -132,
       "fairMlAway": 132,
       "contributions": [
         {
           "key": "offense",
-          "pts": 0.83
+          "pts": 0.88
         },
         {
           "key": "defense",
-          "pts": 2.26
+          "pts": 2.19
         },
         {
           "key": "pace",
@@ -305,9 +305,9 @@
         }
       ],
       "sample": {
-        "awayGP": 26,
+        "awayGP": 27,
         "homeGP": 29,
-        "priorWeight": 0.2671
+        "priorWeight": 0.2633
       },
       "flags": [],
       "spots": {
@@ -447,26 +447,26 @@
     },
     {
       "gameId": "20261220-SAC-MIA",
-      "generatedAt": "2026-12-19T03:27:16Z",
-      "ratingsAsOf": "2026-12-19T03:27:16Z",
+      "generatedAt": "2026-12-19T03:37:21Z",
+      "ratingsAsOf": "2026-12-19T03:37:21Z",
       "modelVersion": "v2.0",
-      "awayPts": 110.0,
+      "awayPts": 110.1,
       "homePts": 121.9,
-      "margin": 11.85,
-      "spreadHome": -11.9,
-      "total": 231.9,
-      "pace": 104.2,
-      "homeWinProb": 0.8007,
-      "fairMlHome": -402,
-      "fairMlAway": 402,
+      "margin": 11.8,
+      "spreadHome": -11.8,
+      "total": 232.1,
+      "pace": 104.3,
+      "homeWinProb": 0.7996,
+      "fairMlHome": -399,
+      "fairMlAway": 399,
       "contributions": [
         {
           "key": "offense",
-          "pts": 7.76
+          "pts": 7.19
         },
         {
           "key": "defense",
-          "pts": 3.73
+          "pts": 4.0
         },
         {
           "key": "pace",
@@ -482,13 +482,13 @@
         },
         {
           "key": "injuries",
-          "pts": -1.87
+          "pts": -1.63
         }
       ],
       "sample": {
-        "awayGP": 25,
-        "homeGP": 26,
-        "priorWeight": 0.2818
+        "awayGP": 26,
+        "homeGP": 27,
+        "priorWeight": 0.2741
       },
       "flags": [],
       "spots": {
@@ -542,9 +542,9 @@
             "pPlay": 0.0,
             "reason": "Hamstring",
             "matched": true,
-            "expMin": 35.0,
-            "value": 3.54,
-            "impactPts": 1.52
+            "expMin": 30.5,
+            "value": 3.09,
+            "impactPts": 1.32
           },
           {
             "player": "Andrew Wiggins",
@@ -553,35 +553,35 @@
             "pPlay": 0.0,
             "reason": "Personal",
             "matched": true,
-            "expMin": 21.5,
-            "value": 0.82,
-            "impactPts": 0.35
+            "expMin": 18.7,
+            "value": 0.72,
+            "impactPts": 0.31
           }
         ]
       }
     },
     {
       "gameId": "20261220-UTA-CLE",
-      "generatedAt": "2026-12-19T03:27:16Z",
-      "ratingsAsOf": "2026-12-19T03:27:16Z",
+      "generatedAt": "2026-12-19T03:37:21Z",
+      "ratingsAsOf": "2026-12-19T03:37:21Z",
       "modelVersion": "v2.0",
       "awayPts": 111.9,
       "homePts": 121.4,
-      "margin": 9.52,
-      "spreadHome": -9.5,
+      "margin": 9.57,
+      "spreadHome": -9.6,
       "total": 233.3,
       "pace": 103.1,
-      "homeWinProb": 0.7512,
-      "fairMlHome": -302,
-      "fairMlAway": 302,
+      "homeWinProb": 0.7522,
+      "fairMlHome": -304,
+      "fairMlAway": 304,
       "contributions": [
         {
           "key": "offense",
-          "pts": 6.26
+          "pts": 6.34
         },
         {
           "key": "defense",
-          "pts": 0.4
+          "pts": 0.37
         },
         {
           "key": "pace",
@@ -666,26 +666,26 @@
     },
     {
       "gameId": "20261220-OKC-ATL",
-      "generatedAt": "2026-12-19T03:27:16Z",
-      "ratingsAsOf": "2026-12-19T03:27:16Z",
+      "generatedAt": "2026-12-19T03:37:21Z",
+      "ratingsAsOf": "2026-12-19T03:37:21Z",
       "modelVersion": "v2.0",
       "awayPts": 107.1,
       "homePts": 105.7,
-      "margin": -1.38,
+      "margin": -1.35,
       "spreadHome": 1.4,
       "total": 212.8,
       "pace": 103.4,
-      "homeWinProb": 0.4608,
+      "homeWinProb": 0.4617,
       "fairMlHome": 117,
       "fairMlAway": -117,
       "contributions": [
         {
           "key": "offense",
-          "pts": -1.68
+          "pts": -1.66
         },
         {
           "key": "defense",
-          "pts": 0.92
+          "pts": 0.93
         },
         {
           "key": "pace",
@@ -861,30 +861,30 @@
     },
     {
       "gameId": "20261220-SAS-NOP",
-      "generatedAt": "2026-12-19T03:27:16Z",
-      "ratingsAsOf": "2026-12-19T03:27:16Z",
+      "generatedAt": "2026-12-19T03:37:21Z",
+      "ratingsAsOf": "2026-12-19T03:37:21Z",
       "modelVersion": "v2.0",
-      "awayPts": 116.7,
-      "homePts": 106.4,
-      "margin": -10.29,
+      "awayPts": 116.6,
+      "homePts": 106.3,
+      "margin": -10.3,
       "spreadHome": 10.3,
-      "total": 223.0,
-      "pace": 102.0,
-      "homeWinProb": 0.2319,
-      "fairMlHome": 331,
-      "fairMlAway": -331,
+      "total": 222.9,
+      "pace": 101.9,
+      "homeWinProb": 0.2316,
+      "fairMlHome": 332,
+      "fairMlAway": -332,
       "contributions": [
         {
           "key": "offense",
-          "pts": -4.77
+          "pts": -4.52
         },
         {
           "key": "defense",
-          "pts": -8.55
+          "pts": -8.82
         },
         {
           "key": "pace",
-          "pts": -0.14
+          "pts": -0.12
         },
         {
           "key": "home",
@@ -900,9 +900,9 @@
         }
       ],
       "sample": {
-        "awayGP": 29,
-        "homeGP": 28,
-        "priorWeight": 0.2598
+        "awayGP": 30,
+        "homeGP": 29,
+        "priorWeight": 0.2532
       },
       "flags": [],
       "spots": {
@@ -998,22 +998,22 @@
     },
     {
       "gameId": "20261220-DET-BOS",
-      "generatedAt": "2026-12-19T03:27:16Z",
-      "ratingsAsOf": "2026-12-19T03:27:16Z",
+      "generatedAt": "2026-12-19T03:37:21Z",
+      "ratingsAsOf": "2026-12-19T03:37:21Z",
       "modelVersion": "v2.0",
       "awayPts": 96.2,
       "homePts": 107.8,
-      "margin": 11.6,
+      "margin": 11.61,
       "spreadHome": -11.6,
       "total": 203.9,
       "pace": 97.4,
-      "homeWinProb": 0.7955,
-      "fairMlHome": -389,
-      "fairMlAway": 389,
+      "homeWinProb": 0.7958,
+      "fairMlHome": -390,
+      "fairMlAway": 390,
       "contributions": [
         {
           "key": "offense",
-          "pts": 2.87
+          "pts": 2.88
         },
         {
           "key": "defense",
@@ -1124,30 +1124,30 @@
     },
     {
       "gameId": "20261220-GSW-MIL",
-      "generatedAt": "2026-12-19T03:27:16Z",
-      "ratingsAsOf": "2026-12-19T03:27:16Z",
+      "generatedAt": "2026-12-19T03:37:21Z",
+      "ratingsAsOf": "2026-12-19T03:37:21Z",
       "modelVersion": "v2.0",
       "awayPts": 109.3,
-      "homePts": 106.9,
-      "margin": -2.45,
-      "spreadHome": 2.4,
-      "total": 216.2,
-      "pace": 101.4,
-      "homeWinProb": 0.4307,
-      "fairMlHome": 132,
-      "fairMlAway": -132,
+      "homePts": 107.3,
+      "margin": -2.08,
+      "spreadHome": 2.1,
+      "total": 216.6,
+      "pace": 101.5,
+      "homeWinProb": 0.4411,
+      "fairMlHome": 127,
+      "fairMlAway": -127,
       "contributions": [
         {
           "key": "offense",
-          "pts": -2.3
+          "pts": -2.35
         },
         {
           "key": "defense",
-          "pts": -5.39
+          "pts": -5.31
         },
         {
           "key": "pace",
-          "pts": -0.03
+          "pts": -0.04
         },
         {
           "key": "home",
@@ -1159,13 +1159,13 @@
         },
         {
           "key": "injuries",
-          "pts": 3.5
+          "pts": 3.84
         }
       ],
       "sample": {
         "awayGP": 27,
-        "homeGP": 28,
-        "priorWeight": 0.2667
+        "homeGP": 29,
+        "priorWeight": 0.2633
       },
       "flags": [],
       "spots": {
@@ -1252,9 +1252,9 @@
             "pPlay": 0.0,
             "reason": "Foot Soreness",
             "matched": true,
-            "expMin": 31.8,
-            "value": 6.0,
-            "impactPts": 2.58
+            "expMin": 27.6,
+            "value": 5.22,
+            "impactPts": 2.24
           },
           {
             "player": "Jaime Jaquez Jr.",
@@ -1305,30 +1305,30 @@
     },
     {
       "gameId": "20261220-IND-LAC",
-      "generatedAt": "2026-12-19T03:27:16Z",
-      "ratingsAsOf": "2026-12-19T03:27:16Z",
+      "generatedAt": "2026-12-19T03:37:21Z",
+      "ratingsAsOf": "2026-12-19T03:37:21Z",
       "modelVersion": "v2.0",
-      "awayPts": 109.2,
-      "homePts": 109.4,
-      "margin": 0.25,
-      "spreadHome": -0.2,
-      "total": 218.6,
-      "pace": 100.9,
-      "homeWinProb": 0.5071,
-      "fairMlHome": -103,
-      "fairMlAway": 103,
+      "awayPts": 109.1,
+      "homePts": 109.2,
+      "margin": 0.11,
+      "spreadHome": -0.1,
+      "total": 218.4,
+      "pace": 101.1,
+      "homeWinProb": 0.5032,
+      "fairMlHome": -101,
+      "fairMlAway": 101,
       "contributions": [
         {
           "key": "offense",
-          "pts": -0.74
+          "pts": -1.13
         },
         {
           "key": "defense",
-          "pts": -0.74
+          "pts": -0.49
         },
         {
           "key": "pace",
-          "pts": 0.0
+          "pts": -0.0
         },
         {
           "key": "home",
@@ -1345,8 +1345,8 @@
       ],
       "sample": {
         "awayGP": 27,
-        "homeGP": 25,
-        "priorWeight": 0.278
+        "homeGP": 26,
+        "priorWeight": 0.2741
       },
       "flags": [
         "long_travel_away",
