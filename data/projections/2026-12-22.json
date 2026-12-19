@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261222-TOR-WAS",
-      "generatedAt": "2026-12-19T17:53:21Z",
+      "generatedAt": "2026-12-19T19:23:52Z",
       "ratingsAsOf": "2026-12-19T06:56:49Z",
       "modelVersion": "v2.0",
       "awayPts": 111.1,
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-19T17:53:21Z",
+        "reportPulledAt": "2026-12-19T19:23:52Z",
         "source": "espn",
         "away": [
           {
@@ -129,18 +129,18 @@
     },
     {
       "gameId": "20261222-DET-OKC",
-      "generatedAt": "2026-12-19T17:53:21Z",
+      "generatedAt": "2026-12-19T19:23:52Z",
       "ratingsAsOf": "2026-12-19T06:56:49Z",
       "modelVersion": "v2.0",
       "awayPts": 101.6,
-      "homePts": 103.0,
-      "margin": 1.43,
-      "spreadHome": -1.4,
-      "total": 204.6,
+      "homePts": 101.1,
+      "margin": -0.47,
+      "spreadHome": 0.5,
+      "total": 202.7,
       "pace": 99.5,
-      "homeWinProb": 0.5405,
-      "fairMlHome": -118,
-      "fairMlAway": 118,
+      "homeWinProb": 0.4866,
+      "fairMlHome": 105,
+      "fairMlAway": -105,
       "contributions": [
         {
           "key": "offense",
@@ -164,7 +164,7 @@
         },
         {
           "key": "injuries",
-          "pts": 0.41
+          "pts": -1.49
         }
       ],
       "sample": {
@@ -192,7 +192,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-19T17:53:21Z",
+        "reportPulledAt": "2026-12-19T19:23:52Z",
         "source": "espn",
         "away": [
           {
@@ -264,6 +264,17 @@
             "impactPts": 2.21
           },
           {
+            "player": "Ajay Mitchell",
+            "team": "OKC",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee",
+            "matched": true,
+            "expMin": 28.8,
+            "value": 4.44,
+            "impactPts": 1.9
+          },
+          {
             "player": "Cason Wallace",
             "team": "OKC",
             "status": "out",
@@ -290,7 +301,7 @@
     },
     {
       "gameId": "20261222-DAL-GSW",
-      "generatedAt": "2026-12-19T17:53:21Z",
+      "generatedAt": "2026-12-19T19:23:52Z",
       "ratingsAsOf": "2026-12-19T06:56:49Z",
       "modelVersion": "v2.0",
       "awayPts": 109.0,
@@ -354,7 +365,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-19T17:53:21Z",
+        "reportPulledAt": "2026-12-19T19:23:52Z",
         "source": "espn",
         "away": [
           {
