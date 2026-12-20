@@ -3,18 +3,18 @@
   "games": [
     {
       "gameId": "20261221-NYK-CLE",
-      "generatedAt": "2026-12-20T10:46:29Z",
+      "generatedAt": "2026-12-20T16:06:02Z",
       "ratingsAsOf": "2026-12-20T10:46:29Z",
       "modelVersion": "v2.0",
-      "awayPts": 113.5,
+      "awayPts": 113.3,
       "homePts": 108.3,
-      "margin": -5.19,
-      "spreadHome": 5.2,
-      "total": 221.7,
+      "margin": -5.07,
+      "spreadHome": 5.1,
+      "total": 221.6,
       "pace": 98.6,
-      "homeWinProb": 0.356,
-      "fairMlHome": 181,
-      "fairMlAway": -181,
+      "homeWinProb": 0.3591,
+      "fairMlHome": 178,
+      "fairMlAway": -178,
       "contributions": [
         {
           "key": "offense",
@@ -38,7 +38,7 @@
         },
         {
           "key": "injuries",
-          "pts": 0.07
+          "pts": 0.19
         }
       ],
       "sample": {
@@ -67,7 +67,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-20T01:57:21Z",
+        "reportPulledAt": "2026-12-20T16:06:02Z",
         "source": "espn",
         "away": [
           {
@@ -80,6 +80,17 @@
             "expMin": 18.1,
             "value": 0.39,
             "impactPts": 0.17
+          },
+          {
+            "player": "Landry Shamet",
+            "team": "NYK",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Calf",
+            "matched": true,
+            "expMin": 26.3,
+            "value": 0.55,
+            "impactPts": 0.12
           },
           {
             "player": "Jordan Clarkson",
@@ -121,18 +132,18 @@
     },
     {
       "gameId": "20261221-PHI-CHA",
-      "generatedAt": "2026-12-20T10:46:29Z",
+      "generatedAt": "2026-12-20T16:06:02Z",
       "ratingsAsOf": "2026-12-20T10:46:29Z",
       "modelVersion": "v2.0",
-      "awayPts": 108.0,
+      "awayPts": 107.9,
       "homePts": 104.4,
-      "margin": -3.6,
-      "spreadHome": 3.6,
-      "total": 212.4,
+      "margin": -3.48,
+      "spreadHome": 3.5,
+      "total": 212.2,
       "pace": 96.9,
-      "homeWinProb": 0.399,
-      "fairMlHome": 151,
-      "fairMlAway": -151,
+      "homeWinProb": 0.4023,
+      "fairMlHome": 149,
+      "fairMlAway": -149,
       "contributions": [
         {
           "key": "offense",
@@ -156,7 +167,7 @@
         },
         {
           "key": "injuries",
-          "pts": -1.89
+          "pts": -1.77
         }
       ],
       "sample": {
@@ -184,9 +195,20 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-20T01:57:21Z",
+        "reportPulledAt": "2026-12-20T16:06:02Z",
         "source": "espn",
         "away": [
+          {
+            "player": "Jabari Walker",
+            "team": "PHI",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Illness",
+            "matched": true,
+            "expMin": 13.9,
+            "value": 0.54,
+            "impactPts": 0.12
+          },
           {
             "player": "Ariel Hukporti",
             "team": "PHI",
@@ -216,18 +238,18 @@
     },
     {
       "gameId": "20261221-SAC-ORL",
-      "generatedAt": "2026-12-20T10:46:29Z",
+      "generatedAt": "2026-12-20T16:06:02Z",
       "ratingsAsOf": "2026-12-20T10:46:29Z",
       "modelVersion": "v2.0",
       "awayPts": 103.3,
-      "homePts": 108.8,
-      "margin": 5.49,
-      "spreadHome": -5.5,
-      "total": 212.0,
+      "homePts": 108.2,
+      "margin": 4.89,
+      "spreadHome": -4.9,
+      "total": 211.4,
       "pace": 99.7,
-      "homeWinProb": 0.6521,
-      "fairMlHome": -187,
-      "fairMlAway": 187,
+      "homeWinProb": 0.6362,
+      "fairMlHome": -175,
+      "fairMlAway": 175,
       "contributions": [
         {
           "key": "offense",
@@ -251,7 +273,7 @@
         },
         {
           "key": "injuries",
-          "pts": -7.01
+          "pts": -7.61
         }
       ],
       "sample": {
@@ -281,7 +303,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-20T01:57:21Z",
+        "reportPulledAt": "2026-12-20T16:06:02Z",
         "source": "espn",
         "away": [
           {
@@ -331,6 +353,17 @@
             "impactPts": 3.4
           },
           {
+            "player": "Goga Bitadze",
+            "team": "ORL",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Shoulder",
+            "matched": true,
+            "expMin": 24.4,
+            "value": 2.8,
+            "impactPts": 0.6
+          },
+          {
             "player": "Noah Penda",
             "team": "ORL",
             "status": "out",
@@ -368,18 +401,18 @@
     },
     {
       "gameId": "20261221-CHI-MIA",
-      "generatedAt": "2026-12-20T10:46:29Z",
+      "generatedAt": "2026-12-20T16:06:02Z",
       "ratingsAsOf": "2026-12-20T10:46:29Z",
       "modelVersion": "v2.0",
-      "awayPts": 114.4,
+      "awayPts": 115.4,
       "homePts": 123.4,
-      "margin": 9.03,
-      "spreadHome": -9.0,
-      "total": 237.8,
+      "margin": 8.0,
+      "spreadHome": -8.0,
+      "total": 238.8,
       "pace": 106.5,
-      "homeWinProb": 0.7399,
-      "fairMlHome": -284,
-      "fairMlAway": 284,
+      "homeWinProb": 0.7155,
+      "fairMlHome": -251,
+      "fairMlAway": 251,
       "contributions": [
         {
           "key": "offense",
@@ -403,7 +436,7 @@
         },
         {
           "key": "injuries",
-          "pts": 3.11
+          "pts": 2.08
         }
       ],
       "sample": {
@@ -434,20 +467,9 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-20T01:57:21Z",
+        "reportPulledAt": "2026-12-20T16:06:02Z",
         "source": "espn",
         "away": [
-          {
-            "player": "Jalen Smith",
-            "team": "CHI",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Calf Soreness",
-            "matched": true,
-            "expMin": 25.8,
-            "value": 4.11,
-            "impactPts": 1.76
-          },
           {
             "player": "Caleb Wilson",
             "team": "CHI",
@@ -460,15 +482,26 @@
             "impactPts": 1.05
           },
           {
+            "player": "Jalen Smith",
+            "team": "CHI",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Calf Soreness",
+            "matched": true,
+            "expMin": 25.8,
+            "value": 4.11,
+            "impactPts": 0.88
+          },
+          {
             "player": "Noa Essengue",
             "team": "CHI",
-            "status": "out",
-            "pPlay": 0.0,
+            "status": "questionable",
+            "pPlay": 0.5,
             "reason": "Pelvis Bruise",
             "matched": true,
             "expMin": 13.9,
             "value": 0.69,
-            "impactPts": 0.3
+            "impactPts": 0.15
           }
         ],
         "home": []
@@ -476,7 +509,7 @@
     },
     {
       "gameId": "20261221-POR-BKN",
-      "generatedAt": "2026-12-20T10:46:29Z",
+      "generatedAt": "2026-12-20T16:06:02Z",
       "ratingsAsOf": "2026-12-20T10:46:29Z",
       "modelVersion": "v2.0",
       "awayPts": 113.7,
@@ -540,7 +573,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-20T01:57:21Z",
+        "reportPulledAt": "2026-12-20T16:06:02Z",
         "source": "espn",
         "away": [
           {
@@ -594,7 +627,7 @@
     },
     {
       "gameId": "20261221-MEM-NOP",
-      "generatedAt": "2026-12-20T10:46:29Z",
+      "generatedAt": "2026-12-20T16:06:02Z",
       "ratingsAsOf": "2026-12-20T10:46:29Z",
       "modelVersion": "v2.0",
       "awayPts": 112.3,
@@ -660,7 +693,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-20T01:57:21Z",
+        "reportPulledAt": "2026-12-20T16:06:02Z",
         "source": "espn",
         "away": [
           {
@@ -758,7 +791,7 @@
     },
     {
       "gameId": "20261221-MIL-SAS",
-      "generatedAt": "2026-12-20T10:46:29Z",
+      "generatedAt": "2026-12-20T16:06:02Z",
       "ratingsAsOf": "2026-12-20T10:46:29Z",
       "modelVersion": "v2.0",
       "awayPts": 102.2,
@@ -825,7 +858,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-20T01:57:21Z",
+        "reportPulledAt": "2026-12-20T16:06:02Z",
         "source": "espn",
         "away": [
           {
@@ -901,7 +934,7 @@
     },
     {
       "gameId": "20261221-PHX-MIN",
-      "generatedAt": "2026-12-20T10:46:29Z",
+      "generatedAt": "2026-12-20T16:06:02Z",
       "ratingsAsOf": "2026-12-20T10:46:29Z",
       "modelVersion": "v2.0",
       "awayPts": 103.1,
@@ -965,7 +998,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-20T01:57:21Z",
+        "reportPulledAt": "2026-12-20T16:06:02Z",
         "source": "espn",
         "away": [
           {
@@ -1063,18 +1096,18 @@
     },
     {
       "gameId": "20261221-IND-LAL",
-      "generatedAt": "2026-12-20T10:46:29Z",
+      "generatedAt": "2026-12-20T16:06:02Z",
       "ratingsAsOf": "2026-12-20T10:46:29Z",
       "modelVersion": "v2.0",
       "awayPts": 107.5,
-      "homePts": 111.8,
-      "margin": 4.25,
-      "spreadHome": -4.3,
-      "total": 219.3,
+      "homePts": 115.4,
+      "margin": 7.87,
+      "spreadHome": -7.9,
+      "total": 222.9,
       "pace": 101.8,
-      "homeWinProb": 0.619,
-      "fairMlHome": -162,
-      "fairMlAway": 162,
+      "homeWinProb": 0.7125,
+      "fairMlHome": -248,
+      "fairMlAway": 248,
       "contributions": [
         {
           "key": "offense",
@@ -1098,7 +1131,7 @@
         },
         {
           "key": "injuries",
-          "pts": -5.01
+          "pts": -1.39
         }
       ],
       "sample": {
@@ -1127,7 +1160,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-20T01:57:21Z",
+        "reportPulledAt": "2026-12-20T16:06:02Z",
         "source": "espn",
         "away": [
           {
@@ -1179,30 +1212,30 @@
           {
             "player": "Luka Doncic",
             "team": "LAL",
-            "status": "out",
-            "pPlay": 0.0,
+            "status": "questionable",
+            "pPlay": 0.5,
             "reason": "Calf Bruise",
             "matched": true,
             "expMin": 36.6,
             "value": 16.24,
-            "impactPts": 6.97
+            "impactPts": 3.49
           },
           {
             "player": "Matisse Thybulle",
             "team": "LAL",
-            "status": "out",
-            "pPlay": 0.0,
+            "status": "questionable",
+            "pPlay": 0.5,
             "reason": "Knee Bruise",
             "matched": true,
             "expMin": 21.4,
             "value": 0.66,
-            "impactPts": 0.28
+            "impactPts": 0.14
           },
           {
             "player": "Adou Thiero",
             "team": "LAL",
-            "status": "out",
-            "pPlay": 0.0,
+            "status": "questionable",
+            "pPlay": 0.5,
             "reason": "Face",
             "matched": true,
             "expMin": 7.3,
@@ -1225,18 +1258,18 @@
     },
     {
       "gameId": "20261221-DEN-LAC",
-      "generatedAt": "2026-12-20T10:46:29Z",
+      "generatedAt": "2026-12-20T16:06:02Z",
       "ratingsAsOf": "2026-12-20T10:46:29Z",
       "modelVersion": "v2.0",
-      "awayPts": 113.5,
+      "awayPts": 113.8,
       "homePts": 109.0,
-      "margin": -4.49,
-      "spreadHome": 4.5,
-      "total": 222.5,
+      "margin": -4.78,
+      "spreadHome": 4.8,
+      "total": 222.8,
       "pace": 99.8,
-      "homeWinProb": 0.3747,
-      "fairMlHome": 167,
-      "fairMlAway": -167,
+      "homeWinProb": 0.3669,
+      "fairMlHome": 173,
+      "fairMlAway": -173,
       "contributions": [
         {
           "key": "offense",
@@ -1260,7 +1293,7 @@
         },
         {
           "key": "injuries",
-          "pts": -1.77
+          "pts": -2.06
         }
       ],
       "sample": {
@@ -1289,19 +1322,19 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-20T01:57:21Z",
+        "reportPulledAt": "2026-12-20T16:06:02Z",
         "source": "espn",
         "away": [
           {
             "player": "Trevon Brazile",
             "team": "DEN",
-            "status": "out",
-            "pPlay": 0.0,
+            "status": "questionable",
+            "pPlay": 0.5,
             "reason": "Thumb Sprain",
             "matched": true,
             "expMin": 18.6,
             "value": 1.35,
-            "impactPts": 0.58
+            "impactPts": 0.29
           }
         ],
         "home": [
