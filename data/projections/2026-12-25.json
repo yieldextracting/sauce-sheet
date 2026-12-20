@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261225-SAS-NYK",
-      "generatedAt": "2026-12-20T21:48:49Z",
+      "generatedAt": "2026-12-20T22:08:55Z",
       "ratingsAsOf": "2026-12-20T10:46:29Z",
       "modelVersion": "v2.0",
       "awayPts": 104.3,
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-20T21:48:49Z",
+        "reportPulledAt": "2026-12-20T22:08:55Z",
         "source": "espn",
         "away": [
           {
@@ -151,7 +151,7 @@
     },
     {
       "gameId": "20261225-MIA-BOS",
-      "generatedAt": "2026-12-20T21:48:49Z",
+      "generatedAt": "2026-12-20T22:08:55Z",
       "ratingsAsOf": "2026-12-20T10:46:29Z",
       "modelVersion": "v2.0",
       "awayPts": 108.4,
@@ -214,7 +214,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-20T21:48:49Z",
+        "reportPulledAt": "2026-12-20T22:08:55Z",
         "source": "espn",
         "away": [],
         "home": []
@@ -222,18 +222,18 @@
     },
     {
       "gameId": "20261225-PHI-LAL",
-      "generatedAt": "2026-12-20T21:48:49Z",
+      "generatedAt": "2026-12-20T22:08:55Z",
       "ratingsAsOf": "2026-12-20T10:46:29Z",
       "modelVersion": "v2.0",
-      "awayPts": 109.9,
+      "awayPts": 106.0,
       "homePts": 117.3,
-      "margin": 7.41,
-      "spreadHome": -7.4,
-      "total": 227.2,
+      "margin": 11.26,
+      "spreadHome": -11.3,
+      "total": 223.3,
       "pace": 100.4,
-      "homeWinProb": 0.701,
-      "fairMlHome": -234,
-      "fairMlAway": 234,
+      "homeWinProb": 0.7886,
+      "fairMlHome": -373,
+      "fairMlAway": 373,
       "contributions": [
         {
           "key": "offense",
@@ -257,7 +257,7 @@
         },
         {
           "key": "injuries",
-          "pts": 0.0
+          "pts": 3.85
         }
       ],
       "sample": {
@@ -285,9 +285,20 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-20T21:48:49Z",
+        "reportPulledAt": "2026-12-20T22:08:55Z",
         "source": "espn",
         "away": [
+          {
+            "player": "Joel Embiid",
+            "team": "PHI",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Ankle Sprain",
+            "matched": true,
+            "expMin": 31.5,
+            "value": 8.97,
+            "impactPts": 3.85
+          },
           {
             "player": "Ariel Hukporti",
             "team": "PHI",
@@ -317,7 +328,7 @@
     },
     {
       "gameId": "20261225-OKC-MIN",
-      "generatedAt": "2026-12-20T21:48:49Z",
+      "generatedAt": "2026-12-20T22:08:55Z",
       "ratingsAsOf": "2026-12-20T10:46:29Z",
       "modelVersion": "v2.0",
       "awayPts": 100.5,
@@ -381,7 +392,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-20T21:48:49Z",
+        "reportPulledAt": "2026-12-20T22:08:55Z",
         "source": "espn",
         "away": [
           {
@@ -501,7 +512,7 @@
     },
     {
       "gameId": "20261225-DEN-GSW",
-      "generatedAt": "2026-12-20T21:48:49Z",
+      "generatedAt": "2026-12-20T22:08:55Z",
       "ratingsAsOf": "2026-12-20T10:46:29Z",
       "modelVersion": "v2.0",
       "awayPts": 113.0,
@@ -564,7 +575,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-20T21:48:49Z",
+        "reportPulledAt": "2026-12-20T22:08:55Z",
         "source": "espn",
         "away": [],
         "home": [
