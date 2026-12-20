@@ -9412,9 +9412,9 @@
     }
   },
   "20261219-LAL-DEN": {
-    "takenAt": "2026-12-20T00:26:54Z",
+    "takenAt": "2026-12-20T01:27:12Z",
     "provider": "espn",
-    "snapshot": "data/lines/snapshots/2026-12-19/20261220T0026Z.json",
+    "snapshot": "data/lines/snapshots/2026-12-19/20261220T0127Z.json",
     "gameId": "20261219-LAL-DEN",
     "oddsEventId": null,
     "books": [
@@ -9428,7 +9428,7 @@
         "underPrice": -112,
         "mlHome": -264,
         "mlAway": 217,
-        "lastUpdate": "2026-12-20T00:26:54Z"
+        "lastUpdate": "2026-12-20T01:27:12Z"
       }
     ],
     "consensus": {
@@ -9486,6 +9486,110 @@
     "consensus": {
       "spreadHome": 4.5,
       "total": 213.5,
+      "nBooks": 1
+    }
+  },
+  "20261220-HOU-TOR": {
+    "takenAt": "2026-12-20T01:27:12Z",
+    "provider": "espn",
+    "snapshot": "data/lines/snapshots/2026-12-19/20261220T0127Z.json",
+    "gameId": "20261220-HOU-TOR",
+    "oddsEventId": null,
+    "books": [
+      {
+        "book": "DraftKings",
+        "spreadHome": 7.5,
+        "spreadHomePrice": -106,
+        "spreadAwayPrice": -114,
+        "total": 221.5,
+        "overPrice": -110,
+        "underPrice": -110,
+        "mlHome": 249,
+        "mlAway": -308,
+        "lastUpdate": "2026-12-20T01:27:12Z"
+      }
+    ],
+    "consensus": {
+      "spreadHome": 7.5,
+      "total": 221.5,
+      "nBooks": 1
+    }
+  },
+  "20261220-PHX-MEM": {
+    "takenAt": "2026-12-20T01:27:12Z",
+    "provider": "espn",
+    "snapshot": "data/lines/snapshots/2026-12-19/20261220T0127Z.json",
+    "gameId": "20261220-PHX-MEM",
+    "oddsEventId": null,
+    "books": [
+      {
+        "book": "DraftKings",
+        "spreadHome": -4.5,
+        "spreadHomePrice": -113,
+        "spreadAwayPrice": -107,
+        "total": 222.5,
+        "overPrice": -110,
+        "underPrice": -109,
+        "mlHome": -181,
+        "mlAway": 152,
+        "lastUpdate": "2026-12-20T01:27:12Z"
+      }
+    ],
+    "consensus": {
+      "spreadHome": -4.5,
+      "total": 222.5,
+      "nBooks": 1
+    }
+  },
+  "20261220-SAC-MIA": {
+    "takenAt": "2026-12-20T01:27:12Z",
+    "provider": "espn",
+    "snapshot": "data/lines/snapshots/2026-12-19/20261220T0127Z.json",
+    "gameId": "20261220-SAC-MIA",
+    "oddsEventId": null,
+    "books": [
+      {
+        "book": "DraftKings",
+        "spreadHome": -13.5,
+        "spreadHomePrice": -110,
+        "spreadAwayPrice": -110,
+        "total": 234.5,
+        "overPrice": -110,
+        "underPrice": -110,
+        "mlHome": -660,
+        "mlAway": 480,
+        "lastUpdate": "2026-12-20T01:27:12Z"
+      }
+    ],
+    "consensus": {
+      "spreadHome": -13.5,
+      "total": 234.5,
+      "nBooks": 1
+    }
+  },
+  "20261220-UTA-CLE": {
+    "takenAt": "2026-12-20T01:27:12Z",
+    "provider": "espn",
+    "snapshot": "data/lines/snapshots/2026-12-19/20261220T0127Z.json",
+    "gameId": "20261220-UTA-CLE",
+    "oddsEventId": null,
+    "books": [
+      {
+        "book": "DraftKings",
+        "spreadHome": -8.5,
+        "spreadHomePrice": -113,
+        "spreadAwayPrice": -107,
+        "total": 237.5,
+        "overPrice": -110,
+        "underPrice": -110,
+        "mlHome": -332,
+        "mlAway": 267,
+        "lastUpdate": "2026-12-20T01:27:12Z"
+      }
+    ],
+    "consensus": {
+      "spreadHome": -8.5,
+      "total": 237.5,
       "nBooks": 1
     }
   }
