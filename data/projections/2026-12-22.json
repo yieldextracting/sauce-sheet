@@ -3,26 +3,26 @@
   "games": [
     {
       "gameId": "20261222-TOR-WAS",
-      "generatedAt": "2026-12-20T22:29:01Z",
-      "ratingsAsOf": "2026-12-20T10:46:29Z",
+      "generatedAt": "2026-12-20T22:39:04Z",
+      "ratingsAsOf": "2026-12-20T22:39:04Z",
       "modelVersion": "v2.0",
-      "awayPts": 105.7,
-      "homePts": 107.9,
-      "margin": 2.2,
+      "awayPts": 105.4,
+      "homePts": 107.6,
+      "margin": 2.19,
       "spreadHome": -2.2,
-      "total": 213.6,
+      "total": 213.1,
       "pace": 100.6,
-      "homeWinProb": 0.5623,
+      "homeWinProb": 0.562,
       "fairMlHome": -128,
       "fairMlAway": 128,
       "contributions": [
         {
           "key": "offense",
-          "pts": -3.34
+          "pts": -3.6
         },
         {
           "key": "defense",
-          "pts": -3.78
+          "pts": -3.53
         },
         {
           "key": "pace",
@@ -43,8 +43,8 @@
       ],
       "sample": {
         "awayGP": 27,
-        "homeGP": 28,
-        "priorWeight": 0.2667
+        "homeGP": 29,
+        "priorWeight": 0.2633
       },
       "flags": [],
       "spots": {
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-20T22:29:01Z",
+        "reportPulledAt": "2026-12-20T22:39:04Z",
         "source": "espn",
         "away": [
           {
@@ -162,10 +162,10 @@
     },
     {
       "gameId": "20261222-DET-OKC",
-      "generatedAt": "2026-12-20T22:29:01Z",
-      "ratingsAsOf": "2026-12-20T10:46:29Z",
+      "generatedAt": "2026-12-20T22:39:04Z",
+      "ratingsAsOf": "2026-12-20T22:39:04Z",
       "modelVersion": "v2.0",
-      "awayPts": 98.2,
+      "awayPts": 98.3,
       "homePts": 100.6,
       "margin": 2.33,
       "spreadHome": -2.3,
@@ -181,7 +181,7 @@
         },
         {
           "key": "defense",
-          "pts": -1.68
+          "pts": -1.67
         },
         {
           "key": "pace",
@@ -225,7 +225,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-20T22:29:01Z",
+        "reportPulledAt": "2026-12-20T22:39:04Z",
         "source": "espn",
         "away": [
           {
@@ -341,6 +341,17 @@
             "impactPts": 0.18
           },
           {
+            "player": "Jaylin Williams",
+            "team": "OKC",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Back Spasms",
+            "matched": true,
+            "expMin": 16.2,
+            "value": 0.0,
+            "impactPts": 0.0
+          },
+          {
             "player": "Thomas Sorber",
             "team": "OKC",
             "status": "out",
@@ -356,8 +367,8 @@
     },
     {
       "gameId": "20261222-DAL-GSW",
-      "generatedAt": "2026-12-20T22:29:01Z",
-      "ratingsAsOf": "2026-12-20T10:46:29Z",
+      "generatedAt": "2026-12-20T22:39:04Z",
+      "ratingsAsOf": "2026-12-20T22:39:04Z",
       "modelVersion": "v2.0",
       "awayPts": 111.2,
       "homePts": 105.6,
@@ -371,11 +382,11 @@
       "contributions": [
         {
           "key": "offense",
-          "pts": -0.34
+          "pts": -0.35
         },
         {
           "key": "defense",
-          "pts": -0.56
+          "pts": -0.54
         },
         {
           "key": "pace",
@@ -420,7 +431,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-20T22:29:01Z",
+        "reportPulledAt": "2026-12-20T22:39:04Z",
         "source": "espn",
         "away": [
           {
