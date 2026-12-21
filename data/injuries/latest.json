@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-21T01:50:03Z",
+  "pulledAt": "2026-12-21T19:57:03Z",
   "source": "espn",
   "reportStamp": null,
   "ok": true,
@@ -75,11 +75,55 @@
       "player": "Neemias Queta",
       "key": "neemiasqueta",
       "team": "BOS",
-      "status": "out",
-      "pPlay": 0.0,
+      "status": "questionable",
+      "pPlay": 0.5,
       "reason": "Knee Bruise",
       "espnId": "4397424",
       "gameId": null,
+      "source": "espn"
+    },
+    {
+      "player": "Egor Demin",
+      "key": "egordemin",
+      "team": "BKN",
+      "status": "questionable",
+      "pPlay": 0.5,
+      "reason": "Hip Bruise",
+      "espnId": "5175643",
+      "gameId": "20261221-POR-BKN",
+      "source": "espn"
+    },
+    {
+      "player": "Day'Ron Sharpe",
+      "key": "dayronsharpe",
+      "team": "BKN",
+      "status": "questionable",
+      "pPlay": 0.5,
+      "reason": "Hip",
+      "espnId": "4432194",
+      "gameId": "20261221-POR-BKN",
+      "source": "espn"
+    },
+    {
+      "player": "Mikel Brown Jr.",
+      "key": "mikelbrownjr",
+      "team": "BKN",
+      "status": "out",
+      "pPlay": 0.0,
+      "reason": "Rest",
+      "espnId": "5101761",
+      "gameId": "20261221-POR-BKN",
+      "source": "espn"
+    },
+    {
+      "player": "Trey Murphy III",
+      "key": "treymurphyiii",
+      "team": "BKN",
+      "status": "out",
+      "pPlay": 0.0,
+      "reason": "Rest",
+      "espnId": "4397688",
+      "gameId": "20261221-POR-BKN",
       "source": "espn"
     },
     {
@@ -149,6 +193,17 @@
       "source": "espn"
     },
     {
+      "player": "Peyton Watson",
+      "key": "peytonwatson",
+      "team": "CLE",
+      "status": "questionable",
+      "pPlay": 0.5,
+      "reason": "Back Soreness",
+      "espnId": "4576087",
+      "gameId": "20261221-NYK-CLE",
+      "source": "espn"
+    },
+    {
       "player": "Nae'Qwan Tomlin",
       "key": "naeqwantomlin",
       "team": "CLE",
@@ -163,55 +218,11 @@
       "player": "Kyrie Irving",
       "key": "kyrieirving",
       "team": "DAL",
-      "status": "questionable",
-      "pPlay": 0.5,
+      "status": "out",
+      "pPlay": 0.0,
       "reason": "Knee Not Specified",
       "espnId": "6442",
-      "gameId": null,
-      "source": "espn"
-    },
-    {
-      "player": "Sergio de Larrea",
-      "key": "sergiodelarrea",
-      "team": "DAL",
-      "status": "out",
-      "pPlay": 0.0,
-      "reason": "Knee Strain",
-      "espnId": "5279129",
-      "gameId": null,
-      "source": "espn"
-    },
-    {
-      "player": "Tarik Biberovic",
-      "key": "tarikbiberovic",
-      "team": "DAL",
-      "status": "out",
-      "pPlay": 0.0,
-      "reason": "Heel Inflammation",
-      "espnId": "5148538",
-      "gameId": null,
-      "source": "espn"
-    },
-    {
-      "player": "Jett Howard",
-      "key": "jetthoward",
-      "team": "DAL",
-      "status": "out",
-      "pPlay": 0.0,
-      "reason": "Knee Sprain",
-      "espnId": "5105806",
-      "gameId": null,
-      "source": "espn"
-    },
-    {
-      "player": "P.J. Washington",
-      "key": "pjwashington",
-      "team": "DAL",
-      "status": "out",
-      "pPlay": 0.0,
-      "reason": "Finger Sprain",
-      "espnId": "4278078",
-      "gameId": null,
+      "gameId": "20261222-DAL-GSW",
       "source": "espn"
     },
     {
@@ -222,7 +233,51 @@
       "pPlay": 0.0,
       "reason": "Foot Surgery",
       "espnId": "4683688",
-      "gameId": null,
+      "gameId": "20261222-DAL-GSW",
+      "source": "espn"
+    },
+    {
+      "player": "Sergio de Larrea",
+      "key": "sergiodelarrea",
+      "team": "DAL",
+      "status": "out",
+      "pPlay": 0.0,
+      "reason": "Knee Strain",
+      "espnId": "5279129",
+      "gameId": "20261222-DAL-GSW",
+      "source": "espn"
+    },
+    {
+      "player": "Tarik Biberovic",
+      "key": "tarikbiberovic",
+      "team": "DAL",
+      "status": "out",
+      "pPlay": 0.0,
+      "reason": "Heel Inflammation",
+      "espnId": "5148538",
+      "gameId": "20261222-DAL-GSW",
+      "source": "espn"
+    },
+    {
+      "player": "Jett Howard",
+      "key": "jetthoward",
+      "team": "DAL",
+      "status": "out",
+      "pPlay": 0.0,
+      "reason": "Knee Sprain",
+      "espnId": "5105806",
+      "gameId": "20261222-DAL-GSW",
+      "source": "espn"
+    },
+    {
+      "player": "P.J. Washington",
+      "key": "pjwashington",
+      "team": "DAL",
+      "status": "out",
+      "pPlay": 0.0,
+      "reason": "Finger Sprain",
+      "espnId": "4278078",
+      "gameId": "20261222-DAL-GSW",
       "source": "espn"
     },
     {
@@ -240,11 +295,11 @@
       "player": "Jalen Duren",
       "key": "jalenduren",
       "team": "DET",
-      "status": "out",
-      "pPlay": 0.0,
+      "status": "questionable",
+      "pPlay": 0.5,
       "reason": "Hamstring",
       "espnId": "4433621",
-      "gameId": null,
+      "gameId": "20261222-DET-OKC",
       "source": "espn"
     },
     {
@@ -255,7 +310,7 @@
       "pPlay": 0.0,
       "reason": "Knee",
       "espnId": "4432166",
-      "gameId": null,
+      "gameId": "20261222-DET-OKC",
       "source": "espn"
     },
     {
@@ -266,7 +321,18 @@
       "pPlay": 0.0,
       "reason": "Knee Surgery",
       "espnId": "2990962",
-      "gameId": null,
+      "gameId": "20261222-DET-OKC",
+      "source": "espn"
+    },
+    {
+      "player": "Draymond Green",
+      "key": "draymondgreen",
+      "team": "GSW",
+      "status": "questionable",
+      "pPlay": 0.5,
+      "reason": "Abdomen",
+      "espnId": "6589",
+      "gameId": "20261222-DAL-GSW",
       "source": "espn"
     },
     {
@@ -277,18 +343,7 @@
       "pPlay": 0.0,
       "reason": "Knee Soreness",
       "espnId": "4066436",
-      "gameId": null,
-      "source": "espn"
-    },
-    {
-      "player": "Draymond Green",
-      "key": "draymondgreen",
-      "team": "GSW",
-      "status": "out",
-      "pPlay": 0.0,
-      "reason": "Abdomen",
-      "espnId": "6589",
-      "gameId": null,
+      "gameId": "20261222-DAL-GSW",
       "source": "espn"
     },
     {
@@ -299,7 +354,7 @@
       "pPlay": 0.0,
       "reason": "Knee Surgery",
       "espnId": "4432171",
-      "gameId": null,
+      "gameId": "20261222-DAL-GSW",
       "source": "espn"
     },
     {
@@ -310,7 +365,7 @@
       "pPlay": 0.0,
       "reason": "Knee Surgery",
       "espnId": "6430",
-      "gameId": null,
+      "gameId": "20261222-DAL-GSW",
       "source": "espn"
     },
     {
@@ -321,6 +376,17 @@
       "pPlay": 0.0,
       "reason": "Illness",
       "espnId": "3102531",
+      "gameId": "20261222-DAL-GSW",
+      "source": "espn"
+    },
+    {
+      "player": "Steven Adams",
+      "key": "stevenadams",
+      "team": "HOU",
+      "status": "questionable",
+      "pPlay": 0.5,
+      "reason": "Back",
+      "espnId": "2991235",
       "gameId": null,
       "source": "espn"
     },
@@ -336,17 +402,6 @@
       "source": "espn"
     },
     {
-      "player": "Steven Adams",
-      "key": "stevenadams",
-      "team": "HOU",
-      "status": "out",
-      "pPlay": 0.0,
-      "reason": "Back",
-      "espnId": "2991235",
-      "gameId": null,
-      "source": "espn"
-    },
-    {
       "player": "Braden Smith",
       "key": "bradensmith",
       "team": "IND",
@@ -354,7 +409,7 @@
       "pPlay": 0.5,
       "reason": "Shoulder Strain",
       "espnId": "5105854",
-      "gameId": "20261220-IND-LAC",
+      "gameId": "20261221-IND-LAL",
       "source": "espn"
     },
     {
@@ -365,7 +420,7 @@
       "pPlay": 0.0,
       "reason": "Hamstring Strain",
       "espnId": "4396993",
-      "gameId": "20261220-IND-LAC",
+      "gameId": "20261221-IND-LAL",
       "source": "espn"
     },
     {
@@ -376,7 +431,7 @@
       "pPlay": 0.0,
       "reason": "Foot Fracture",
       "espnId": "4592829",
-      "gameId": "20261220-IND-LAC",
+      "gameId": "20261221-IND-LAL",
       "source": "espn"
     },
     {
@@ -387,7 +442,18 @@
       "pPlay": 0.0,
       "reason": "Knee",
       "espnId": "4433076",
-      "gameId": "20261220-IND-LAC",
+      "gameId": "20261221-IND-LAL",
+      "source": "espn"
+    },
+    {
+      "player": "Isaiah Jackson",
+      "key": "isaiahjackson",
+      "team": "LAC",
+      "status": "questionable",
+      "pPlay": 0.5,
+      "reason": "Illness",
+      "espnId": "4432170",
+      "gameId": "20261221-DEN-LAC",
       "source": "espn"
     },
     {
@@ -398,7 +464,7 @@
       "pPlay": 0.0,
       "reason": "Toe",
       "espnId": "5108024",
-      "gameId": "20261220-IND-LAC",
+      "gameId": "20261221-DEN-LAC",
       "source": "espn"
     },
     {
@@ -409,7 +475,7 @@
       "pPlay": 0.0,
       "reason": "Not Injury Related",
       "espnId": "3064290",
-      "gameId": "20261220-IND-LAC",
+      "gameId": "20261221-DEN-LAC",
       "source": "espn"
     },
     {
@@ -420,7 +486,7 @@
       "pPlay": 0.0,
       "reason": "Knee Inflammation",
       "espnId": "6580",
-      "gameId": "20261220-IND-LAC",
+      "gameId": "20261221-DEN-LAC",
       "source": "espn"
     },
     {
@@ -431,7 +497,7 @@
       "pPlay": 0.0,
       "reason": "Shoulder Surgery",
       "espnId": "4396818",
-      "gameId": "20261220-IND-LAC",
+      "gameId": "20261221-DEN-LAC",
       "source": "espn"
     },
     {
@@ -490,6 +556,17 @@
       "source": "espn"
     },
     {
+      "player": "Isaiah Stewart",
+      "key": "isaiahstewart",
+      "team": "MEM",
+      "status": "questionable",
+      "pPlay": 0.5,
+      "reason": "Knee Soreness",
+      "espnId": "4432810",
+      "gameId": "20261221-MEM-NOP",
+      "source": "espn"
+    },
+    {
       "player": "Lawson Lovering",
       "key": "lawsonlovering",
       "team": "MEM",
@@ -537,22 +614,11 @@
       "player": "Andrew Wiggins",
       "key": "andrewwiggins",
       "team": "MIA",
-      "status": "out",
-      "pPlay": 0.0,
+      "status": "questionable",
+      "pPlay": 0.5,
       "reason": "Back Spasms",
       "espnId": "3059319",
       "gameId": "20261221-CHI-MIA",
-      "source": "espn"
-    },
-    {
-      "player": "Tyler Herro",
-      "key": "tylerherro",
-      "team": "MIL",
-      "status": "out",
-      "pPlay": 0.0,
-      "reason": "Back Spasms",
-      "espnId": "4395725",
-      "gameId": "20261221-MIL-SAS",
       "source": "espn"
     },
     {
@@ -567,13 +633,13 @@
       "source": "espn"
     },
     {
-      "player": "Nate Ament",
-      "key": "nateament",
+      "player": "Kyle Kuzma",
+      "key": "kylekuzma",
       "team": "MIL",
       "status": "out",
       "pPlay": 0.0,
-      "reason": "Back Spasms",
-      "espnId": "5164559",
+      "reason": "Groin",
+      "espnId": "3134907",
       "gameId": "20261221-MIL-SAS",
       "source": "espn"
     },
@@ -589,6 +655,17 @@
       "source": "espn"
     },
     {
+      "player": "Tyler Herro",
+      "key": "tylerherro",
+      "team": "MIL",
+      "status": "out",
+      "pPlay": 0.0,
+      "reason": "Back Spasms",
+      "espnId": "4395725",
+      "gameId": "20261221-MIL-SAS",
+      "source": "espn"
+    },
+    {
       "player": "Myles Turner",
       "key": "mylesturner",
       "team": "MIL",
@@ -600,6 +677,17 @@
       "source": "espn"
     },
     {
+      "player": "Bones Hyland",
+      "key": "boneshyland",
+      "team": "MIN",
+      "status": "out",
+      "pPlay": 0.0,
+      "reason": "Ankle Sprain",
+      "espnId": "4592492",
+      "gameId": "20261221-PHX-MIN",
+      "source": "espn"
+    },
+    {
       "player": "Terrence Shannon Jr.",
       "key": "terrenceshannonjr",
       "team": "MIN",
@@ -607,17 +695,6 @@
       "pPlay": 0.0,
       "reason": "Wrist Bruise",
       "espnId": "4432847",
-      "gameId": "20261221-PHX-MIN",
-      "source": "espn"
-    },
-    {
-      "player": "Bones Hyland",
-      "key": "boneshyland",
-      "team": "MIN",
-      "status": "questionable",
-      "pPlay": 0.5,
-      "reason": "Ankle Sprain",
-      "espnId": "4592492",
       "gameId": "20261221-PHX-MIN",
       "source": "espn"
     },
@@ -658,10 +735,21 @@
       "player": "Trendon Watford",
       "key": "trendonwatford",
       "team": "NOP",
-      "status": "out",
-      "pPlay": 0.0,
+      "status": "questionable",
+      "pPlay": 0.5,
       "reason": "Ankle Sprain",
       "espnId": "4431675",
+      "gameId": "20261221-MEM-NOP",
+      "source": "espn"
+    },
+    {
+      "player": "Michael Porter Jr.",
+      "key": "michaelporterjr",
+      "team": "NOP",
+      "status": "questionable",
+      "pPlay": 0.5,
+      "reason": "Illness",
+      "espnId": "4278104",
       "gameId": "20261221-MEM-NOP",
       "source": "espn"
     },
@@ -684,17 +772,6 @@
       "pPlay": 0.0,
       "reason": "Achilles Soreness",
       "espnId": "4997538",
-      "gameId": "20261221-MEM-NOP",
-      "source": "espn"
-    },
-    {
-      "player": "AJ Johnson",
-      "key": "ajjohnson",
-      "team": "NOP",
-      "status": "questionable",
-      "pPlay": 0.5,
-      "reason": "Knee Soreness",
-      "espnId": "5170947",
       "gameId": "20261221-MEM-NOP",
       "source": "espn"
     },
@@ -757,22 +834,22 @@
       "player": "Jaylin Williams",
       "key": "jaylinwilliams",
       "team": "OKC",
-      "status": "out",
-      "pPlay": 0.0,
+      "status": "questionable",
+      "pPlay": 0.5,
       "reason": "Back Spasms",
       "espnId": "4432823",
-      "gameId": null,
+      "gameId": "20261222-DET-OKC",
       "source": "espn"
     },
     {
       "player": "Alex Caruso",
       "key": "alexcaruso",
       "team": "OKC",
-      "status": "out",
-      "pPlay": 0.0,
+      "status": "questionable",
+      "pPlay": 0.5,
       "reason": "Ankle Sprain",
       "espnId": "2991350",
-      "gameId": null,
+      "gameId": "20261222-DET-OKC",
       "source": "espn"
     },
     {
@@ -783,7 +860,7 @@
       "pPlay": 0.0,
       "reason": "Knee",
       "espnId": "4900671",
-      "gameId": null,
+      "gameId": "20261222-DET-OKC",
       "source": "espn"
     },
     {
@@ -794,7 +871,7 @@
       "pPlay": 0.0,
       "reason": "Leg Fracture",
       "espnId": "4593803",
-      "gameId": null,
+      "gameId": "20261222-DET-OKC",
       "source": "espn"
     },
     {
@@ -805,7 +882,7 @@
       "pPlay": 0.0,
       "reason": "Knee",
       "espnId": "5061603",
-      "gameId": null,
+      "gameId": "20261222-DET-OKC",
       "source": "espn"
     },
     {
@@ -816,7 +893,7 @@
       "pPlay": 0.0,
       "reason": "Shoulder Surgery",
       "espnId": "4683692",
-      "gameId": null,
+      "gameId": "20261222-DET-OKC",
       "source": "espn"
     },
     {
@@ -827,7 +904,29 @@
       "pPlay": 0.0,
       "reason": "Knee",
       "espnId": "4433255",
-      "gameId": null,
+      "gameId": "20261222-DET-OKC",
+      "source": "espn"
+    },
+    {
+      "player": "Paolo Banchero",
+      "key": "paolobanchero",
+      "team": "ORL",
+      "status": "out",
+      "pPlay": 0.0,
+      "reason": "Ankle Sprain",
+      "espnId": "4432573",
+      "gameId": "20261221-SAC-ORL",
+      "source": "espn"
+    },
+    {
+      "player": "Franz Wagner",
+      "key": "franzwagner",
+      "team": "ORL",
+      "status": "out",
+      "pPlay": 0.0,
+      "reason": "Ankle Sprain",
+      "espnId": "4566434",
+      "gameId": "20261221-SAC-ORL",
       "source": "espn"
     },
     {
@@ -864,28 +963,6 @@
       "source": "espn"
     },
     {
-      "player": "Paolo Banchero",
-      "key": "paolobanchero",
-      "team": "ORL",
-      "status": "out",
-      "pPlay": 0.0,
-      "reason": "Ankle Sprain",
-      "espnId": "4432573",
-      "gameId": "20261221-SAC-ORL",
-      "source": "espn"
-    },
-    {
-      "player": "Franz Wagner",
-      "key": "franzwagner",
-      "team": "ORL",
-      "status": "out",
-      "pPlay": 0.0,
-      "reason": "Ankle Sprain",
-      "espnId": "4566434",
-      "gameId": "20261221-SAC-ORL",
-      "source": "espn"
-    },
-    {
       "player": "Izaiyah Nelson",
       "key": "izaiyahnelson",
       "team": "ORL",
@@ -900,8 +977,8 @@
       "player": "Rayan Rupert",
       "key": "rayanrupert",
       "team": "PHI",
-      "status": "questionable",
-      "pPlay": 0.5,
+      "status": "out",
+      "pPlay": 0.0,
       "reason": "Personal",
       "espnId": "5099752",
       "gameId": "20261221-PHI-CHA",
@@ -941,17 +1018,6 @@
       "source": "espn"
     },
     {
-      "player": "Dillon Brooks",
-      "key": "dillonbrooks",
-      "team": "PHX",
-      "status": "out",
-      "pPlay": 0.0,
-      "reason": "Knee Soreness",
-      "espnId": "3155526",
-      "gameId": "20261221-PHX-MIN",
-      "source": "espn"
-    },
-    {
       "player": "Koa Peat",
       "key": "koapeat",
       "team": "PHX",
@@ -970,6 +1036,17 @@
       "pPlay": 0.0,
       "reason": "Ankle Sprain",
       "espnId": "4278585",
+      "gameId": "20261221-PHX-MIN",
+      "source": "espn"
+    },
+    {
+      "player": "Dillon Brooks",
+      "key": "dillonbrooks",
+      "team": "PHX",
+      "status": "out",
+      "pPlay": 0.0,
+      "reason": "Knee Strain",
+      "espnId": "3155526",
       "gameId": "20261221-PHX-MIN",
       "source": "espn"
     },
@@ -1051,13 +1128,24 @@
       "source": "espn"
     },
     {
-      "player": "Tobias Harris",
-      "key": "tobiasharris",
+      "player": "Devin Vassell",
+      "key": "devinvassell",
       "team": "SAS",
       "status": "out",
       "pPlay": 0.0,
-      "reason": "Calf",
-      "espnId": "6440",
+      "reason": "Hip",
+      "espnId": "4395630",
+      "gameId": "20261221-MIL-SAS",
+      "source": "espn"
+    },
+    {
+      "player": "Victor Wembanyama",
+      "key": "victorwembanyama",
+      "team": "SAS",
+      "status": "out",
+      "pPlay": 0.0,
+      "reason": "Rest",
+      "espnId": "5104157",
       "gameId": "20261221-MIL-SAS",
       "source": "espn"
     },
@@ -1098,11 +1186,11 @@
       "player": "Jakob Poeltl",
       "key": "jakobpoeltl",
       "team": "TOR",
-      "status": "out",
-      "pPlay": 0.0,
+      "status": "questionable",
+      "pPlay": 0.5,
       "reason": "Oblique Strain",
       "espnId": "3134908",
-      "gameId": null,
+      "gameId": "20261222-TOR-WAS",
       "source": "espn"
     },
     {
@@ -1113,7 +1201,7 @@
       "pPlay": 0.0,
       "reason": "Knee",
       "espnId": "4433134",
-      "gameId": null,
+      "gameId": "20261222-TOR-WAS",
       "source": "espn"
     },
     {
@@ -1124,7 +1212,7 @@
       "pPlay": 0.0,
       "reason": "Knee Surgery",
       "espnId": "6450",
-      "gameId": null,
+      "gameId": "20261222-TOR-WAS",
       "source": "espn"
     },
     {
@@ -1135,7 +1223,7 @@
       "pPlay": 0.0,
       "reason": "Ankle Sprain",
       "espnId": "4431684",
-      "gameId": null,
+      "gameId": "20261222-TOR-WAS",
       "source": "espn"
     },
     {
@@ -1164,11 +1252,11 @@
       "player": "Tre Johnson",
       "key": "trejohnson",
       "team": "WAS",
-      "status": "out",
-      "pPlay": 0.0,
+      "status": "questionable",
+      "pPlay": 0.5,
       "reason": "Knee Bruise",
       "espnId": "5238230",
-      "gameId": null,
+      "gameId": "20261222-TOR-WAS",
       "source": "espn"
     },
     {
@@ -1179,7 +1267,7 @@
       "pPlay": 0.0,
       "reason": "Hip Pinched Nerve",
       "espnId": "4997537",
-      "gameId": null,
+      "gameId": "20261222-TOR-WAS",
       "source": "espn"
     },
     {
@@ -1190,7 +1278,7 @@
       "pPlay": 0.0,
       "reason": "Foot Not Specified",
       "espnId": "4432907",
-      "gameId": null,
+      "gameId": "20261222-TOR-WAS",
       "source": "espn"
     },
     {
@@ -1201,7 +1289,7 @@
       "pPlay": 0.0,
       "reason": "Knee Surgery",
       "espnId": "4606840",
-      "gameId": null,
+      "gameId": "20261222-TOR-WAS",
       "source": "espn"
     }
   ]
