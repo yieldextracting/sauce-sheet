@@ -3,16 +3,16 @@
   "games": [
     {
       "gameId": "20261225-SAS-NYK",
-      "generatedAt": "2026-12-21T01:19:53Z",
-      "ratingsAsOf": "2026-12-20T23:29:20Z",
+      "generatedAt": "2026-12-21T01:29:56Z",
+      "ratingsAsOf": "2026-12-21T01:29:56Z",
       "modelVersion": "v2.0",
       "awayPts": 104.3,
       "homePts": 100.8,
-      "margin": -3.53,
+      "margin": -3.54,
       "spreadHome": 3.5,
-      "total": 205.0,
-      "pace": 97.7,
-      "homeWinProb": 0.4007,
+      "total": 205.1,
+      "pace": 97.8,
+      "homeWinProb": 0.4006,
       "fairMlHome": 150,
       "fairMlAway": -150,
       "contributions": [
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-21T01:19:53Z",
+        "reportPulledAt": "2026-12-21T01:29:56Z",
         "source": "espn",
         "away": [
           {
@@ -173,26 +173,26 @@
     },
     {
       "gameId": "20261225-MIA-BOS",
-      "generatedAt": "2026-12-21T01:19:53Z",
-      "ratingsAsOf": "2026-12-20T23:29:20Z",
+      "generatedAt": "2026-12-21T01:29:56Z",
+      "ratingsAsOf": "2026-12-21T01:29:56Z",
       "modelVersion": "v2.0",
       "awayPts": 108.1,
-      "homePts": 115.3,
-      "margin": 7.11,
+      "homePts": 115.2,
+      "margin": 7.1,
       "spreadHome": -7.1,
-      "total": 223.4,
+      "total": 223.2,
       "pace": 101.4,
-      "homeWinProb": 0.6937,
+      "homeWinProb": 0.6934,
       "fairMlHome": -226,
       "fairMlAway": 226,
       "contributions": [
         {
           "key": "offense",
-          "pts": 0.55
+          "pts": 0.63
         },
         {
           "key": "defense",
-          "pts": 5.88
+          "pts": 5.83
         },
         {
           "key": "pace",
@@ -208,13 +208,13 @@
         },
         {
           "key": "injuries",
-          "pts": -1.23
+          "pts": -1.27
         }
       ],
       "sample": {
-        "awayGP": 27,
+        "awayGP": 28,
         "homeGP": 29,
-        "priorWeight": 0.2633
+        "priorWeight": 0.2598
       },
       "flags": [
         "long_travel_away"
@@ -236,7 +236,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-21T01:19:53Z",
+        "reportPulledAt": "2026-12-21T01:29:56Z",
         "source": "espn",
         "away": [
           {
@@ -246,9 +246,9 @@
             "pPlay": 0.0,
             "reason": "Back Spasms",
             "matched": true,
-            "expMin": 18.7,
-            "value": 0.72,
-            "impactPts": 0.31
+            "expMin": 16.3,
+            "value": 0.62,
+            "impactPts": 0.27
           }
         ],
         "home": [
@@ -268,16 +268,16 @@
     },
     {
       "gameId": "20261225-PHI-LAL",
-      "generatedAt": "2026-12-21T01:19:53Z",
-      "ratingsAsOf": "2026-12-20T23:29:20Z",
+      "generatedAt": "2026-12-21T01:29:56Z",
+      "ratingsAsOf": "2026-12-21T01:29:56Z",
       "modelVersion": "v2.0",
       "awayPts": 106.0,
       "homePts": 117.3,
-      "margin": 11.26,
+      "margin": 11.27,
       "spreadHome": -11.3,
       "total": 223.3,
       "pace": 100.4,
-      "homeWinProb": 0.7887,
+      "homeWinProb": 0.7888,
       "fairMlHome": -373,
       "fairMlAway": 373,
       "contributions": [
@@ -331,7 +331,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-21T01:19:53Z",
+        "reportPulledAt": "2026-12-21T01:29:56Z",
         "source": "espn",
         "away": [
           {
@@ -357,28 +357,16 @@
             "impactPts": 0.0
           }
         ],
-        "home": [
-          {
-            "player": "Bronny James",
-            "team": "LAL",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Illness",
-            "matched": true,
-            "expMin": 1.2,
-            "value": 0.0,
-            "impactPts": 0.0
-          }
-        ]
+        "home": []
       }
     },
     {
       "gameId": "20261225-OKC-MIN",
-      "generatedAt": "2026-12-21T01:19:53Z",
-      "ratingsAsOf": "2026-12-20T23:29:20Z",
+      "generatedAt": "2026-12-21T01:29:56Z",
+      "ratingsAsOf": "2026-12-21T01:29:56Z",
       "modelVersion": "v2.0",
       "awayPts": 100.5,
-      "homePts": 106.3,
+      "homePts": 106.4,
       "margin": 5.82,
       "spreadHome": -5.8,
       "total": 206.9,
@@ -389,11 +377,11 @@
       "contributions": [
         {
           "key": "offense",
-          "pts": 0.48
+          "pts": 0.47
         },
         {
           "key": "defense",
-          "pts": 1.93
+          "pts": 1.92
         },
         {
           "key": "pace",
@@ -438,7 +426,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-21T01:19:53Z",
+        "reportPulledAt": "2026-12-21T01:29:56Z",
         "source": "espn",
         "away": [
           {
@@ -569,8 +557,8 @@
     },
     {
       "gameId": "20261225-DEN-GSW",
-      "generatedAt": "2026-12-21T01:19:53Z",
-      "ratingsAsOf": "2026-12-20T23:29:20Z",
+      "generatedAt": "2026-12-21T01:29:56Z",
+      "ratingsAsOf": "2026-12-21T01:29:56Z",
       "modelVersion": "v2.0",
       "awayPts": 112.5,
       "homePts": 107.6,
@@ -632,7 +620,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-21T01:19:53Z",
+        "reportPulledAt": "2026-12-21T01:29:56Z",
         "source": "espn",
         "away": [
           {
