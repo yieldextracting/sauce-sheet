@@ -3,8 +3,8 @@
   "games": [
     {
       "gameId": "20261222-TOR-WAS",
-      "generatedAt": "2026-12-21T02:30:14Z",
-      "ratingsAsOf": "2026-12-21T02:30:14Z",
+      "generatedAt": "2026-12-21T03:32:01Z",
+      "ratingsAsOf": "2026-12-21T03:32:01Z",
       "modelVersion": "v2.0",
       "awayPts": 105.4,
       "homePts": 107.4,
@@ -12,17 +12,17 @@
       "spreadHome": -2.0,
       "total": 212.8,
       "pace": 100.6,
-      "homeWinProb": 0.5563,
+      "homeWinProb": 0.5564,
       "fairMlHome": -125,
       "fairMlAway": 125,
       "contributions": [
         {
           "key": "offense",
-          "pts": -3.53
+          "pts": -3.54
         },
         {
           "key": "defense",
-          "pts": -3.8
+          "pts": -3.78
         },
         {
           "key": "pace",
@@ -162,16 +162,16 @@
     },
     {
       "gameId": "20261222-DET-OKC",
-      "generatedAt": "2026-12-21T02:30:14Z",
-      "ratingsAsOf": "2026-12-21T02:30:14Z",
+      "generatedAt": "2026-12-21T03:32:01Z",
+      "ratingsAsOf": "2026-12-21T03:32:01Z",
       "modelVersion": "v2.0",
       "awayPts": 100.6,
       "homePts": 100.9,
-      "margin": 0.35,
+      "margin": 0.36,
       "spreadHome": -0.4,
       "total": 201.5,
       "pace": 99.4,
-      "homeWinProb": 0.5101,
+      "homeWinProb": 0.5102,
       "fairMlHome": -104,
       "fairMlAway": 104,
       "contributions": [
@@ -181,7 +181,7 @@
         },
         {
           "key": "defense",
-          "pts": -1.81
+          "pts": -1.8
         },
         {
           "key": "pace",
@@ -345,30 +345,30 @@
     },
     {
       "gameId": "20261222-DAL-GSW",
-      "generatedAt": "2026-12-21T02:30:14Z",
-      "ratingsAsOf": "2026-12-21T02:30:14Z",
+      "generatedAt": "2026-12-21T03:32:01Z",
+      "ratingsAsOf": "2026-12-21T03:32:01Z",
       "modelVersion": "v2.0",
-      "awayPts": 111.3,
-      "homePts": 105.1,
-      "margin": -6.15,
-      "spreadHome": 6.2,
-      "total": 216.4,
+      "awayPts": 111.0,
+      "homePts": 105.2,
+      "margin": -5.83,
+      "spreadHome": 5.8,
+      "total": 216.2,
       "pace": 101.4,
-      "homeWinProb": 0.3306,
-      "fairMlHome": 202,
-      "fairMlAway": -202,
+      "homeWinProb": 0.3389,
+      "fairMlHome": 195,
+      "fairMlAway": -195,
       "contributions": [
         {
           "key": "offense",
-          "pts": -0.32
+          "pts": -0.36
         },
         {
           "key": "defense",
-          "pts": -0.59
+          "pts": -0.32
         },
         {
           "key": "pace",
-          "pts": 0.0
+          "pts": 0.01
         },
         {
           "key": "home",
@@ -380,13 +380,13 @@
         },
         {
           "key": "injuries",
-          "pts": -6.83
+          "pts": -6.75
         }
       ],
       "sample": {
         "awayGP": 27,
-        "homeGP": 27,
-        "priorWeight": 0.2703
+        "homeGP": 28,
+        "priorWeight": 0.2667
       },
       "flags": [
         "long_travel_away",
@@ -509,9 +509,9 @@
             "pPlay": 0.0,
             "reason": "Knee Soreness",
             "matched": true,
-            "expMin": 16.6,
-            "value": 1.32,
-            "impactPts": 0.57
+            "expMin": 14.4,
+            "value": 1.15,
+            "impactPts": 0.49
           },
           {
             "player": "Draymond Green",
@@ -520,7 +520,7 @@
             "pPlay": 0.0,
             "reason": "Abdomen",
             "matched": true,
-            "expMin": 18.6,
+            "expMin": 16.2,
             "value": 0.0,
             "impactPts": 0.0
           }
