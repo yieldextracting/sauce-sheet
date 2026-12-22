@@ -3,16 +3,16 @@
   "games": [
     {
       "gameId": "20261228-NOP-TOR",
-      "generatedAt": "2026-12-22T03:26:44Z",
-      "ratingsAsOf": "2026-12-22T03:26:44Z",
+      "generatedAt": "2026-12-22T03:36:49Z",
+      "ratingsAsOf": "2026-12-22T03:36:49Z",
       "modelVersion": "v2.0",
       "awayPts": 108.9,
       "homePts": 109.0,
-      "margin": 0.09,
+      "margin": 0.08,
       "spreadHome": -0.1,
       "total": 218.0,
       "pace": 101.7,
-      "homeWinProb": 0.5026,
+      "homeWinProb": 0.5024,
       "fairMlHome": -101,
       "fairMlAway": 101,
       "contributions": [
@@ -131,26 +131,26 @@
     },
     {
       "gameId": "20261228-CLE-BOS",
-      "generatedAt": "2026-12-22T03:26:44Z",
-      "ratingsAsOf": "2026-12-22T03:26:44Z",
+      "generatedAt": "2026-12-22T03:36:49Z",
+      "ratingsAsOf": "2026-12-22T03:36:49Z",
       "modelVersion": "v2.0",
       "awayPts": 104.5,
       "homePts": 118.1,
-      "margin": 13.61,
+      "margin": 13.63,
       "spreadHome": -13.6,
       "total": 222.6,
       "pace": 99.1,
-      "homeWinProb": 0.8339,
-      "fairMlHome": -502,
-      "fairMlAway": 502,
+      "homeWinProb": 0.8341,
+      "fairMlHome": -503,
+      "fairMlAway": 503,
       "contributions": [
         {
           "key": "offense",
-          "pts": 0.66
+          "pts": 0.67
         },
         {
           "key": "defense",
-          "pts": 8.68
+          "pts": 8.69
         },
         {
           "key": "pace",
@@ -225,30 +225,30 @@
     },
     {
       "gameId": "20261228-GSW-PHX",
-      "generatedAt": "2026-12-22T03:26:44Z",
-      "ratingsAsOf": "2026-12-22T03:26:44Z",
+      "generatedAt": "2026-12-22T03:36:49Z",
+      "ratingsAsOf": "2026-12-22T03:36:49Z",
       "modelVersion": "v2.0",
-      "awayPts": 101.7,
-      "homePts": 109.7,
-      "margin": 8.0,
-      "spreadHome": -8.0,
-      "total": 211.5,
+      "awayPts": 101.6,
+      "homePts": 110.0,
+      "margin": 8.39,
+      "spreadHome": -8.4,
+      "total": 211.7,
       "pace": 99.9,
-      "homeWinProb": 0.7155,
-      "fairMlHome": -251,
-      "fairMlAway": 251,
+      "homeWinProb": 0.7248,
+      "fairMlHome": -263,
+      "fairMlAway": 263,
       "contributions": [
         {
           "key": "offense",
-          "pts": 0.83
+          "pts": 1.16
         },
         {
           "key": "defense",
-          "pts": -0.99
+          "pts": -0.92
         },
         {
           "key": "pace",
-          "pts": -0.04
+          "pts": -0.05
         },
         {
           "key": "home",
@@ -265,8 +265,8 @@
       ],
       "sample": {
         "awayGP": 28,
-        "homeGP": 28,
-        "priorWeight": 0.2632
+        "homeGP": 29,
+        "priorWeight": 0.2598
       },
       "flags": [
         "b2b_away",
@@ -387,30 +387,30 @@
     },
     {
       "gameId": "20261228-MIN-DEN",
-      "generatedAt": "2026-12-22T03:26:44Z",
-      "ratingsAsOf": "2026-12-22T03:26:44Z",
+      "generatedAt": "2026-12-22T03:36:49Z",
+      "ratingsAsOf": "2026-12-22T03:36:49Z",
       "modelVersion": "v2.0",
-      "awayPts": 106.1,
-      "homePts": 113.5,
-      "margin": 7.35,
-      "spreadHome": -7.4,
-      "total": 219.6,
-      "pace": 101.7,
-      "homeWinProb": 0.6997,
-      "fairMlHome": -233,
-      "fairMlAway": 233,
+      "awayPts": 106.0,
+      "homePts": 113.8,
+      "margin": 7.78,
+      "spreadHome": -7.8,
+      "total": 219.9,
+      "pace": 101.6,
+      "homeWinProb": 0.7101,
+      "fairMlHome": -245,
+      "fairMlAway": 245,
       "contributions": [
         {
           "key": "offense",
-          "pts": 0.21
+          "pts": 0.3
         },
         {
           "key": "defense",
-          "pts": -7.8
+          "pts": -7.47
         },
         {
           "key": "pace",
-          "pts": -0.0
+          "pts": 0.0
         },
         {
           "key": "home",
@@ -426,9 +426,9 @@
         }
       ],
       "sample": {
-        "awayGP": 29,
+        "awayGP": 30,
         "homeGP": 26,
-        "priorWeight": 0.2671
+        "priorWeight": 0.2639
       },
       "flags": [
         "b2b_away",
