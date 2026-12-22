@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-22T16:41:30Z",
+  "pulledAt": "2026-12-22T21:54:38Z",
   "source": "espn",
   "reportStamp": null,
   "ok": true,
@@ -138,13 +138,13 @@
       "source": "espn"
     },
     {
-      "player": "Jalen Smith",
-      "key": "jalensmith",
+      "player": "Noa Essengue",
+      "key": "noaessengue",
       "team": "CHI",
       "status": "questionable",
       "pPlay": 0.5,
-      "reason": "Calf Strain",
-      "espnId": "4397189",
+      "reason": "Hip",
+      "espnId": "5242496",
       "gameId": "20261223-CHI-MIA",
       "source": "espn"
     },
@@ -156,6 +156,17 @@
       "pPlay": 0.0,
       "reason": "Hand",
       "espnId": "5095151",
+      "gameId": "20261223-CHI-MIA",
+      "source": "espn"
+    },
+    {
+      "player": "Jalen Smith",
+      "key": "jalensmith",
+      "team": "CHI",
+      "status": "out",
+      "pPlay": 0.0,
+      "reason": "Calf Strain",
+      "espnId": "4397189",
       "gameId": "20261223-CHI-MIA",
       "source": "espn"
     },
@@ -179,6 +190,17 @@
       "reason": "Back",
       "espnId": "5106268",
       "gameId": "20261223-CLE-WAS",
+      "source": "espn"
+    },
+    {
+      "player": "Tarik Biberovic",
+      "key": "tarikbiberovic",
+      "team": "DAL",
+      "status": "out",
+      "pPlay": 0.0,
+      "reason": "Heel Inflammation",
+      "espnId": "5148538",
+      "gameId": "20261222-DAL-GSW",
       "source": "espn"
     },
     {
@@ -211,17 +233,6 @@
       "pPlay": 0.0,
       "reason": "Knee Strain",
       "espnId": "5279129",
-      "gameId": "20261222-DAL-GSW",
-      "source": "espn"
-    },
-    {
-      "player": "Tarik Biberovic",
-      "key": "tarikbiberovic",
-      "team": "DAL",
-      "status": "out",
-      "pPlay": 0.0,
-      "reason": "Heel Inflammation",
-      "espnId": "5148538",
       "gameId": "20261222-DAL-GSW",
       "source": "espn"
     },
@@ -270,6 +281,17 @@
       "source": "espn"
     },
     {
+      "player": "John Collins",
+      "key": "johncollins",
+      "team": "DET",
+      "status": "questionable",
+      "pPlay": 0.5,
+      "reason": "Hamstring",
+      "espnId": "3908845",
+      "gameId": "20261222-DET-OKC",
+      "source": "espn"
+    },
+    {
       "player": "Jalen Duren",
       "key": "jalenduren",
       "team": "DET",
@@ -303,11 +325,44 @@
       "source": "espn"
     },
     {
-      "player": "Stephen Curry",
-      "key": "stephencurry",
+      "player": "Charles Bassey",
+      "key": "charlesbassey",
       "team": "GSW",
       "status": "questionable",
       "pPlay": 0.5,
+      "reason": "Illness",
+      "espnId": "4397886",
+      "gameId": "20261222-DAL-GSW",
+      "source": "espn"
+    },
+    {
+      "player": "Al Horford",
+      "key": "alhorford",
+      "team": "GSW",
+      "status": "out",
+      "pPlay": 0.0,
+      "reason": "Back",
+      "espnId": "3213",
+      "gameId": "20261222-DAL-GSW",
+      "source": "espn"
+    },
+    {
+      "player": "Draymond Green",
+      "key": "draymondgreen",
+      "team": "GSW",
+      "status": "out",
+      "pPlay": 0.0,
+      "reason": "Abdomen",
+      "espnId": "6589",
+      "gameId": "20261222-DAL-GSW",
+      "source": "espn"
+    },
+    {
+      "player": "Stephen Curry",
+      "key": "stephencurry",
+      "team": "GSW",
+      "status": "out",
+      "pPlay": 0.0,
       "reason": "Elbow",
       "espnId": "3975",
       "gameId": "20261222-DAL-GSW",
@@ -332,28 +387,6 @@
       "pPlay": 0.0,
       "reason": "Knee Soreness",
       "espnId": "4066436",
-      "gameId": "20261222-DAL-GSW",
-      "source": "espn"
-    },
-    {
-      "player": "Al Horford",
-      "key": "alhorford",
-      "team": "GSW",
-      "status": "questionable",
-      "pPlay": 0.5,
-      "reason": "Back",
-      "espnId": "3213",
-      "gameId": "20261222-DAL-GSW",
-      "source": "espn"
-    },
-    {
-      "player": "Draymond Green",
-      "key": "draymondgreen",
-      "team": "GSW",
-      "status": "questionable",
-      "pPlay": 0.5,
-      "reason": "Abdomen",
-      "espnId": "6589",
       "gameId": "20261222-DAL-GSW",
       "source": "espn"
     },
@@ -391,13 +424,24 @@
       "source": "espn"
     },
     {
-      "player": "Steven Adams",
-      "key": "stevenadams",
+      "player": "Marcus Smart",
+      "key": "marcussmart",
       "team": "HOU",
       "status": "questionable",
       "pPlay": 0.5,
       "reason": "Back",
-      "espnId": "2991235",
+      "espnId": "2990992",
+      "gameId": "20261223-HOU-PHI",
+      "source": "espn"
+    },
+    {
+      "player": "Tari Eason",
+      "key": "tarieason",
+      "team": "HOU",
+      "status": "questionable",
+      "pPlay": 0.5,
+      "reason": "Toe",
+      "espnId": "4433192",
       "gameId": "20261223-HOU-PHI",
       "source": "espn"
     },
@@ -405,8 +449,8 @@
       "player": "Jabari Smith Jr.",
       "key": "jabarismithjr",
       "team": "HOU",
-      "status": "questionable",
-      "pPlay": 0.5,
+      "status": "out",
+      "pPlay": 0.0,
       "reason": "Ankle Sprain",
       "espnId": "4432639",
       "gameId": "20261223-HOU-PHI",
@@ -1084,28 +1128,6 @@
       "source": "espn"
     },
     {
-      "player": "Devin Vassell",
-      "key": "devinvassell",
-      "team": "SAS",
-      "status": "questionable",
-      "pPlay": 0.5,
-      "reason": "Hip",
-      "espnId": "4395630",
-      "gameId": "20261223-SAS-BKN",
-      "source": "espn"
-    },
-    {
-      "player": "Victor Wembanyama",
-      "key": "victorwembanyama",
-      "team": "SAS",
-      "status": "questionable",
-      "pPlay": 0.5,
-      "reason": "Rest",
-      "espnId": "5104157",
-      "gameId": "20261223-SAS-BKN",
-      "source": "espn"
-    },
-    {
       "player": "Jayden Quaintance",
       "key": "jaydenquaintance",
       "team": "SAS",
@@ -1183,17 +1205,6 @@
       "source": "espn"
     },
     {
-      "player": "Darryn Peterson",
-      "key": "darrynpeterson",
-      "team": "UTA",
-      "status": "out",
-      "pPlay": 0.0,
-      "reason": "Groin Strain",
-      "espnId": "5041955",
-      "gameId": "20261223-UTA-NYK",
-      "source": "espn"
-    },
-    {
       "player": "Josh Green",
       "key": "joshgreen",
       "team": "UTA",
@@ -1205,14 +1216,14 @@
       "source": "espn"
     },
     {
-      "player": "Will Riley",
-      "key": "willriley",
-      "team": "WAS",
-      "status": "questionable",
-      "pPlay": 0.5,
-      "reason": "Toe Soreness",
-      "espnId": "5144126",
-      "gameId": "20261222-TOR-WAS",
+      "player": "Darryn Peterson",
+      "key": "darrynpeterson",
+      "team": "UTA",
+      "status": "out",
+      "pPlay": 0.0,
+      "reason": "Groin Strain",
+      "espnId": "5041955",
+      "gameId": "20261223-UTA-NYK",
       "source": "espn"
     },
     {
