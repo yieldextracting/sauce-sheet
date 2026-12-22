@@ -3,18 +3,18 @@
   "games": [
     {
       "gameId": "20261225-SAS-NYK",
-      "generatedAt": "2026-12-22T22:14:45Z",
+      "generatedAt": "2026-12-22T22:24:49Z",
       "ratingsAsOf": "2026-12-22T05:57:28Z",
       "modelVersion": "v2.0",
       "awayPts": 105.1,
-      "homePts": 103.8,
-      "margin": -1.25,
-      "spreadHome": 1.3,
-      "total": 208.9,
+      "homePts": 103.6,
+      "margin": -1.48,
+      "spreadHome": 1.5,
+      "total": 208.6,
       "pace": 97.6,
-      "homeWinProb": 0.4645,
-      "fairMlHome": 115,
-      "fairMlAway": -115,
+      "homeWinProb": 0.458,
+      "fairMlHome": 118,
+      "fairMlAway": -118,
       "contributions": [
         {
           "key": "offense",
@@ -38,7 +38,7 @@
         },
         {
           "key": "injuries",
-          "pts": 2.0
+          "pts": 1.77
         }
       ],
       "sample": {
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-22T22:14:45Z",
+        "reportPulledAt": "2026-12-22T22:24:48Z",
         "source": "espn",
         "away": [
           {
@@ -103,6 +103,17 @@
         ],
         "home": [
           {
+            "player": "Landry Shamet",
+            "team": "NYK",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Calf",
+            "matched": true,
+            "expMin": 26.3,
+            "value": 0.55,
+            "impactPts": 0.23
+          },
+          {
             "player": "Miles McBride",
             "team": "NYK",
             "status": "out",
@@ -140,7 +151,7 @@
     },
     {
       "gameId": "20261225-MIA-BOS",
-      "generatedAt": "2026-12-22T22:14:45Z",
+      "generatedAt": "2026-12-22T22:24:49Z",
       "ratingsAsOf": "2026-12-22T05:57:28Z",
       "modelVersion": "v2.0",
       "awayPts": 108.7,
@@ -203,7 +214,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-22T22:14:45Z",
+        "reportPulledAt": "2026-12-22T22:24:48Z",
         "source": "espn",
         "away": [],
         "home": []
@@ -211,7 +222,7 @@
     },
     {
       "gameId": "20261225-PHI-LAL",
-      "generatedAt": "2026-12-22T22:14:45Z",
+      "generatedAt": "2026-12-22T22:24:49Z",
       "ratingsAsOf": "2026-12-22T05:57:28Z",
       "modelVersion": "v2.0",
       "awayPts": 102.6,
@@ -274,7 +285,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-22T22:14:45Z",
+        "reportPulledAt": "2026-12-22T22:24:48Z",
         "source": "espn",
         "away": [
           {
@@ -316,7 +327,7 @@
     },
     {
       "gameId": "20261225-OKC-MIN",
-      "generatedAt": "2026-12-22T22:14:45Z",
+      "generatedAt": "2026-12-22T22:24:49Z",
       "ratingsAsOf": "2026-12-22T05:57:28Z",
       "modelVersion": "v2.0",
       "awayPts": 101.2,
@@ -380,7 +391,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-22T22:14:45Z",
+        "reportPulledAt": "2026-12-22T22:24:48Z",
         "source": "espn",
         "away": [
           {
@@ -489,7 +500,7 @@
     },
     {
       "gameId": "20261225-DEN-GSW",
-      "generatedAt": "2026-12-22T22:14:45Z",
+      "generatedAt": "2026-12-22T22:24:49Z",
       "ratingsAsOf": "2026-12-22T05:57:28Z",
       "modelVersion": "v2.0",
       "awayPts": 113.1,
@@ -552,7 +563,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-22T22:14:45Z",
+        "reportPulledAt": "2026-12-22T22:24:48Z",
         "source": "espn",
         "away": [],
         "home": [
