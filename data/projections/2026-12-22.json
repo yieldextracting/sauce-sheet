@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261222-TOR-WAS",
-      "generatedAt": "2026-12-22T05:57:28Z",
+      "generatedAt": "2026-12-22T16:41:30Z",
       "ratingsAsOf": "2026-12-22T05:57:28Z",
       "modelVersion": "v2.0",
       "awayPts": 106.0,
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-22T03:06:35Z",
+        "reportPulledAt": "2026-12-22T16:41:30Z",
         "source": "espn",
         "away": [
           {
@@ -173,7 +173,7 @@
     },
     {
       "gameId": "20261222-DET-OKC",
-      "generatedAt": "2026-12-22T05:57:28Z",
+      "generatedAt": "2026-12-22T16:41:30Z",
       "ratingsAsOf": "2026-12-22T05:57:28Z",
       "modelVersion": "v2.0",
       "awayPts": 101.0,
@@ -236,7 +236,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-22T03:06:35Z",
+        "reportPulledAt": "2026-12-22T16:41:30Z",
         "source": "espn",
         "away": [
           {
@@ -356,18 +356,18 @@
     },
     {
       "gameId": "20261222-DAL-GSW",
-      "generatedAt": "2026-12-22T05:57:28Z",
+      "generatedAt": "2026-12-22T16:41:30Z",
       "ratingsAsOf": "2026-12-22T05:57:28Z",
       "modelVersion": "v2.0",
       "awayPts": 108.6,
-      "homePts": 104.7,
-      "margin": -3.91,
-      "spreadHome": 3.9,
-      "total": 213.3,
+      "homePts": 102.2,
+      "margin": -6.45,
+      "spreadHome": 6.5,
+      "total": 210.8,
       "pace": 101.4,
-      "homeWinProb": 0.3902,
-      "fairMlHome": 156,
-      "fairMlAway": -156,
+      "homeWinProb": 0.3229,
+      "fairMlHome": 210,
+      "fairMlAway": -210,
       "contributions": [
         {
           "key": "offense",
@@ -391,7 +391,7 @@
         },
         {
           "key": "injuries",
-          "pts": -4.77
+          "pts": -7.31
         }
       ],
       "sample": {
@@ -420,7 +420,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-22T03:06:35Z",
+        "reportPulledAt": "2026-12-22T16:41:30Z",
         "source": "espn",
         "away": [
           {
@@ -512,6 +512,17 @@
             "expMin": 31.2,
             "value": 10.3,
             "impactPts": 4.42
+          },
+          {
+            "player": "Stephen Curry",
+            "team": "GSW",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Elbow",
+            "matched": true,
+            "expMin": 26.4,
+            "value": 11.82,
+            "impactPts": 2.54
           },
           {
             "player": "Kristaps Porzingis",
