@@ -3,18 +3,18 @@
   "games": [
     {
       "gameId": "20261228-NOP-TOR",
-      "generatedAt": "2026-12-23T16:32:09Z",
+      "generatedAt": "2026-12-23T21:33:03Z",
       "ratingsAsOf": "2026-12-23T06:08:14Z",
       "modelVersion": "v2.0",
-      "awayPts": 108.9,
+      "awayPts": 104.9,
       "homePts": 108.7,
-      "margin": -0.19,
-      "spreadHome": 0.2,
-      "total": 217.6,
+      "margin": 3.77,
+      "spreadHome": -3.8,
+      "total": 213.6,
       "pace": 101.6,
-      "homeWinProb": 0.4945,
-      "fairMlHome": 102,
-      "fairMlAway": -102,
+      "homeWinProb": 0.6057,
+      "fairMlHome": -154,
+      "fairMlAway": 154,
       "contributions": [
         {
           "key": "offense",
@@ -38,7 +38,7 @@
         },
         {
           "key": "injuries",
-          "pts": -8.08
+          "pts": -4.12
         }
       ],
       "sample": {
@@ -66,9 +66,20 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-23T16:32:09Z",
+        "reportPulledAt": "2026-12-23T21:33:02Z",
         "source": "espn",
         "away": [
+          {
+            "player": "Zion Williamson",
+            "team": "NOP",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Personal",
+            "matched": true,
+            "expMin": 33.7,
+            "value": 9.22,
+            "impactPts": 3.96
+          },
           {
             "player": "Bennedict Mathurin",
             "team": "NOP",
@@ -131,7 +142,7 @@
     },
     {
       "gameId": "20261228-CLE-BOS",
-      "generatedAt": "2026-12-23T16:32:09Z",
+      "generatedAt": "2026-12-23T21:33:03Z",
       "ratingsAsOf": "2026-12-23T06:08:14Z",
       "modelVersion": "v2.0",
       "awayPts": 104.9,
@@ -194,7 +205,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-23T16:32:09Z",
+        "reportPulledAt": "2026-12-23T21:33:02Z",
         "source": "espn",
         "away": [
           {
@@ -207,14 +218,37 @@
             "expMin": 13.7,
             "value": 0.5,
             "impactPts": 0.21
+          },
+          {
+            "player": "Jaylon Tyson",
+            "team": "CLE",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Ankle",
+            "matched": true,
+            "expMin": 12.5,
+            "value": 0.0,
+            "impactPts": 0.0
           }
         ],
-        "home": []
+        "home": [
+          {
+            "player": "Amari Williams",
+            "team": "BOS",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Teeth Surgery",
+            "matched": true,
+            "expMin": 3.3,
+            "value": 0.0,
+            "impactPts": 0.0
+          }
+        ]
       }
     },
     {
       "gameId": "20261228-GSW-PHX",
-      "generatedAt": "2026-12-23T16:32:09Z",
+      "generatedAt": "2026-12-23T21:33:03Z",
       "ratingsAsOf": "2026-12-23T06:08:14Z",
       "modelVersion": "v2.0",
       "awayPts": 101.8,
@@ -278,7 +312,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-23T16:32:09Z",
+        "reportPulledAt": "2026-12-23T21:33:02Z",
         "source": "espn",
         "away": [
           {
@@ -387,18 +421,18 @@
     },
     {
       "gameId": "20261228-MIN-DEN",
-      "generatedAt": "2026-12-23T16:32:09Z",
+      "generatedAt": "2026-12-23T21:33:03Z",
       "ratingsAsOf": "2026-12-23T06:08:14Z",
       "modelVersion": "v2.0",
-      "awayPts": 107.1,
+      "awayPts": 106.3,
       "homePts": 114.1,
-      "margin": 6.98,
-      "spreadHome": -7.0,
-      "total": 221.3,
+      "margin": 7.84,
+      "spreadHome": -7.8,
+      "total": 220.4,
       "pace": 101.8,
-      "homeWinProb": 0.6903,
-      "fairMlHome": -223,
-      "fairMlAway": 223,
+      "homeWinProb": 0.7116,
+      "fairMlHome": -247,
+      "fairMlAway": 247,
       "contributions": [
         {
           "key": "offense",
@@ -422,7 +456,7 @@
         },
         {
           "key": "injuries",
-          "pts": 5.79
+          "pts": 6.65
         }
       ],
       "sample": {
@@ -455,7 +489,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-23T16:32:09Z",
+        "reportPulledAt": "2026-12-23T21:33:02Z",
         "source": "espn",
         "away": [
           {
@@ -479,6 +513,17 @@
             "expMin": 13.8,
             "value": 2.38,
             "impactPts": 1.02
+          },
+          {
+            "player": "Terrence Shannon Jr.",
+            "team": "MIN",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Wrist Bruise",
+            "matched": true,
+            "expMin": 26.0,
+            "value": 2.0,
+            "impactPts": 0.86
           },
           {
             "player": "Donte DiVincenzo",

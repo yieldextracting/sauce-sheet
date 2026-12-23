@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261229-CHI-ATL",
-      "generatedAt": "2026-12-23T16:32:09Z",
+      "generatedAt": "2026-12-23T21:33:03Z",
       "ratingsAsOf": "2026-12-23T06:08:14Z",
       "modelVersion": "v2.0",
       "awayPts": 110.4,
@@ -66,7 +66,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-23T16:32:09Z",
+        "reportPulledAt": "2026-12-23T21:33:02Z",
         "source": "espn",
         "away": [
           {
@@ -164,7 +164,7 @@
     },
     {
       "gameId": "20261229-LAC-IND",
-      "generatedAt": "2026-12-23T16:32:09Z",
+      "generatedAt": "2026-12-23T21:33:03Z",
       "ratingsAsOf": "2026-12-23T06:08:14Z",
       "modelVersion": "v2.0",
       "awayPts": 107.0,
@@ -230,7 +230,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-23T16:32:09Z",
+        "reportPulledAt": "2026-12-23T21:33:02Z",
         "source": "espn",
         "away": [
           {
@@ -317,7 +317,7 @@
     },
     {
       "gameId": "20261229-ORL-CHA",
-      "generatedAt": "2026-12-23T16:32:09Z",
+      "generatedAt": "2026-12-23T21:33:03Z",
       "ratingsAsOf": "2026-12-23T06:08:14Z",
       "modelVersion": "v2.0",
       "awayPts": 97.1,
@@ -381,7 +381,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-23T16:32:09Z",
+        "reportPulledAt": "2026-12-23T21:33:02Z",
         "source": "espn",
         "away": [
           {
@@ -416,6 +416,17 @@
             "expMin": 24.4,
             "value": 2.8,
             "impactPts": 1.2
+          },
+          {
+            "player": "Jase Richardson",
+            "team": "ORL",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Concussion",
+            "matched": true,
+            "expMin": 4.9,
+            "value": 0.0,
+            "impactPts": 0.0
           },
           {
             "player": "Noah Penda",
@@ -479,7 +490,7 @@
     },
     {
       "gameId": "20261229-MIA-DAL",
-      "generatedAt": "2026-12-23T16:32:09Z",
+      "generatedAt": "2026-12-23T21:33:03Z",
       "ratingsAsOf": "2026-12-23T06:08:14Z",
       "modelVersion": "v2.0",
       "awayPts": 116.9,
@@ -542,7 +553,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-23T16:32:09Z",
+        "reportPulledAt": "2026-12-23T21:33:02Z",
         "source": "espn",
         "away": [],
         "home": [
@@ -606,7 +617,7 @@
     },
     {
       "gameId": "20261229-MIL-OKC",
-      "generatedAt": "2026-12-23T16:32:09Z",
+      "generatedAt": "2026-12-23T21:33:03Z",
       "ratingsAsOf": "2026-12-23T06:08:14Z",
       "modelVersion": "v2.0",
       "awayPts": 103.3,
@@ -669,7 +680,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-23T16:32:09Z",
+        "reportPulledAt": "2026-12-23T21:33:02Z",
         "source": "espn",
         "away": [
           {
@@ -774,6 +785,17 @@
             "impactPts": 0.18
           },
           {
+            "player": "Jaylin Williams",
+            "team": "OKC",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Illness",
+            "matched": true,
+            "expMin": 12.3,
+            "value": 0.0,
+            "impactPts": 0.0
+          },
+          {
             "player": "Thomas Sorber",
             "team": "OKC",
             "status": "out",
@@ -789,7 +811,7 @@
     },
     {
       "gameId": "20261229-SAS-MEM",
-      "generatedAt": "2026-12-23T16:32:09Z",
+      "generatedAt": "2026-12-23T21:33:03Z",
       "ratingsAsOf": "2026-12-23T06:08:14Z",
       "modelVersion": "v2.0",
       "awayPts": 109.8,
@@ -853,7 +875,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-23T16:32:09Z",
+        "reportPulledAt": "2026-12-23T21:33:02Z",
         "source": "espn",
         "away": [
           {
@@ -951,18 +973,18 @@
     },
     {
       "gameId": "20261229-BKN-POR",
-      "generatedAt": "2026-12-23T16:32:09Z",
+      "generatedAt": "2026-12-23T21:33:03Z",
       "ratingsAsOf": "2026-12-23T06:08:14Z",
       "modelVersion": "v2.0",
       "awayPts": 106.2,
-      "homePts": 112.7,
-      "margin": 6.46,
-      "spreadHome": -6.5,
-      "total": 219.0,
+      "homePts": 110.5,
+      "margin": 4.29,
+      "spreadHome": -4.3,
+      "total": 216.8,
       "pace": 101.1,
-      "homeWinProb": 0.6774,
-      "fairMlHome": -210,
-      "fairMlAway": 210,
+      "homeWinProb": 0.6201,
+      "fairMlHome": -163,
+      "fairMlAway": 163,
       "contributions": [
         {
           "key": "offense",
@@ -986,7 +1008,7 @@
         },
         {
           "key": "injuries",
-          "pts": -2.42
+          "pts": -4.59
         }
       ],
       "sample": {
@@ -1017,7 +1039,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-23T16:32:09Z",
+        "reportPulledAt": "2026-12-23T21:33:02Z",
         "source": "espn",
         "away": [
           {
@@ -1033,6 +1055,17 @@
           }
         ],
         "home": [
+          {
+            "player": "Ja Morant",
+            "team": "POR",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Nose Bruise",
+            "matched": true,
+            "expMin": 27.3,
+            "value": 5.06,
+            "impactPts": 2.17
+          },
           {
             "player": "Shaedon Sharpe",
             "team": "POR",
@@ -1071,7 +1104,7 @@
     },
     {
       "gameId": "20261229-PHI-SAC",
-      "generatedAt": "2026-12-23T16:32:09Z",
+      "generatedAt": "2026-12-23T21:33:03Z",
       "ratingsAsOf": "2026-12-23T06:08:14Z",
       "modelVersion": "v2.0",
       "awayPts": 108.8,
@@ -1132,7 +1165,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-23T16:32:09Z",
+        "reportPulledAt": "2026-12-23T21:33:02Z",
         "source": "espn",
         "away": [
           {
@@ -1171,6 +1204,17 @@
         ],
         "home": [
           {
+            "player": "Leaky Black",
+            "team": "SAC",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Ankle Soreness",
+            "matched": true,
+            "expMin": 15.2,
+            "value": 0.0,
+            "impactPts": 0.0
+          },
+          {
             "player": "Keegan Murray",
             "team": "SAC",
             "status": "out",
@@ -1197,7 +1241,7 @@
     },
     {
       "gameId": "20261229-HOU-LAL",
-      "generatedAt": "2026-12-23T16:32:09Z",
+      "generatedAt": "2026-12-23T21:33:03Z",
       "ratingsAsOf": "2026-12-23T06:08:14Z",
       "modelVersion": "v2.0",
       "awayPts": 113.2,
@@ -1260,7 +1304,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-23T16:32:09Z",
+        "reportPulledAt": "2026-12-23T21:33:02Z",
         "source": "espn",
         "away": [
           {
