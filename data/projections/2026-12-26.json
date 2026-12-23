@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261226-POR-WAS",
-      "generatedAt": "2026-12-23T23:23:48Z",
+      "generatedAt": "2026-12-23T23:33:53Z",
       "ratingsAsOf": "2026-12-23T06:08:14Z",
       "modelVersion": "v2.0",
       "awayPts": 110.7,
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-23T23:23:48Z",
+        "reportPulledAt": "2026-12-23T23:33:53Z",
         "source": "espn",
         "away": [
           {
@@ -162,7 +162,7 @@
     },
     {
       "gameId": "20261226-CHA-ATL",
-      "generatedAt": "2026-12-23T23:23:48Z",
+      "generatedAt": "2026-12-23T23:33:53Z",
       "ratingsAsOf": "2026-12-23T06:08:14Z",
       "modelVersion": "v2.0",
       "awayPts": 100.8,
@@ -223,7 +223,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-23T23:23:48Z",
+        "reportPulledAt": "2026-12-23T23:33:53Z",
         "source": "espn",
         "away": [
           {
@@ -321,7 +321,7 @@
     },
     {
       "gameId": "20261226-IND-UTA",
-      "generatedAt": "2026-12-23T23:23:48Z",
+      "generatedAt": "2026-12-23T23:33:53Z",
       "ratingsAsOf": "2026-12-23T06:08:14Z",
       "modelVersion": "v2.0",
       "awayPts": 112.3,
@@ -385,7 +385,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-23T23:23:48Z",
+        "reportPulledAt": "2026-12-23T23:33:53Z",
         "source": "espn",
         "away": [
           {
@@ -450,7 +450,7 @@
     },
     {
       "gameId": "20261226-NOP-BKN",
-      "generatedAt": "2026-12-23T23:23:48Z",
+      "generatedAt": "2026-12-23T23:33:53Z",
       "ratingsAsOf": "2026-12-23T06:08:14Z",
       "modelVersion": "v2.0",
       "awayPts": 107.6,
@@ -513,7 +513,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-23T23:23:48Z",
+        "reportPulledAt": "2026-12-23T23:33:53Z",
         "source": "espn",
         "away": [
           {
@@ -567,7 +567,7 @@
     },
     {
       "gameId": "20261226-TOR-ORL",
-      "generatedAt": "2026-12-23T23:23:48Z",
+      "generatedAt": "2026-12-23T23:33:53Z",
       "ratingsAsOf": "2026-12-23T06:08:14Z",
       "modelVersion": "v2.0",
       "awayPts": 99.4,
@@ -628,7 +628,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-23T23:23:48Z",
+        "reportPulledAt": "2026-12-23T23:33:53Z",
         "source": "espn",
         "away": [
           {
@@ -748,18 +748,18 @@
     },
     {
       "gameId": "20261226-DET-CHI",
-      "generatedAt": "2026-12-23T23:23:48Z",
+      "generatedAt": "2026-12-23T23:33:53Z",
       "ratingsAsOf": "2026-12-23T06:08:14Z",
       "modelVersion": "v2.0",
       "awayPts": 110.0,
-      "homePts": 107.5,
-      "margin": -2.47,
-      "spreadHome": 2.5,
-      "total": 217.5,
+      "homePts": 107.2,
+      "margin": -2.78,
+      "spreadHome": 2.8,
+      "total": 217.2,
       "pace": 102.6,
-      "homeWinProb": 0.4303,
-      "fairMlHome": 132,
-      "fairMlAway": -132,
+      "homeWinProb": 0.4216,
+      "fairMlHome": 137,
+      "fairMlAway": -137,
       "contributions": [
         {
           "key": "offense",
@@ -783,7 +783,7 @@
         },
         {
           "key": "injuries",
-          "pts": 4.05
+          "pts": 3.74
         }
       ],
       "sample": {
@@ -811,7 +811,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-23T23:23:48Z",
+        "reportPulledAt": "2026-12-23T23:33:53Z",
         "source": "espn",
         "away": [
           {
@@ -870,13 +870,35 @@
             "expMin": 21.6,
             "value": 2.44,
             "impactPts": 1.05
+          },
+          {
+            "player": "Noa Essengue",
+            "team": "CHI",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Hip Bruise",
+            "matched": true,
+            "expMin": 13.9,
+            "value": 0.73,
+            "impactPts": 0.31
+          },
+          {
+            "player": "Patrick Williams",
+            "team": "CHI",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Hamstring Soreness",
+            "matched": true,
+            "expMin": 20.0,
+            "value": 0.0,
+            "impactPts": 0.0
           }
         ]
       }
     },
     {
       "gameId": "20261226-PHX-DAL",
-      "generatedAt": "2026-12-23T23:23:48Z",
+      "generatedAt": "2026-12-23T23:33:53Z",
       "ratingsAsOf": "2026-12-23T06:08:14Z",
       "modelVersion": "v2.0",
       "awayPts": 107.3,
@@ -939,7 +961,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-23T23:23:48Z",
+        "reportPulledAt": "2026-12-23T23:33:53Z",
         "source": "espn",
         "away": [
           {
@@ -1048,7 +1070,7 @@
     },
     {
       "gameId": "20261226-MEM-LAC",
-      "generatedAt": "2026-12-23T23:23:48Z",
+      "generatedAt": "2026-12-23T23:33:53Z",
       "ratingsAsOf": "2026-12-23T06:08:14Z",
       "modelVersion": "v2.0",
       "awayPts": 108.8,
@@ -1111,7 +1133,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-23T23:23:48Z",
+        "reportPulledAt": "2026-12-23T23:33:53Z",
         "source": "espn",
         "away": [
           {
