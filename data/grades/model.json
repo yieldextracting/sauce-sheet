@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:05:39Z",
+  "generatedAt": "2026-12-23T02:46:10Z",
   "grades": [
     {
       "source": "model",
@@ -7231,14 +7231,14 @@
       "line": 1.5,
       "price": -110,
       "units": 1.0,
-      "result": "pending",
-      "profitU": 0.0,
+      "result": "loss",
+      "profitU": -1.0,
       "edge": 0.1,
       "closingLine": -1.5,
       "clvPts": 3.0,
       "clvProb": null,
       "closeMinutesBeforeTip": 35,
-      "finalScore": null
+      "finalScore": "102-109"
     },
     {
       "source": "model",
@@ -7358,15 +7358,15 @@
   "summary": {
     "all": {
       "w": 187,
-      "l": 191,
+      "l": 192,
       "p": 0,
-      "pending": 9,
-      "units": -20.998,
-      "risked": 378.0,
-      "roi": -0.0556,
-      "clvPtsAvg": 0.114,
-      "beatClosePct": 0.3042,
-      "clvN": 378
+      "pending": 8,
+      "units": -21.998,
+      "risked": 379.0,
+      "roi": -0.058,
+      "clvPtsAvg": 0.121,
+      "beatClosePct": 0.3061,
+      "clvN": 379
     },
     "edge1.5": {
       "w": 128,
