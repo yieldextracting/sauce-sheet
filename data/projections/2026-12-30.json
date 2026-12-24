@@ -3,8 +3,8 @@
   "games": [
     {
       "gameId": "20261230-NOP-DET",
-      "generatedAt": "2026-12-24T05:47:32Z",
-      "ratingsAsOf": "2026-12-24T05:47:32Z",
+      "generatedAt": "2026-12-24T06:17:42Z",
+      "ratingsAsOf": "2026-12-24T06:17:42Z",
       "modelVersion": "v2.0",
       "awayPts": 101.1,
       "homePts": 110.2,
@@ -12,13 +12,13 @@
       "spreadHome": -9.1,
       "total": 211.3,
       "pace": 101.0,
-      "homeWinProb": 0.7405,
-      "fairMlHome": -285,
-      "fairMlAway": 285,
+      "homeWinProb": 0.7406,
+      "fairMlHome": -286,
+      "fairMlAway": 286,
       "contributions": [
         {
           "key": "offense",
-          "pts": 3.54
+          "pts": 3.53
         },
         {
           "key": "defense",
@@ -140,8 +140,8 @@
     },
     {
       "gameId": "20261230-WAS-TOR",
-      "generatedAt": "2026-12-24T05:47:32Z",
-      "ratingsAsOf": "2026-12-24T05:47:32Z",
+      "generatedAt": "2026-12-24T06:17:42Z",
+      "ratingsAsOf": "2026-12-24T06:17:42Z",
       "modelVersion": "v2.0",
       "awayPts": 101.6,
       "homePts": 106.1,
@@ -310,16 +310,16 @@
     },
     {
       "gameId": "20261230-BOS-CHI",
-      "generatedAt": "2026-12-24T05:47:32Z",
-      "ratingsAsOf": "2026-12-24T05:47:32Z",
+      "generatedAt": "2026-12-24T06:17:42Z",
+      "ratingsAsOf": "2026-12-24T06:17:42Z",
       "modelVersion": "v2.0",
       "awayPts": 117.9,
       "homePts": 103.4,
-      "margin": -14.51,
+      "margin": -14.5,
       "spreadHome": 14.5,
       "total": 221.4,
       "pace": 101.5,
-      "homeWinProb": 0.1508,
+      "homeWinProb": 0.1509,
       "fairMlHome": 563,
       "fairMlAway": -563,
       "contributions": [
@@ -438,8 +438,8 @@
     },
     {
       "gameId": "20261230-NYK-UTA",
-      "generatedAt": "2026-12-24T05:47:32Z",
-      "ratingsAsOf": "2026-12-24T05:47:32Z",
+      "generatedAt": "2026-12-24T06:17:42Z",
+      "ratingsAsOf": "2026-12-24T06:17:42Z",
       "modelVersion": "v2.0",
       "awayPts": 110.5,
       "homePts": 108.0,
@@ -457,7 +457,7 @@
         },
         {
           "key": "defense",
-          "pts": -6.04
+          "pts": -6.05
         },
         {
           "key": "pace",
@@ -578,8 +578,8 @@
     },
     {
       "gameId": "20261230-PHI-PHX",
-      "generatedAt": "2026-12-24T05:47:32Z",
-      "ratingsAsOf": "2026-12-24T05:47:32Z",
+      "generatedAt": "2026-12-24T06:17:42Z",
+      "ratingsAsOf": "2026-12-24T06:17:42Z",
       "modelVersion": "v2.0",
       "awayPts": 101.4,
       "homePts": 109.9,
@@ -593,11 +593,11 @@
       "contributions": [
         {
           "key": "offense",
-          "pts": 1.11
+          "pts": 1.12
         },
         {
           "key": "defense",
-          "pts": 0.15
+          "pts": 0.14
         },
         {
           "key": "pace",
@@ -729,26 +729,26 @@
     },
     {
       "gameId": "20261230-HOU-GSW",
-      "generatedAt": "2026-12-24T05:47:32Z",
-      "ratingsAsOf": "2026-12-24T05:47:32Z",
+      "generatedAt": "2026-12-24T06:17:42Z",
+      "ratingsAsOf": "2026-12-24T06:17:42Z",
       "modelVersion": "v2.0",
-      "awayPts": 113.6,
+      "awayPts": 113.7,
       "homePts": 102.4,
-      "margin": -11.23,
-      "spreadHome": 11.2,
+      "margin": -11.31,
+      "spreadHome": 11.3,
       "total": 216.1,
       "pace": 99.4,
-      "homeWinProb": 0.2119,
-      "fairMlHome": 372,
-      "fairMlAway": -372,
+      "homeWinProb": 0.2103,
+      "fairMlHome": 376,
+      "fairMlAway": -376,
       "contributions": [
         {
           "key": "offense",
-          "pts": -5.41
+          "pts": -5.51
         },
         {
           "key": "defense",
-          "pts": -2.77
+          "pts": -2.81
         },
         {
           "key": "pace",
@@ -764,13 +764,13 @@
         },
         {
           "key": "injuries",
-          "pts": -6.78
+          "pts": -6.72
         }
       ],
       "sample": {
         "awayGP": 30,
-        "homeGP": 29,
-        "priorWeight": 0.2532
+        "homeGP": 30,
+        "priorWeight": 0.25
       },
       "flags": [
         "b2b_away",
@@ -850,9 +850,9 @@
             "pPlay": 0.0,
             "reason": "Knee Soreness",
             "matched": true,
-            "expMin": 12.6,
-            "value": 1.0,
-            "impactPts": 0.43
+            "expMin": 10.9,
+            "value": 0.87,
+            "impactPts": 0.37
           }
         ]
       }
