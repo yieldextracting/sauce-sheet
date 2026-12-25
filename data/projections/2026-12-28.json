@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261228-NOP-TOR",
-      "generatedAt": "2026-12-25T17:00:43Z",
+      "generatedAt": "2026-12-25T19:31:30Z",
       "ratingsAsOf": "2026-12-25T08:56:40Z",
       "modelVersion": "v2.0",
       "awayPts": 109.3,
@@ -66,7 +66,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-25T17:00:43Z",
+        "reportPulledAt": "2026-12-25T19:31:30Z",
         "source": "espn",
         "away": [
           {
@@ -142,7 +142,7 @@
     },
     {
       "gameId": "20261228-CLE-BOS",
-      "generatedAt": "2026-12-25T17:00:43Z",
+      "generatedAt": "2026-12-25T19:31:30Z",
       "ratingsAsOf": "2026-12-25T08:56:40Z",
       "modelVersion": "v2.0",
       "awayPts": 104.7,
@@ -205,7 +205,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-25T17:00:43Z",
+        "reportPulledAt": "2026-12-25T19:31:30Z",
         "source": "espn",
         "away": [
           {
@@ -248,7 +248,7 @@
     },
     {
       "gameId": "20261228-GSW-PHX",
-      "generatedAt": "2026-12-25T17:00:43Z",
+      "generatedAt": "2026-12-25T19:31:30Z",
       "ratingsAsOf": "2026-12-25T08:56:40Z",
       "modelVersion": "v2.0",
       "awayPts": 101.8,
@@ -312,7 +312,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-25T17:00:43Z",
+        "reportPulledAt": "2026-12-25T19:31:30Z",
         "source": "espn",
         "away": [
           {
@@ -421,18 +421,18 @@
     },
     {
       "gameId": "20261228-MIN-DEN",
-      "generatedAt": "2026-12-25T17:00:43Z",
+      "generatedAt": "2026-12-25T19:31:30Z",
       "ratingsAsOf": "2026-12-25T08:56:40Z",
       "modelVersion": "v2.0",
-      "awayPts": 103.9,
+      "awayPts": 103.1,
       "homePts": 113.5,
-      "margin": 9.61,
-      "spreadHome": -9.6,
-      "total": 217.4,
+      "margin": 10.45,
+      "spreadHome": -10.4,
+      "total": 216.6,
       "pace": 101.9,
-      "homeWinProb": 0.7531,
-      "fairMlHome": -305,
-      "fairMlAway": 305,
+      "homeWinProb": 0.7716,
+      "fairMlHome": -338,
+      "fairMlAway": 338,
       "contributions": [
         {
           "key": "offense",
@@ -456,7 +456,7 @@
         },
         {
           "key": "injuries",
-          "pts": 7.56
+          "pts": 8.4
         }
       ],
       "sample": {
@@ -489,7 +489,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-25T17:00:43Z",
+        "reportPulledAt": "2026-12-25T19:31:30Z",
         "source": "espn",
         "away": [
           {
@@ -535,6 +535,17 @@
             "expMin": 26.0,
             "value": 2.0,
             "impactPts": 0.86
+          },
+          {
+            "player": "Jonathan Kuminga",
+            "team": "MIN",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Foot",
+            "matched": true,
+            "expMin": 32.7,
+            "value": 1.96,
+            "impactPts": 0.84
           },
           {
             "player": "Donte DiVincenzo",
