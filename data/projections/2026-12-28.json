@@ -3,16 +3,16 @@
   "games": [
     {
       "gameId": "20261228-NOP-TOR",
-      "generatedAt": "2026-12-26T05:07:13Z",
-      "ratingsAsOf": "2026-12-26T05:07:13Z",
+      "generatedAt": "2026-12-26T06:07:29Z",
+      "ratingsAsOf": "2026-12-26T06:07:29Z",
       "modelVersion": "v2.0",
       "awayPts": 109.3,
       "homePts": 107.0,
       "margin": -2.27,
       "spreadHome": 2.3,
-      "total": 216.3,
+      "total": 216.4,
       "pace": 101.4,
-      "homeWinProb": 0.4358,
+      "homeWinProb": 0.4359,
       "fairMlHome": 129,
       "fairMlAway": -129,
       "contributions": [
@@ -142,16 +142,16 @@
     },
     {
       "gameId": "20261228-CLE-BOS",
-      "generatedAt": "2026-12-26T05:07:13Z",
-      "ratingsAsOf": "2026-12-26T05:07:13Z",
+      "generatedAt": "2026-12-26T06:07:29Z",
+      "ratingsAsOf": "2026-12-26T06:07:29Z",
       "modelVersion": "v2.0",
       "awayPts": 104.2,
       "homePts": 118.0,
-      "margin": 13.84,
-      "spreadHome": -13.8,
+      "margin": 13.85,
+      "spreadHome": -13.9,
       "total": 222.2,
       "pace": 99.1,
-      "homeWinProb": 0.8379,
+      "homeWinProb": 0.838,
       "fairMlHome": -517,
       "fairMlAway": 517,
       "contributions": [
@@ -248,26 +248,26 @@
     },
     {
       "gameId": "20261228-GSW-PHX",
-      "generatedAt": "2026-12-26T05:07:13Z",
-      "ratingsAsOf": "2026-12-26T05:07:13Z",
+      "generatedAt": "2026-12-26T06:07:29Z",
+      "ratingsAsOf": "2026-12-26T06:07:29Z",
       "modelVersion": "v2.0",
-      "awayPts": 101.8,
-      "homePts": 109.7,
-      "margin": 7.95,
-      "spreadHome": -8.0,
-      "total": 211.5,
+      "awayPts": 101.7,
+      "homePts": 109.8,
+      "margin": 8.11,
+      "spreadHome": -8.1,
+      "total": 211.4,
       "pace": 99.7,
-      "homeWinProb": 0.7144,
-      "fairMlHome": -250,
-      "fairMlAway": 250,
+      "homeWinProb": 0.7183,
+      "fairMlHome": -255,
+      "fairMlAway": 255,
       "contributions": [
         {
           "key": "offense",
-          "pts": 0.26
+          "pts": 0.38
         },
         {
           "key": "defense",
-          "pts": -0.33
+          "pts": -0.25
         },
         {
           "key": "pace",
@@ -283,13 +283,13 @@
         },
         {
           "key": "injuries",
-          "pts": 3.47
+          "pts": 3.43
         }
       ],
       "sample": {
-        "awayGP": 30,
+        "awayGP": 31,
         "homeGP": 30,
-        "priorWeight": 0.25
+        "priorWeight": 0.247
       },
       "flags": [
         "b2b_away",
@@ -355,9 +355,9 @@
             "pPlay": 0.0,
             "reason": "Knee Soreness",
             "matched": true,
-            "expMin": 10.9,
-            "value": 0.87,
-            "impactPts": 0.37
+            "expMin": 9.5,
+            "value": 0.76,
+            "impactPts": 0.33
           }
         ],
         "home": [
@@ -410,26 +410,26 @@
     },
     {
       "gameId": "20261228-MIN-DEN",
-      "generatedAt": "2026-12-26T05:07:13Z",
-      "ratingsAsOf": "2026-12-26T05:07:13Z",
+      "generatedAt": "2026-12-26T06:07:29Z",
+      "ratingsAsOf": "2026-12-26T06:07:29Z",
       "modelVersion": "v2.0",
-      "awayPts": 103.6,
+      "awayPts": 103.4,
       "homePts": 113.2,
-      "margin": 9.58,
-      "spreadHome": -9.6,
-      "total": 216.7,
-      "pace": 101.9,
-      "homeWinProb": 0.7524,
-      "fairMlHome": -304,
-      "fairMlAway": 304,
+      "margin": 9.8,
+      "spreadHome": -9.8,
+      "total": 216.6,
+      "pace": 101.8,
+      "homeWinProb": 0.7574,
+      "fairMlHome": -312,
+      "fairMlAway": 312,
       "contributions": [
         {
           "key": "offense",
-          "pts": 1.27
+          "pts": 1.36
         },
         {
           "key": "defense",
-          "pts": -6.3
+          "pts": -6.17
         },
         {
           "key": "pace",
@@ -450,8 +450,8 @@
       ],
       "sample": {
         "awayGP": 32,
-        "homeGP": 28,
-        "priorWeight": 0.2506
+        "homeGP": 29,
+        "priorWeight": 0.2473
       },
       "flags": [
         "b2b_away",
