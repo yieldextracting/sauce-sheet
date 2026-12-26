@@ -3,8 +3,8 @@
   "games": [
     {
       "gameId": "20261228-NOP-TOR",
-      "generatedAt": "2026-12-26T03:26:47Z",
-      "ratingsAsOf": "2026-12-26T00:44:31Z",
+      "generatedAt": "2026-12-26T03:36:53Z",
+      "ratingsAsOf": "2026-12-26T03:36:53Z",
       "modelVersion": "v2.0",
       "awayPts": 109.3,
       "homePts": 107.0,
@@ -12,13 +12,13 @@
       "spreadHome": 2.3,
       "total": 216.3,
       "pace": 101.4,
-      "homeWinProb": 0.4359,
+      "homeWinProb": 0.4358,
       "fairMlHome": 129,
       "fairMlAway": -129,
       "contributions": [
         {
           "key": "offense",
-          "pts": 3.17
+          "pts": 3.16
         },
         {
           "key": "defense",
@@ -142,16 +142,16 @@
     },
     {
       "gameId": "20261228-CLE-BOS",
-      "generatedAt": "2026-12-26T03:26:47Z",
-      "ratingsAsOf": "2026-12-26T00:44:31Z",
+      "generatedAt": "2026-12-26T03:36:53Z",
+      "ratingsAsOf": "2026-12-26T03:36:53Z",
       "modelVersion": "v2.0",
       "awayPts": 104.2,
       "homePts": 118.0,
-      "margin": 13.85,
-      "spreadHome": -13.9,
+      "margin": 13.84,
+      "spreadHome": -13.8,
       "total": 222.2,
       "pace": 99.1,
-      "homeWinProb": 0.838,
+      "homeWinProb": 0.8379,
       "fairMlHome": -517,
       "fairMlAway": 517,
       "contributions": [
@@ -248,16 +248,16 @@
     },
     {
       "gameId": "20261228-GSW-PHX",
-      "generatedAt": "2026-12-26T03:26:47Z",
-      "ratingsAsOf": "2026-12-26T00:44:31Z",
+      "generatedAt": "2026-12-26T03:36:53Z",
+      "ratingsAsOf": "2026-12-26T03:36:53Z",
       "modelVersion": "v2.0",
       "awayPts": 101.8,
       "homePts": 109.7,
-      "margin": 7.94,
-      "spreadHome": -7.9,
+      "margin": 7.95,
+      "spreadHome": -8.0,
       "total": 211.5,
       "pace": 99.7,
-      "homeWinProb": 0.7142,
+      "homeWinProb": 0.7144,
       "fairMlHome": -250,
       "fairMlAway": 250,
       "contributions": [
@@ -267,7 +267,7 @@
         },
         {
           "key": "defense",
-          "pts": -0.34
+          "pts": -0.33
         },
         {
           "key": "pace",
@@ -410,30 +410,30 @@
     },
     {
       "gameId": "20261228-MIN-DEN",
-      "generatedAt": "2026-12-26T03:26:47Z",
-      "ratingsAsOf": "2026-12-26T00:44:31Z",
+      "generatedAt": "2026-12-26T03:36:53Z",
+      "ratingsAsOf": "2026-12-26T03:36:53Z",
       "modelVersion": "v2.0",
       "awayPts": 103.6,
-      "homePts": 113.0,
-      "margin": 9.42,
-      "spreadHome": -9.4,
-      "total": 216.6,
+      "homePts": 113.2,
+      "margin": 9.58,
+      "spreadHome": -9.6,
+      "total": 216.7,
       "pace": 101.9,
-      "homeWinProb": 0.7488,
-      "fairMlHome": -298,
-      "fairMlAway": 298,
+      "homeWinProb": 0.7524,
+      "fairMlHome": -304,
+      "fairMlAway": 304,
       "contributions": [
         {
           "key": "offense",
-          "pts": 1.14
+          "pts": 1.27
         },
         {
           "key": "defense",
-          "pts": -6.44
+          "pts": -6.3
         },
         {
           "key": "pace",
-          "pts": 0.02
+          "pts": 0.03
         },
         {
           "key": "home",
@@ -445,13 +445,13 @@
         },
         {
           "key": "injuries",
-          "pts": 7.31
+          "pts": 7.2
         }
       ],
       "sample": {
-        "awayGP": 31,
+        "awayGP": 32,
         "homeGP": 28,
-        "priorWeight": 0.2535
+        "priorWeight": 0.2506
       },
       "flags": [
         "b2b_away",
@@ -532,9 +532,9 @@
             "pPlay": 0.0,
             "reason": "Foot",
             "matched": true,
-            "expMin": 32.7,
-            "value": 1.96,
-            "impactPts": 0.84
+            "expMin": 28.5,
+            "value": 1.71,
+            "impactPts": 0.73
           },
           {
             "player": "Jaylen Clark",
@@ -543,7 +543,7 @@
             "pPlay": 0.0,
             "reason": "Hamstring Soreness",
             "matched": true,
-            "expMin": 13.3,
+            "expMin": 13.7,
             "value": 0.0,
             "impactPts": 0.0
           }
