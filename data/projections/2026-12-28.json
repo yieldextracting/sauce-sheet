@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261228-NOP-TOR",
-      "generatedAt": "2026-12-26T06:07:29Z",
+      "generatedAt": "2026-12-26T15:16:04Z",
       "ratingsAsOf": "2026-12-26T06:07:29Z",
       "modelVersion": "v2.0",
       "awayPts": 109.3,
@@ -66,7 +66,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-26T03:26:47Z",
+        "reportPulledAt": "2026-12-26T15:16:04Z",
         "source": "espn",
         "away": [
           {
@@ -142,7 +142,7 @@
     },
     {
       "gameId": "20261228-CLE-BOS",
-      "generatedAt": "2026-12-26T06:07:29Z",
+      "generatedAt": "2026-12-26T15:16:04Z",
       "ratingsAsOf": "2026-12-26T06:07:29Z",
       "modelVersion": "v2.0",
       "awayPts": 104.2,
@@ -205,7 +205,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-26T03:26:47Z",
+        "reportPulledAt": "2026-12-26T15:16:04Z",
         "source": "espn",
         "away": [
           {
@@ -248,7 +248,7 @@
     },
     {
       "gameId": "20261228-GSW-PHX",
-      "generatedAt": "2026-12-26T06:07:29Z",
+      "generatedAt": "2026-12-26T15:16:04Z",
       "ratingsAsOf": "2026-12-26T06:07:29Z",
       "modelVersion": "v2.0",
       "awayPts": 101.7,
@@ -312,7 +312,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-26T03:26:47Z",
+        "reportPulledAt": "2026-12-26T15:16:04Z",
         "source": "espn",
         "away": [
           {
@@ -410,18 +410,18 @@
     },
     {
       "gameId": "20261228-MIN-DEN",
-      "generatedAt": "2026-12-26T06:07:29Z",
+      "generatedAt": "2026-12-26T15:16:04Z",
       "ratingsAsOf": "2026-12-26T06:07:29Z",
       "modelVersion": "v2.0",
-      "awayPts": 103.4,
+      "awayPts": 106.7,
       "homePts": 113.2,
-      "margin": 9.8,
-      "spreadHome": -9.8,
-      "total": 216.6,
+      "margin": 6.45,
+      "spreadHome": -6.5,
+      "total": 219.9,
       "pace": 101.8,
-      "homeWinProb": 0.7574,
-      "fairMlHome": -312,
-      "fairMlAway": 312,
+      "homeWinProb": 0.677,
+      "fairMlHome": -210,
+      "fairMlAway": 210,
       "contributions": [
         {
           "key": "offense",
@@ -445,7 +445,7 @@
         },
         {
           "key": "injuries",
-          "pts": 7.2
+          "pts": 3.85
         }
       ],
       "sample": {
@@ -478,7 +478,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-26T03:26:47Z",
+        "reportPulledAt": "2026-12-26T15:16:04Z",
         "source": "espn",
         "away": [
           {
@@ -493,17 +493,6 @@
             "impactPts": 4.77
           },
           {
-            "player": "Bones Hyland",
-            "team": "MIN",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Ankle Sprain",
-            "matched": true,
-            "expMin": 19.9,
-            "value": 4.1,
-            "impactPts": 1.76
-          },
-          {
             "player": "Joan Beringer",
             "team": "MIN",
             "status": "out",
@@ -513,39 +502,6 @@
             "expMin": 13.8,
             "value": 2.38,
             "impactPts": 1.02
-          },
-          {
-            "player": "Terrence Shannon Jr.",
-            "team": "MIN",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Wrist Bruise",
-            "matched": true,
-            "expMin": 26.0,
-            "value": 2.0,
-            "impactPts": 0.86
-          },
-          {
-            "player": "Jonathan Kuminga",
-            "team": "MIN",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Foot",
-            "matched": true,
-            "expMin": 28.5,
-            "value": 1.71,
-            "impactPts": 0.73
-          },
-          {
-            "player": "Jaylen Clark",
-            "team": "MIN",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Hamstring Soreness",
-            "matched": true,
-            "expMin": 13.7,
-            "value": 0.0,
-            "impactPts": 0.0
           }
         ],
         "home": [
