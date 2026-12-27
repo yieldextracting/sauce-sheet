@@ -3,18 +3,18 @@
   "games": [
     {
       "gameId": "20261228-NOP-TOR",
-      "generatedAt": "2026-12-27T06:03:45Z",
+      "generatedAt": "2026-12-27T16:58:51Z",
       "ratingsAsOf": "2026-12-27T06:03:45Z",
       "modelVersion": "v2.0",
       "awayPts": 109.4,
-      "homePts": 107.6,
-      "margin": -1.81,
-      "spreadHome": 1.8,
-      "total": 217.1,
+      "homePts": 107.7,
+      "margin": -1.69,
+      "spreadHome": 1.7,
+      "total": 217.2,
       "pace": 101.3,
-      "homeWinProb": 0.4486,
-      "fairMlHome": 123,
-      "fairMlAway": -123,
+      "homeWinProb": 0.452,
+      "fairMlHome": 121,
+      "fairMlAway": -121,
       "contributions": [
         {
           "key": "offense",
@@ -38,7 +38,7 @@
         },
         {
           "key": "injuries",
-          "pts": -8.91
+          "pts": -8.79
         }
       ],
       "sample": {
@@ -66,7 +66,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T02:22:43Z",
+        "reportPulledAt": "2026-12-27T16:58:51Z",
         "source": "espn",
         "away": [],
         "home": [
@@ -95,13 +95,13 @@
           {
             "player": "Jamison Battle",
             "team": "TOR",
-            "status": "out",
-            "pPlay": 0.0,
+            "status": "questionable",
+            "pPlay": 0.5,
             "reason": "Ankle",
             "matched": true,
             "expMin": 15.9,
             "value": 0.53,
-            "impactPts": 0.23
+            "impactPts": 0.11
           },
           {
             "player": "Trayce Jackson-Davis",
@@ -119,7 +119,7 @@
     },
     {
       "gameId": "20261228-CLE-BOS",
-      "generatedAt": "2026-12-27T06:03:45Z",
+      "generatedAt": "2026-12-27T16:58:51Z",
       "ratingsAsOf": "2026-12-27T06:03:45Z",
       "modelVersion": "v2.0",
       "awayPts": 104.2,
@@ -182,7 +182,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T02:22:43Z",
+        "reportPulledAt": "2026-12-27T16:58:51Z",
         "source": "espn",
         "away": [
           {
@@ -208,12 +208,24 @@
             "impactPts": 0.0
           }
         ],
-        "home": []
+        "home": [
+          {
+            "player": "Amari Williams",
+            "team": "BOS",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Teeth Surgery",
+            "matched": true,
+            "expMin": 3.3,
+            "value": 0.0,
+            "impactPts": 0.0
+          }
+        ]
       }
     },
     {
       "gameId": "20261228-GSW-PHX",
-      "generatedAt": "2026-12-27T06:03:45Z",
+      "generatedAt": "2026-12-27T16:58:51Z",
       "ratingsAsOf": "2026-12-27T06:03:45Z",
       "modelVersion": "v2.0",
       "awayPts": 101.8,
@@ -277,7 +289,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T02:22:43Z",
+        "reportPulledAt": "2026-12-27T16:58:51Z",
         "source": "espn",
         "away": [
           {
@@ -364,7 +376,7 @@
     },
     {
       "gameId": "20261228-MIN-DEN",
-      "generatedAt": "2026-12-27T06:03:45Z",
+      "generatedAt": "2026-12-27T16:58:51Z",
       "ratingsAsOf": "2026-12-27T06:03:45Z",
       "modelVersion": "v2.0",
       "awayPts": 103.6,
@@ -432,7 +444,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T02:22:43Z",
+        "reportPulledAt": "2026-12-27T16:58:51Z",
         "source": "espn",
         "away": [
           {
