@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261228-NOP-TOR",
-      "generatedAt": "2026-12-27T01:41:00Z",
+      "generatedAt": "2026-12-27T01:51:04Z",
       "ratingsAsOf": "2026-12-27T01:41:00Z",
       "modelVersion": "v2.0",
       "awayPts": 109.8,
@@ -66,7 +66,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T01:41:00Z",
+        "reportPulledAt": "2026-12-27T01:51:04Z",
         "source": "espn",
         "away": [],
         "home": [
@@ -119,7 +119,7 @@
     },
     {
       "gameId": "20261228-CLE-BOS",
-      "generatedAt": "2026-12-27T01:41:00Z",
+      "generatedAt": "2026-12-27T01:51:04Z",
       "ratingsAsOf": "2026-12-27T01:41:00Z",
       "modelVersion": "v2.0",
       "awayPts": 104.2,
@@ -182,7 +182,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T01:41:00Z",
+        "reportPulledAt": "2026-12-27T01:51:04Z",
         "source": "espn",
         "away": [
           {
@@ -213,7 +213,7 @@
     },
     {
       "gameId": "20261228-GSW-PHX",
-      "generatedAt": "2026-12-27T01:41:00Z",
+      "generatedAt": "2026-12-27T01:51:04Z",
       "ratingsAsOf": "2026-12-27T01:41:00Z",
       "modelVersion": "v2.0",
       "awayPts": 101.7,
@@ -277,7 +277,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T01:41:00Z",
+        "reportPulledAt": "2026-12-27T01:51:04Z",
         "source": "espn",
         "away": [
           {
@@ -364,18 +364,18 @@
     },
     {
       "gameId": "20261228-MIN-DEN",
-      "generatedAt": "2026-12-27T01:41:00Z",
+      "generatedAt": "2026-12-27T01:51:04Z",
       "ratingsAsOf": "2026-12-27T01:41:00Z",
       "modelVersion": "v2.0",
-      "awayPts": 106.1,
+      "awayPts": 104.4,
       "homePts": 113.7,
-      "margin": 7.55,
-      "spreadHome": -7.6,
-      "total": 219.8,
+      "margin": 9.31,
+      "spreadHome": -9.3,
+      "total": 218.1,
       "pace": 101.8,
-      "homeWinProb": 0.7047,
-      "fairMlHome": -239,
-      "fairMlAway": 239,
+      "homeWinProb": 0.7464,
+      "fairMlHome": -294,
+      "fairMlAway": 294,
       "contributions": [
         {
           "key": "offense",
@@ -399,7 +399,7 @@
         },
         {
           "key": "injuries",
-          "pts": 4.95
+          "pts": 6.71
         }
       ],
       "sample": {
@@ -432,7 +432,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T01:41:00Z",
+        "reportPulledAt": "2026-12-27T01:51:04Z",
         "source": "espn",
         "away": [
           {
@@ -445,6 +445,17 @@
             "expMin": 34.6,
             "value": 11.11,
             "impactPts": 4.77
+          },
+          {
+            "player": "Bones Hyland",
+            "team": "MIN",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Ankle Sprain",
+            "matched": true,
+            "expMin": 19.9,
+            "value": 4.1,
+            "impactPts": 1.76
           },
           {
             "player": "Joan Beringer",
