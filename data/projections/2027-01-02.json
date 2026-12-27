@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20270102-CLE-CHA",
-      "generatedAt": "2026-12-27T18:19:24Z",
+      "generatedAt": "2026-12-27T18:29:28Z",
       "ratingsAsOf": "2026-12-27T06:03:45Z",
       "modelVersion": "v2.0",
       "awayPts": 110.3,
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T18:19:23Z",
+        "reportPulledAt": "2026-12-27T18:29:28Z",
         "source": "espn",
         "away": [
           {
@@ -140,7 +140,7 @@
     },
     {
       "gameId": "20270102-NYK-DEN",
-      "generatedAt": "2026-12-27T18:19:24Z",
+      "generatedAt": "2026-12-27T18:29:28Z",
       "ratingsAsOf": "2026-12-27T06:03:45Z",
       "modelVersion": "v2.0",
       "awayPts": 106.5,
@@ -204,7 +204,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T18:19:23Z",
+        "reportPulledAt": "2026-12-27T18:29:28Z",
         "source": "espn",
         "away": [
           {
@@ -280,7 +280,7 @@
     },
     {
       "gameId": "20270102-MIA-NOP",
-      "generatedAt": "2026-12-27T18:19:24Z",
+      "generatedAt": "2026-12-27T18:29:28Z",
       "ratingsAsOf": "2026-12-27T06:03:45Z",
       "modelVersion": "v2.0",
       "awayPts": 120.8,
@@ -343,7 +343,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T18:19:23Z",
+        "reportPulledAt": "2026-12-27T18:29:28Z",
         "source": "espn",
         "away": [],
         "home": []
@@ -351,7 +351,7 @@
     },
     {
       "gameId": "20270102-MIN-IND",
-      "generatedAt": "2026-12-27T18:19:24Z",
+      "generatedAt": "2026-12-27T18:29:28Z",
       "ratingsAsOf": "2026-12-27T06:03:45Z",
       "modelVersion": "v2.0",
       "awayPts": 105.2,
@@ -412,7 +412,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T18:19:23Z",
+        "reportPulledAt": "2026-12-27T18:29:28Z",
         "source": "espn",
         "away": [
           {
@@ -521,7 +521,7 @@
     },
     {
       "gameId": "20270102-DAL-ATL",
-      "generatedAt": "2026-12-27T18:19:24Z",
+      "generatedAt": "2026-12-27T18:29:28Z",
       "ratingsAsOf": "2026-12-27T06:03:45Z",
       "modelVersion": "v2.0",
       "awayPts": 108.1,
@@ -584,7 +584,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T18:19:23Z",
+        "reportPulledAt": "2026-12-27T18:29:28Z",
         "source": "espn",
         "away": [
           {
@@ -704,7 +704,7 @@
     },
     {
       "gameId": "20270102-LAL-CHI",
-      "generatedAt": "2026-12-27T18:19:24Z",
+      "generatedAt": "2026-12-27T18:29:28Z",
       "ratingsAsOf": "2026-12-27T06:03:45Z",
       "modelVersion": "v2.0",
       "awayPts": 119.6,
@@ -765,7 +765,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T18:19:23Z",
+        "reportPulledAt": "2026-12-27T18:29:28Z",
         "source": "espn",
         "away": [],
         "home": [
@@ -785,18 +785,18 @@
     },
     {
       "gameId": "20270102-UTA-OKC",
-      "generatedAt": "2026-12-27T18:19:24Z",
+      "generatedAt": "2026-12-27T18:29:28Z",
       "ratingsAsOf": "2026-12-27T06:03:45Z",
       "modelVersion": "v2.0",
-      "awayPts": 104.7,
+      "awayPts": 103.3,
       "homePts": 106.3,
-      "margin": 1.58,
-      "spreadHome": -1.6,
-      "total": 210.9,
+      "margin": 3.0,
+      "spreadHome": -3.0,
+      "total": 209.5,
       "pace": 101.9,
-      "homeWinProb": 0.5449,
-      "fairMlHome": -120,
-      "fairMlAway": 120,
+      "homeWinProb": 0.5847,
+      "fairMlHome": -141,
+      "fairMlAway": 141,
       "contributions": [
         {
           "key": "offense",
@@ -820,7 +820,7 @@
         },
         {
           "key": "injuries",
-          "pts": -14.17
+          "pts": -12.75
         }
       ],
       "sample": {
@@ -849,9 +849,20 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T18:19:23Z",
+        "reportPulledAt": "2026-12-27T18:29:28Z",
         "source": "espn",
         "away": [
+          {
+            "player": "Jusuf Nurkic",
+            "team": "UTA",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Foot",
+            "matched": true,
+            "expMin": 22.1,
+            "value": 3.3,
+            "impactPts": 1.42
+          },
           {
             "player": "Darryn Peterson",
             "team": "UTA",
@@ -980,7 +991,7 @@
     },
     {
       "gameId": "20270102-BKN-GSW",
-      "generatedAt": "2026-12-27T18:19:24Z",
+      "generatedAt": "2026-12-27T18:29:28Z",
       "ratingsAsOf": "2026-12-27T06:03:45Z",
       "modelVersion": "v2.0",
       "awayPts": 108.0,
@@ -1041,7 +1052,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T18:19:23Z",
+        "reportPulledAt": "2026-12-27T18:29:28Z",
         "source": "espn",
         "away": [
           {
@@ -1106,7 +1117,7 @@
     },
     {
       "gameId": "20270102-SAC-PHX",
-      "generatedAt": "2026-12-27T18:19:24Z",
+      "generatedAt": "2026-12-27T18:29:28Z",
       "ratingsAsOf": "2026-12-27T06:03:45Z",
       "modelVersion": "v2.0",
       "awayPts": 107.3,
@@ -1169,7 +1180,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T18:19:23Z",
+        "reportPulledAt": "2026-12-27T18:29:28Z",
         "source": "espn",
         "away": [
           {
@@ -1245,7 +1256,7 @@
     },
     {
       "gameId": "20270102-BOS-POR",
-      "generatedAt": "2026-12-27T18:19:24Z",
+      "generatedAt": "2026-12-27T18:29:28Z",
       "ratingsAsOf": "2026-12-27T06:03:45Z",
       "modelVersion": "v2.0",
       "awayPts": 108.7,
@@ -1309,7 +1320,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T18:19:23Z",
+        "reportPulledAt": "2026-12-27T18:29:28Z",
         "source": "espn",
         "away": [],
         "home": [
