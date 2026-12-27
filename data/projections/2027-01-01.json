@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20270101-SAS-WAS",
-      "generatedAt": "2026-12-27T21:20:37Z",
+      "generatedAt": "2026-12-27T21:30:41Z",
       "ratingsAsOf": "2026-12-27T06:03:45Z",
       "modelVersion": "v2.0",
       "awayPts": 104.4,
@@ -67,7 +67,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T21:20:37Z",
+        "reportPulledAt": "2026-12-27T21:30:41Z",
         "source": "espn",
         "away": [
           {
@@ -176,18 +176,18 @@
     },
     {
       "gameId": "20270101-LAC-TOR",
-      "generatedAt": "2026-12-27T21:20:37Z",
+      "generatedAt": "2026-12-27T21:30:41Z",
       "ratingsAsOf": "2026-12-27T06:03:45Z",
       "modelVersion": "v2.0",
-      "awayPts": 103.7,
+      "awayPts": 100.4,
       "homePts": 106.2,
-      "margin": 2.49,
-      "spreadHome": -2.5,
-      "total": 210.0,
+      "margin": 5.8,
+      "spreadHome": -5.8,
+      "total": 206.7,
       "pace": 99.7,
-      "homeWinProb": 0.5705,
-      "fairMlHome": -133,
-      "fairMlAway": 133,
+      "homeWinProb": 0.6603,
+      "fairMlHome": -194,
+      "fairMlAway": 194,
       "contributions": [
         {
           "key": "offense",
@@ -211,7 +211,7 @@
         },
         {
           "key": "injuries",
-          "pts": -6.8
+          "pts": -3.49
         }
       ],
       "sample": {
@@ -240,9 +240,31 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T21:20:37Z",
+        "reportPulledAt": "2026-12-27T21:30:41Z",
         "source": "espn",
         "away": [
+          {
+            "player": "Darius Garland",
+            "team": "LAC",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Ankle Sprain",
+            "matched": true,
+            "expMin": 28.4,
+            "value": 4.34,
+            "impactPts": 1.86
+          },
+          {
+            "player": "Brandon Ingram",
+            "team": "LAC",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Heel",
+            "matched": true,
+            "expMin": 29.9,
+            "value": 3.39,
+            "impactPts": 1.45
+          },
           {
             "player": "Jordan Miller",
             "team": "LAC",
@@ -316,7 +338,7 @@
     },
     {
       "gameId": "20270101-ORL-DET",
-      "generatedAt": "2026-12-27T21:20:37Z",
+      "generatedAt": "2026-12-27T21:30:41Z",
       "ratingsAsOf": "2026-12-27T06:03:45Z",
       "modelVersion": "v2.0",
       "awayPts": 94.7,
@@ -380,7 +402,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T21:20:37Z",
+        "reportPulledAt": "2026-12-27T21:30:41Z",
         "source": "espn",
         "away": [
           {
@@ -511,7 +533,7 @@
     },
     {
       "gameId": "20270101-PHI-MIL",
-      "generatedAt": "2026-12-27T21:20:37Z",
+      "generatedAt": "2026-12-27T21:30:41Z",
       "ratingsAsOf": "2026-12-27T06:03:45Z",
       "modelVersion": "v2.0",
       "awayPts": 110.3,
@@ -577,7 +599,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T21:20:37Z",
+        "reportPulledAt": "2026-12-27T21:30:41Z",
         "source": "espn",
         "away": [
           {
@@ -664,7 +686,7 @@
     },
     {
       "gameId": "20270101-DAL-HOU",
-      "generatedAt": "2026-12-27T21:20:37Z",
+      "generatedAt": "2026-12-27T21:30:41Z",
       "ratingsAsOf": "2026-12-27T06:03:45Z",
       "modelVersion": "v2.0",
       "awayPts": 106.6,
@@ -728,7 +750,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T21:20:37Z",
+        "reportPulledAt": "2026-12-27T21:30:41Z",
         "source": "espn",
         "away": [
           {
@@ -781,7 +803,7 @@
     },
     {
       "gameId": "20270101-BOS-UTA",
-      "generatedAt": "2026-12-27T21:20:37Z",
+      "generatedAt": "2026-12-27T21:30:41Z",
       "ratingsAsOf": "2026-12-27T06:03:45Z",
       "modelVersion": "v2.0",
       "awayPts": 114.9,
@@ -845,7 +867,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-27T21:20:37Z",
+        "reportPulledAt": "2026-12-27T21:30:41Z",
         "source": "espn",
         "away": [],
         "home": [
