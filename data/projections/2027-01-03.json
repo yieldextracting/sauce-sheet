@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20270103-DET-DEN",
-      "generatedAt": "2026-12-28T22:17:45Z",
+      "generatedAt": "2026-12-28T22:27:48Z",
       "ratingsAsOf": "2026-12-28T09:42:33Z",
       "modelVersion": "v2.0",
       "awayPts": 104.5,
@@ -69,7 +69,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-28T22:17:44Z",
+        "reportPulledAt": "2026-12-28T22:27:48Z",
         "source": "espn",
         "away": [
           {
@@ -134,18 +134,18 @@
     },
     {
       "gameId": "20270103-CHA-MIL",
-      "generatedAt": "2026-12-28T22:17:45Z",
+      "generatedAt": "2026-12-28T22:27:48Z",
       "ratingsAsOf": "2026-12-28T09:42:33Z",
       "modelVersion": "v2.0",
-      "awayPts": 107.3,
+      "awayPts": 105.5,
       "homePts": 105.7,
-      "margin": -1.59,
-      "spreadHome": 1.6,
-      "total": 213.1,
+      "margin": 0.27,
+      "spreadHome": -0.3,
+      "total": 211.2,
       "pace": 97.4,
-      "homeWinProb": 0.4549,
-      "fairMlHome": 120,
-      "fairMlAway": -120,
+      "homeWinProb": 0.5076,
+      "fairMlHome": -103,
+      "fairMlAway": 103,
       "contributions": [
         {
           "key": "offense",
@@ -169,7 +169,7 @@
         },
         {
           "key": "injuries",
-          "pts": 0.83
+          "pts": 2.69
         }
       ],
       "sample": {
@@ -199,7 +199,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-28T22:17:44Z",
+        "reportPulledAt": "2026-12-28T22:27:48Z",
         "source": "espn",
         "away": [
           {
@@ -212,6 +212,17 @@
             "expMin": 28.2,
             "value": 4.4,
             "impactPts": 1.89
+          },
+          {
+            "player": "Coby White",
+            "team": "CHA",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Groin Strain",
+            "matched": true,
+            "expMin": 24.3,
+            "value": 4.33,
+            "impactPts": 1.86
           },
           {
             "player": "Moussa Diabate",
@@ -264,7 +275,7 @@
     },
     {
       "gameId": "20270103-MEM-ORL",
-      "generatedAt": "2026-12-28T22:17:45Z",
+      "generatedAt": "2026-12-28T22:27:48Z",
       "ratingsAsOf": "2026-12-28T09:42:33Z",
       "modelVersion": "v2.0",
       "awayPts": 105.7,
@@ -328,7 +339,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-28T22:17:44Z",
+        "reportPulledAt": "2026-12-28T22:27:48Z",
         "source": "espn",
         "away": [
           {
@@ -470,7 +481,7 @@
     },
     {
       "gameId": "20270103-CLE-HOU",
-      "generatedAt": "2026-12-28T22:17:45Z",
+      "generatedAt": "2026-12-28T22:27:48Z",
       "ratingsAsOf": "2026-12-28T09:42:33Z",
       "modelVersion": "v2.0",
       "awayPts": 108.9,
@@ -534,7 +545,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-28T22:17:44Z",
+        "reportPulledAt": "2026-12-28T22:27:48Z",
         "source": "espn",
         "away": [
           {
@@ -565,7 +576,7 @@
     },
     {
       "gameId": "20270103-LAC-WAS",
-      "generatedAt": "2026-12-28T22:17:45Z",
+      "generatedAt": "2026-12-28T22:27:48Z",
       "ratingsAsOf": "2026-12-28T09:42:33Z",
       "modelVersion": "v2.0",
       "awayPts": 109.3,
@@ -628,7 +639,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-28T22:17:44Z",
+        "reportPulledAt": "2026-12-28T22:27:48Z",
         "source": "espn",
         "away": [
           {
@@ -704,7 +715,7 @@
     },
     {
       "gameId": "20270103-LAL-TOR",
-      "generatedAt": "2026-12-28T22:17:45Z",
+      "generatedAt": "2026-12-28T22:27:48Z",
       "ratingsAsOf": "2026-12-28T09:42:33Z",
       "modelVersion": "v2.0",
       "awayPts": 112.0,
@@ -768,7 +779,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-28T22:17:44Z",
+        "reportPulledAt": "2026-12-28T22:27:48Z",
         "source": "espn",
         "away": [],
         "home": [
@@ -810,7 +821,7 @@
     },
     {
       "gameId": "20270103-SAS-MIN",
-      "generatedAt": "2026-12-28T22:17:45Z",
+      "generatedAt": "2026-12-28T22:27:48Z",
       "ratingsAsOf": "2026-12-28T09:42:33Z",
       "modelVersion": "v2.0",
       "awayPts": 108.6,
@@ -875,7 +886,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-28T22:17:44Z",
+        "reportPulledAt": "2026-12-28T22:27:48Z",
         "source": "espn",
         "away": [
           {
@@ -984,7 +995,7 @@
     },
     {
       "gameId": "20270103-SAC-OKC",
-      "generatedAt": "2026-12-28T22:17:45Z",
+      "generatedAt": "2026-12-28T22:27:48Z",
       "ratingsAsOf": "2026-12-28T09:42:33Z",
       "modelVersion": "v2.0",
       "awayPts": 104.4,
@@ -1050,7 +1061,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-28T22:17:44Z",
+        "reportPulledAt": "2026-12-28T22:27:48Z",
         "source": "espn",
         "away": [
           {

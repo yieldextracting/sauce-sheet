@@ -1,21 +1,10 @@
 {
-  "pulledAt": "2026-12-28T22:17:44Z",
+  "pulledAt": "2026-12-28T22:27:48Z",
   "source": "espn",
   "reportStamp": null,
   "ok": true,
   "errors": [],
   "items": [
-    {
-      "player": "CJ McCollum",
-      "key": "cjmccollum",
-      "team": "ATL",
-      "status": "out",
-      "pPlay": 0.0,
-      "reason": "Calf Strain",
-      "espnId": "2490149",
-      "gameId": "20261229-CHI-ATL",
-      "source": "espn"
-    },
     {
       "player": "Corey Kispert",
       "key": "coreykispert",
@@ -24,6 +13,17 @@
       "pPlay": 0.5,
       "reason": "Personal",
       "espnId": "4280151",
+      "gameId": "20261229-CHI-ATL",
+      "source": "espn"
+    },
+    {
+      "player": "CJ McCollum",
+      "key": "cjmccollum",
+      "team": "ATL",
+      "status": "out",
+      "pPlay": 0.0,
+      "reason": "Calf Strain",
+      "espnId": "2490149",
       "gameId": "20261229-CHI-ATL",
       "source": "espn"
     },
@@ -97,8 +97,8 @@
       "player": "Coby White",
       "key": "cobywhite",
       "team": "CHA",
-      "status": "questionable",
-      "pPlay": 0.5,
+      "status": "out",
+      "pPlay": 0.0,
       "reason": "Groin Strain",
       "espnId": "4395651",
       "gameId": "20261229-ORL-CHA",
@@ -468,13 +468,13 @@
       "source": "espn"
     },
     {
-      "player": "Darius Garland",
-      "key": "dariusgarland",
+      "player": "Isaiah Jackson",
+      "key": "isaiahjackson",
       "team": "LAC",
-      "status": "questionable",
-      "pPlay": 0.5,
-      "reason": "Ankle Sprain",
-      "espnId": "4396907",
+      "status": "out",
+      "pPlay": 0.0,
+      "reason": "Illness",
+      "espnId": "4432170",
       "gameId": "20261229-LAC-IND",
       "source": "espn"
     },
@@ -490,24 +490,13 @@
       "source": "espn"
     },
     {
-      "player": "Brandon Ingram",
-      "key": "brandoningram",
+      "player": "Darius Garland",
+      "key": "dariusgarland",
       "team": "LAC",
       "status": "questionable",
       "pPlay": 0.5,
-      "reason": null,
-      "espnId": "3913176",
-      "gameId": "20261229-LAC-IND",
-      "source": "espn"
-    },
-    {
-      "player": "Isaiah Jackson",
-      "key": "isaiahjackson",
-      "team": "LAC",
-      "status": "out",
-      "pPlay": 0.0,
-      "reason": "Illness",
-      "espnId": "4432170",
+      "reason": "Ankle Sprain",
+      "espnId": "4396907",
       "gameId": "20261229-LAC-IND",
       "source": "espn"
     },
