@@ -3,26 +3,26 @@
   "games": [
     {
       "gameId": "20261230-NOP-DET",
-      "generatedAt": "2026-12-28T01:33:20Z",
-      "ratingsAsOf": "2026-12-28T01:33:20Z",
+      "generatedAt": "2026-12-28T01:43:23Z",
+      "ratingsAsOf": "2026-12-28T01:43:23Z",
       "modelVersion": "v2.0",
-      "awayPts": 105.5,
-      "homePts": 109.0,
+      "awayPts": 105.4,
+      "homePts": 108.9,
       "margin": 3.48,
       "spreadHome": -3.5,
       "total": 214.4,
       "pace": 100.8,
-      "homeWinProb": 0.5979,
+      "homeWinProb": 0.598,
       "fairMlHome": -149,
       "fairMlAway": 149,
       "contributions": [
         {
           "key": "offense",
-          "pts": 3.7
+          "pts": 3.66
         },
         {
           "key": "defense",
-          "pts": 6.07
+          "pts": 6.12
         },
         {
           "key": "pace",
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-28T01:33:20Z",
+        "reportPulledAt": "2026-12-28T01:43:23Z",
         "source": "espn",
         "away": [],
         "home": [
@@ -128,30 +128,30 @@
     },
     {
       "gameId": "20261230-WAS-TOR",
-      "generatedAt": "2026-12-28T01:33:20Z",
-      "ratingsAsOf": "2026-12-28T01:33:20Z",
+      "generatedAt": "2026-12-28T01:43:23Z",
+      "ratingsAsOf": "2026-12-28T01:43:23Z",
       "modelVersion": "v2.0",
-      "awayPts": 104.9,
+      "awayPts": 104.8,
       "homePts": 107.2,
-      "margin": 2.39,
+      "margin": 2.38,
       "spreadHome": -2.4,
-      "total": 212.1,
-      "pace": 100.7,
-      "homeWinProb": 0.5675,
+      "total": 212.0,
+      "pace": 100.8,
+      "homeWinProb": 0.5673,
       "fairMlHome": -131,
       "fairMlAway": 131,
       "contributions": [
         {
           "key": "offense",
-          "pts": 2.63
+          "pts": 2.65
         },
         {
           "key": "defense",
-          "pts": 2.95
+          "pts": 2.92
         },
         {
           "key": "pace",
-          "pts": 0.0
+          "pts": 0.01
         },
         {
           "key": "home",
@@ -189,7 +189,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-28T01:33:20Z",
+        "reportPulledAt": "2026-12-28T01:43:23Z",
         "source": "espn",
         "away": [
           {
@@ -276,22 +276,22 @@
     },
     {
       "gameId": "20261230-BOS-CHI",
-      "generatedAt": "2026-12-28T01:33:20Z",
-      "ratingsAsOf": "2026-12-28T01:33:20Z",
+      "generatedAt": "2026-12-28T01:43:23Z",
+      "ratingsAsOf": "2026-12-28T01:43:23Z",
       "modelVersion": "v2.0",
       "awayPts": 118.3,
       "homePts": 104.2,
-      "margin": -14.08,
+      "margin": -14.1,
       "spreadHome": 14.1,
-      "total": 222.5,
+      "total": 222.4,
       "pace": 101.5,
-      "homeWinProb": 0.158,
-      "fairMlHome": 533,
-      "fairMlAway": -533,
+      "homeWinProb": 0.1576,
+      "fairMlHome": 535,
+      "fairMlAway": -535,
       "contributions": [
         {
           "key": "offense",
-          "pts": -3.11
+          "pts": -3.14
         },
         {
           "key": "defense",
@@ -299,7 +299,7 @@
         },
         {
           "key": "pace",
-          "pts": -0.09
+          "pts": -0.1
         },
         {
           "key": "home",
@@ -339,7 +339,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-28T01:33:20Z",
+        "reportPulledAt": "2026-12-28T01:43:23Z",
         "source": "espn",
         "away": [],
         "home": [
@@ -359,26 +359,26 @@
     },
     {
       "gameId": "20261230-NYK-UTA",
-      "generatedAt": "2026-12-28T01:33:20Z",
-      "ratingsAsOf": "2026-12-28T01:33:20Z",
+      "generatedAt": "2026-12-28T01:43:23Z",
+      "ratingsAsOf": "2026-12-28T01:43:23Z",
       "modelVersion": "v2.0",
-      "awayPts": 110.7,
-      "homePts": 106.4,
-      "margin": -4.33,
+      "awayPts": 110.8,
+      "homePts": 106.5,
+      "margin": -4.31,
       "spreadHome": 4.3,
-      "total": 217.1,
+      "total": 217.3,
       "pace": 99.6,
-      "homeWinProb": 0.3789,
+      "homeWinProb": 0.3795,
       "fairMlHome": 164,
       "fairMlAway": -164,
       "contributions": [
         {
           "key": "offense",
-          "pts": -2.64
+          "pts": -2.71
         },
         {
           "key": "defense",
-          "pts": -6.79
+          "pts": -6.7
         },
         {
           "key": "pace",
@@ -398,9 +398,9 @@
         }
       ],
       "sample": {
-        "awayGP": 31,
+        "awayGP": 32,
         "homeGP": 33,
-        "priorWeight": 0.2383
+        "priorWeight": 0.2354
       },
       "flags": [
         "long_travel_away",
@@ -423,7 +423,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-28T01:33:20Z",
+        "reportPulledAt": "2026-12-28T01:43:23Z",
         "source": "espn",
         "away": [
           {
@@ -488,26 +488,26 @@
     },
     {
       "gameId": "20261230-PHI-PHX",
-      "generatedAt": "2026-12-28T01:33:20Z",
-      "ratingsAsOf": "2026-12-28T01:33:20Z",
+      "generatedAt": "2026-12-28T01:43:23Z",
+      "ratingsAsOf": "2026-12-28T01:43:23Z",
       "modelVersion": "v2.0",
-      "awayPts": 101.9,
+      "awayPts": 105.8,
       "homePts": 110.4,
-      "margin": 8.52,
-      "spreadHome": -8.5,
-      "total": 212.4,
+      "margin": 4.67,
+      "spreadHome": -4.7,
+      "total": 216.2,
       "pace": 99.2,
-      "homeWinProb": 0.7279,
-      "fairMlHome": -268,
-      "fairMlAway": 268,
+      "homeWinProb": 0.6302,
+      "fairMlHome": -170,
+      "fairMlAway": 170,
       "contributions": [
         {
           "key": "offense",
-          "pts": 0.77
+          "pts": 0.8
         },
         {
           "key": "defense",
-          "pts": -0.49
+          "pts": -0.52
         },
         {
           "key": "pace",
@@ -523,7 +523,7 @@
         },
         {
           "key": "injuries",
-          "pts": 3.63
+          "pts": -0.22
         }
       ],
       "sample": {
@@ -552,20 +552,9 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-28T01:33:20Z",
+        "reportPulledAt": "2026-12-28T01:43:23Z",
         "source": "espn",
         "away": [
-          {
-            "player": "Joel Embiid",
-            "team": "PHI",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Ankle Sprain",
-            "matched": true,
-            "expMin": 31.5,
-            "value": 8.97,
-            "impactPts": 3.85
-          },
           {
             "player": "LeBron James",
             "team": "PHI",
@@ -628,8 +617,8 @@
     },
     {
       "gameId": "20261230-HOU-GSW",
-      "generatedAt": "2026-12-28T01:33:20Z",
-      "ratingsAsOf": "2026-12-28T01:33:20Z",
+      "generatedAt": "2026-12-28T01:43:23Z",
+      "ratingsAsOf": "2026-12-28T01:43:23Z",
       "modelVersion": "v2.0",
       "awayPts": 114.7,
       "homePts": 102.5,
@@ -693,7 +682,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-28T01:33:20Z",
+        "reportPulledAt": "2026-12-28T01:43:23Z",
         "source": "espn",
         "away": [],
         "home": [
