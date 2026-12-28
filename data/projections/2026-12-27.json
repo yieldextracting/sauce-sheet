@@ -1261,18 +1261,18 @@
     },
     {
       "gameId": "20261227-IND-DEN",
-      "generatedAt": "2026-12-28T00:02:49Z",
+      "generatedAt": "2026-12-28T00:22:55Z",
       "ratingsAsOf": "2026-12-27T23:02:30Z",
       "modelVersion": "v2.0",
-      "awayPts": 103.5,
+      "awayPts": 104.3,
       "homePts": 117.9,
-      "margin": 14.35,
-      "spreadHome": -14.4,
-      "total": 221.4,
+      "margin": 13.58,
+      "spreadHome": -13.6,
+      "total": 222.2,
       "pace": 101.6,
-      "homeWinProb": 0.8466,
-      "fairMlHome": -552,
-      "fairMlAway": 552,
+      "homeWinProb": 0.8333,
+      "fairMlHome": -500,
+      "fairMlAway": 500,
       "contributions": [
         {
           "key": "offense",
@@ -1296,7 +1296,7 @@
         },
         {
           "key": "injuries",
-          "pts": 4.62
+          "pts": 3.85
         }
       ],
       "sample": {
@@ -1326,7 +1326,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-28T00:02:49Z",
+        "reportPulledAt": "2026-12-28T00:22:55Z",
         "source": "espn",
         "away": [
           {
@@ -1361,17 +1361,6 @@
             "expMin": 19.9,
             "value": 2.07,
             "impactPts": 0.89
-          },
-          {
-            "player": "T.J. McConnell",
-            "team": "IND",
-            "status": "questionable",
-            "pPlay": 0.5,
-            "reason": "Hamstring",
-            "matched": true,
-            "expMin": 14.6,
-            "value": 3.59,
-            "impactPts": 0.77
           },
           {
             "player": "Aaron Nesmith",
@@ -1457,7 +1446,7 @@
     },
     {
       "gameId": "20261227-MIN-GSW",
-      "generatedAt": "2026-12-28T00:02:49Z",
+      "generatedAt": "2026-12-28T00:22:55Z",
       "ratingsAsOf": "2026-12-27T23:02:30Z",
       "modelVersion": "v2.0",
       "awayPts": 104.2,
@@ -1520,7 +1509,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-28T00:02:49Z",
+        "reportPulledAt": "2026-12-28T00:22:55Z",
         "source": "espn",
         "away": [
           {
@@ -1662,18 +1651,18 @@
     },
     {
       "gameId": "20261227-MEM-LAL",
-      "generatedAt": "2026-12-28T00:02:49Z",
+      "generatedAt": "2026-12-28T00:22:55Z",
       "ratingsAsOf": "2026-12-27T23:02:30Z",
       "modelVersion": "v2.0",
       "awayPts": 107.3,
-      "homePts": 111.8,
-      "margin": 4.42,
-      "spreadHome": -4.4,
-      "total": 219.1,
+      "homePts": 106.7,
+      "margin": -0.62,
+      "spreadHome": 0.6,
+      "total": 214.1,
       "pace": 100.7,
-      "homeWinProb": 0.6235,
-      "fairMlHome": -166,
-      "fairMlAway": 166,
+      "homeWinProb": 0.4824,
+      "fairMlHome": 107,
+      "fairMlAway": -107,
       "contributions": [
         {
           "key": "offense",
@@ -1697,7 +1686,7 @@
         },
         {
           "key": "injuries",
-          "pts": 1.43
+          "pts": -3.61
         }
       ],
       "sample": {
@@ -1725,7 +1714,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-28T00:02:49Z",
+        "reportPulledAt": "2026-12-28T00:22:55Z",
         "source": "espn",
         "away": [
           {
@@ -1821,19 +1810,30 @@
           {
             "player": "Luka Doncic",
             "team": "LAL",
-            "status": "questionable",
-            "pPlay": 0.5,
+            "status": "out",
+            "pPlay": 0.0,
             "reason": "Quadriceps Bruise",
             "matched": true,
             "expMin": 34.9,
             "value": 15.47,
-            "impactPts": 3.32
+            "impactPts": 6.64
+          },
+          {
+            "player": "Austin Reaves",
+            "team": "LAL",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Illness",
+            "matched": true,
+            "expMin": 35.3,
+            "value": 8.03,
+            "impactPts": 1.72
           },
           {
             "player": "Cameron Carr",
             "team": "LAL",
-            "status": "questionable",
-            "pPlay": 0.5,
+            "status": "out",
+            "pPlay": 0.0,
             "reason": "Hip Bruise",
             "matched": true,
             "expMin": 3.6,
@@ -1845,18 +1845,18 @@
     },
     {
       "gameId": "20261227-PHI-LAC",
-      "generatedAt": "2026-12-28T00:02:49Z",
+      "generatedAt": "2026-12-28T00:22:55Z",
       "ratingsAsOf": "2026-12-27T23:02:30Z",
       "modelVersion": "v2.0",
       "awayPts": 105.9,
-      "homePts": 103.1,
-      "margin": -2.83,
-      "spreadHome": 2.8,
-      "total": 209.0,
+      "homePts": 102.7,
+      "margin": -3.16,
+      "spreadHome": 3.2,
+      "total": 208.6,
       "pace": 100.0,
-      "homeWinProb": 0.4203,
-      "fairMlHome": 138,
-      "fairMlAway": -138,
+      "homeWinProb": 0.4111,
+      "fairMlHome": 143,
+      "fairMlAway": -143,
       "contributions": [
         {
           "key": "offense",
@@ -1880,7 +1880,7 @@
         },
         {
           "key": "injuries",
-          "pts": 1.56
+          "pts": 1.23
         }
       ],
       "sample": {
@@ -1908,7 +1908,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-28T00:02:49Z",
+        "reportPulledAt": "2026-12-28T00:22:55Z",
         "source": "espn",
         "away": [
           {
@@ -1993,13 +1993,13 @@
           {
             "player": "Baba Miller",
             "team": "LAC",
-            "status": "questionable",
-            "pPlay": 0.5,
+            "status": "out",
+            "pPlay": 0.0,
             "reason": "Foot Soreness",
             "matched": true,
             "expMin": 17.3,
             "value": 1.57,
-            "impactPts": 0.34
+            "impactPts": 0.67
           },
           {
             "player": "Bradley Beal",
