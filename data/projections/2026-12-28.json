@@ -3,22 +3,22 @@
   "games": [
     {
       "gameId": "20261228-NOP-TOR",
-      "generatedAt": "2026-12-28T03:33:50Z",
-      "ratingsAsOf": "2026-12-28T03:33:50Z",
+      "generatedAt": "2026-12-28T04:05:29Z",
+      "ratingsAsOf": "2026-12-28T04:05:29Z",
       "modelVersion": "v2.0",
       "awayPts": 109.5,
       "homePts": 107.7,
-      "margin": -1.73,
+      "margin": -1.74,
       "spreadHome": 1.7,
       "total": 217.2,
       "pace": 101.4,
-      "homeWinProb": 0.451,
+      "homeWinProb": 0.4508,
       "fairMlHome": 122,
       "fairMlAway": -122,
       "contributions": [
         {
           "key": "offense",
-          "pts": 2.49
+          "pts": 2.48
         },
         {
           "key": "defense",
@@ -119,16 +119,16 @@
     },
     {
       "gameId": "20261228-CLE-BOS",
-      "generatedAt": "2026-12-28T03:33:50Z",
-      "ratingsAsOf": "2026-12-28T03:33:50Z",
+      "generatedAt": "2026-12-28T04:05:29Z",
+      "ratingsAsOf": "2026-12-28T04:05:29Z",
       "modelVersion": "v2.0",
       "awayPts": 104.2,
       "homePts": 117.9,
-      "margin": 13.64,
+      "margin": 13.65,
       "spreadHome": -13.6,
       "total": 222.1,
       "pace": 99.2,
-      "homeWinProb": 0.8344,
+      "homeWinProb": 0.8345,
       "fairMlHome": -504,
       "fairMlAway": 504,
       "contributions": [
@@ -213,26 +213,26 @@
     },
     {
       "gameId": "20261228-GSW-PHX",
-      "generatedAt": "2026-12-28T03:33:50Z",
-      "ratingsAsOf": "2026-12-28T03:33:50Z",
+      "generatedAt": "2026-12-28T04:05:29Z",
+      "ratingsAsOf": "2026-12-28T04:05:29Z",
       "modelVersion": "v2.0",
-      "awayPts": 101.8,
-      "homePts": 110.7,
-      "margin": 8.87,
-      "spreadHome": -8.9,
-      "total": 212.5,
+      "awayPts": 101.7,
+      "homePts": 110.5,
+      "margin": 8.77,
+      "spreadHome": -8.8,
+      "total": 212.2,
       "pace": 99.5,
-      "homeWinProb": 0.7361,
-      "fairMlHome": -279,
-      "fairMlAway": 279,
+      "homeWinProb": 0.7339,
+      "fairMlHome": -276,
+      "fairMlAway": 276,
       "contributions": [
         {
           "key": "offense",
-          "pts": 0.56
+          "pts": 0.74
         },
         {
           "key": "defense",
-          "pts": -0.59
+          "pts": -0.87
         },
         {
           "key": "pace",
@@ -252,9 +252,9 @@
         }
       ],
       "sample": {
-        "awayGP": 31,
+        "awayGP": 32,
         "homeGP": 31,
-        "priorWeight": 0.2439
+        "priorWeight": 0.241
       },
       "flags": [
         "b2b_away",
@@ -364,26 +364,26 @@
     },
     {
       "gameId": "20261228-MIN-DEN",
-      "generatedAt": "2026-12-28T03:33:50Z",
-      "ratingsAsOf": "2026-12-28T03:33:50Z",
+      "generatedAt": "2026-12-28T04:05:29Z",
+      "ratingsAsOf": "2026-12-28T04:05:29Z",
       "modelVersion": "v2.0",
-      "awayPts": 103.4,
-      "homePts": 113.4,
-      "margin": 9.95,
-      "spreadHome": -9.9,
+      "awayPts": 103.5,
+      "homePts": 113.2,
+      "margin": 9.71,
+      "spreadHome": -9.7,
       "total": 216.8,
       "pace": 101.8,
-      "homeWinProb": 0.7606,
-      "fairMlHome": -318,
-      "fairMlAway": 318,
+      "homeWinProb": 0.7554,
+      "fairMlHome": -309,
+      "fairMlAway": 309,
       "contributions": [
         {
           "key": "offense",
-          "pts": 1.49
+          "pts": 1.77
         },
         {
           "key": "defense",
-          "pts": -6.02
+          "pts": -6.19
         },
         {
           "key": "pace",
@@ -399,13 +399,13 @@
         },
         {
           "key": "injuries",
-          "pts": 7.06
+          "pts": 6.72
         }
       ],
       "sample": {
-        "awayGP": 32,
+        "awayGP": 33,
         "homeGP": 30,
-        "priorWeight": 0.244
+        "priorWeight": 0.2413
       },
       "flags": [
         "b2b_away",
@@ -453,9 +453,9 @@
             "pPlay": 0.0,
             "reason": "Ankle Sprain",
             "matched": true,
-            "expMin": 19.9,
-            "value": 4.1,
-            "impactPts": 1.76
+            "expMin": 17.3,
+            "value": 3.57,
+            "impactPts": 1.53
           },
           {
             "player": "Joan Beringer",
@@ -475,9 +475,9 @@
             "pPlay": 0.0,
             "reason": "Wrist Bruise",
             "matched": true,
-            "expMin": 26.0,
-            "value": 2.0,
-            "impactPts": 0.86
+            "expMin": 22.6,
+            "value": 1.74,
+            "impactPts": 0.75
           },
           {
             "player": "Donte DiVincenzo",
