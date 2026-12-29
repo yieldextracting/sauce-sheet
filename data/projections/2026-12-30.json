@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261230-NOP-DET",
-      "generatedAt": "2026-12-29T23:08:36Z",
+      "generatedAt": "2026-12-29T23:38:47Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 104.2,
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-29T23:08:36Z",
+        "reportPulledAt": "2026-12-29T23:38:47Z",
         "source": "espn",
         "away": [
           {
@@ -140,7 +140,7 @@
     },
     {
       "gameId": "20261230-WAS-TOR",
-      "generatedAt": "2026-12-29T23:08:36Z",
+      "generatedAt": "2026-12-29T23:38:47Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 101.6,
@@ -201,7 +201,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-29T23:08:36Z",
+        "reportPulledAt": "2026-12-29T23:38:47Z",
         "source": "espn",
         "away": [
           {
@@ -354,7 +354,7 @@
     },
     {
       "gameId": "20261230-BOS-CHI",
-      "generatedAt": "2026-12-29T23:08:36Z",
+      "generatedAt": "2026-12-29T23:38:47Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 118.5,
@@ -417,7 +417,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-29T23:08:36Z",
+        "reportPulledAt": "2026-12-29T23:38:47Z",
         "source": "espn",
         "away": [
           {
@@ -449,7 +449,7 @@
     },
     {
       "gameId": "20261230-NYK-UTA",
-      "generatedAt": "2026-12-29T23:08:36Z",
+      "generatedAt": "2026-12-29T23:38:47Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 110.7,
@@ -513,7 +513,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-29T23:08:36Z",
+        "reportPulledAt": "2026-12-29T23:38:47Z",
         "source": "espn",
         "away": [
           {
@@ -611,7 +611,7 @@
     },
     {
       "gameId": "20261230-PHI-PHX",
-      "generatedAt": "2026-12-29T23:08:36Z",
+      "generatedAt": "2026-12-29T23:38:47Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 106.4,
@@ -675,7 +675,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-29T23:08:36Z",
+        "reportPulledAt": "2026-12-29T23:38:47Z",
         "source": "espn",
         "away": [
           {
@@ -740,18 +740,18 @@
     },
     {
       "gameId": "20261230-HOU-GSW",
-      "generatedAt": "2026-12-29T23:08:36Z",
+      "generatedAt": "2026-12-29T23:38:47Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 114.4,
-      "homePts": 100.7,
-      "margin": -13.63,
-      "spreadHome": 13.6,
-      "total": 215.1,
+      "homePts": 98.7,
+      "margin": -15.71,
+      "spreadHome": 15.7,
+      "total": 213.0,
       "pace": 99.4,
-      "homeWinProb": 0.1658,
-      "fairMlHome": 503,
-      "fairMlAway": -503,
+      "homeWinProb": 0.1316,
+      "fairMlHome": 660,
+      "fairMlAway": -660,
       "contributions": [
         {
           "key": "offense",
@@ -775,7 +775,7 @@
         },
         {
           "key": "injuries",
-          "pts": -9.49
+          "pts": -11.57
         }
       ],
       "sample": {
@@ -805,7 +805,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-29T23:08:36Z",
+        "reportPulledAt": "2026-12-29T23:38:47Z",
         "source": "espn",
         "away": [],
         "home": [
@@ -821,6 +821,17 @@
             "impactPts": 4.42
           },
           {
+            "player": "Anthony Davis",
+            "team": "GSW",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Not Injury Related",
+            "matched": true,
+            "expMin": 31.2,
+            "value": 9.66,
+            "impactPts": 4.15
+          },
+          {
             "player": "Stephen Curry",
             "team": "GSW",
             "status": "questionable",
@@ -830,17 +841,6 @@
             "expMin": 28.0,
             "value": 12.21,
             "impactPts": 2.62
-          },
-          {
-            "player": "Anthony Davis",
-            "team": "GSW",
-            "status": "questionable",
-            "pPlay": 0.5,
-            "reason": "Not Injury Related",
-            "matched": true,
-            "expMin": 31.2,
-            "value": 9.66,
-            "impactPts": 2.07
           },
           {
             "player": "De'Anthony Melton",
