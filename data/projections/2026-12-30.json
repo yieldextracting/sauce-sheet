@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261230-NOP-DET",
-      "generatedAt": "2026-12-29T21:48:04Z",
+      "generatedAt": "2026-12-29T22:08:12Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 104.2,
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-29T21:48:04Z",
+        "reportPulledAt": "2026-12-29T22:08:12Z",
         "source": "espn",
         "away": [
           {
@@ -140,7 +140,7 @@
     },
     {
       "gameId": "20261230-WAS-TOR",
-      "generatedAt": "2026-12-29T21:48:04Z",
+      "generatedAt": "2026-12-29T22:08:12Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 101.6,
@@ -201,7 +201,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-29T21:48:04Z",
+        "reportPulledAt": "2026-12-29T22:08:12Z",
         "source": "espn",
         "away": [
           {
@@ -328,6 +328,17 @@
             "impactPts": 1.15
           },
           {
+            "player": "Nate Bittle",
+            "team": "TOR",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Lower Leg Inflammation",
+            "matched": true,
+            "expMin": 6.6,
+            "value": 0.6,
+            "impactPts": 0.0
+          },
+          {
             "player": "Trayce Jackson-Davis",
             "team": "TOR",
             "status": "out",
@@ -343,18 +354,18 @@
     },
     {
       "gameId": "20261230-BOS-CHI",
-      "generatedAt": "2026-12-29T21:48:04Z",
+      "generatedAt": "2026-12-29T22:08:12Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
-      "awayPts": 118.6,
+      "awayPts": 118.5,
       "homePts": 104.5,
-      "margin": -14.11,
-      "spreadHome": 14.1,
-      "total": 223.1,
+      "margin": -13.99,
+      "spreadHome": 14.0,
+      "total": 223.0,
       "pace": 101.5,
-      "homeWinProb": 0.1574,
-      "fairMlHome": 535,
-      "fairMlAway": -535,
+      "homeWinProb": 0.1595,
+      "fairMlHome": 527,
+      "fairMlAway": -527,
       "contributions": [
         {
           "key": "offense",
@@ -378,7 +389,7 @@
         },
         {
           "key": "injuries",
-          "pts": -1.76
+          "pts": -1.64
         }
       ],
       "sample": {
@@ -406,9 +417,21 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-29T21:48:04Z",
+        "reportPulledAt": "2026-12-29T22:08:12Z",
         "source": "espn",
-        "away": [],
+        "away": [
+          {
+            "player": "Devin Carter",
+            "team": "BOS",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Wrist",
+            "matched": true,
+            "expMin": 9.2,
+            "value": 0.56,
+            "impactPts": 0.12
+          }
+        ],
         "home": [
           {
             "player": "Jalen Smith",
@@ -426,7 +449,7 @@
     },
     {
       "gameId": "20261230-NYK-UTA",
-      "generatedAt": "2026-12-29T21:48:04Z",
+      "generatedAt": "2026-12-29T22:08:12Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 110.8,
@@ -490,7 +513,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-29T21:48:04Z",
+        "reportPulledAt": "2026-12-29T22:08:12Z",
         "source": "espn",
         "away": [
           {
@@ -577,7 +600,7 @@
     },
     {
       "gameId": "20261230-PHI-PHX",
-      "generatedAt": "2026-12-29T21:48:04Z",
+      "generatedAt": "2026-12-29T22:08:12Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 106.4,
@@ -641,7 +664,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-29T21:48:04Z",
+        "reportPulledAt": "2026-12-29T22:08:12Z",
         "source": "espn",
         "away": [
           {
@@ -706,7 +729,7 @@
     },
     {
       "gameId": "20261230-HOU-GSW",
-      "generatedAt": "2026-12-29T21:48:04Z",
+      "generatedAt": "2026-12-29T22:08:12Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 114.4,
@@ -771,7 +794,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-29T21:48:04Z",
+        "reportPulledAt": "2026-12-29T22:08:12Z",
         "source": "espn",
         "away": [],
         "home": [
