@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261229-CHI-ATL",
-      "generatedAt": "2026-12-29T22:48:28Z",
+      "generatedAt": "2026-12-29T22:58:32Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 112.4,
@@ -66,7 +66,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-29T22:48:28Z",
+        "reportPulledAt": "2026-12-29T22:58:32Z",
         "source": "espn",
         "away": [
           {
@@ -142,7 +142,7 @@
     },
     {
       "gameId": "20261229-LAC-IND",
-      "generatedAt": "2026-12-29T22:48:28Z",
+      "generatedAt": "2026-12-29T22:58:32Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 105.9,
@@ -208,7 +208,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-29T22:48:28Z",
+        "reportPulledAt": "2026-12-29T22:58:32Z",
         "source": "espn",
         "away": [
           {
@@ -238,7 +238,7 @@
             "team": "LAC",
             "status": "out",
             "pPlay": 0.0,
-            "reason": "Illness",
+            "reason": null,
             "matched": true,
             "expMin": 13.8,
             "value": 1.91,
@@ -249,7 +249,7 @@
             "team": "LAC",
             "status": "questionable",
             "pPlay": 0.5,
-            "reason": "Foot Soreness",
+            "reason": null,
             "matched": true,
             "expMin": 15.0,
             "value": 1.37,
@@ -306,18 +306,18 @@
     },
     {
       "gameId": "20261229-ORL-CHA",
-      "generatedAt": "2026-12-29T22:48:28Z",
+      "generatedAt": "2026-12-29T22:58:32Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 97.1,
-      "homePts": 99.0,
-      "margin": 1.82,
-      "spreadHome": -1.8,
-      "total": 196.1,
+      "homePts": 100.4,
+      "margin": 3.31,
+      "spreadHome": -3.3,
+      "total": 197.6,
       "pace": 95.2,
-      "homeWinProb": 0.5515,
-      "fairMlHome": -123,
-      "fairMlAway": 123,
+      "homeWinProb": 0.5931,
+      "fairMlHome": -146,
+      "fairMlAway": 146,
       "contributions": [
         {
           "key": "offense",
@@ -341,7 +341,7 @@
         },
         {
           "key": "injuries",
-          "pts": 2.47
+          "pts": 3.96
         }
       ],
       "sample": {
@@ -370,7 +370,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-29T22:48:28Z",
+        "reportPulledAt": "2026-12-29T22:58:32Z",
         "source": "espn",
         "away": [
           {
@@ -464,17 +464,6 @@
             "impactPts": 1.86
           },
           {
-            "player": "Moussa Diabate",
-            "team": "CHA",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Concussion",
-            "matched": true,
-            "expMin": 27.1,
-            "value": 3.48,
-            "impactPts": 1.49
-          },
-          {
             "player": "Naz Reid",
             "team": "CHA",
             "status": "questionable",
@@ -490,7 +479,7 @@
     },
     {
       "gameId": "20261229-MIA-DAL",
-      "generatedAt": "2026-12-29T22:48:28Z",
+      "generatedAt": "2026-12-29T22:58:32Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 116.2,
@@ -553,7 +542,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-29T22:48:28Z",
+        "reportPulledAt": "2026-12-29T22:58:32Z",
         "source": "espn",
         "away": [],
         "home": [
@@ -617,7 +606,7 @@
     },
     {
       "gameId": "20261229-MIL-OKC",
-      "generatedAt": "2026-12-29T22:48:28Z",
+      "generatedAt": "2026-12-29T22:58:32Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 102.5,
@@ -680,7 +669,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-29T22:48:28Z",
+        "reportPulledAt": "2026-12-29T22:58:32Z",
         "source": "espn",
         "away": [
           {
@@ -800,7 +789,7 @@
     },
     {
       "gameId": "20261229-SAS-MEM",
-      "generatedAt": "2026-12-29T22:48:28Z",
+      "generatedAt": "2026-12-29T22:58:32Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 105.1,
@@ -864,7 +853,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-29T22:48:28Z",
+        "reportPulledAt": "2026-12-29T22:58:32Z",
         "source": "espn",
         "away": [
           {
@@ -1017,7 +1006,7 @@
     },
     {
       "gameId": "20261229-BKN-POR",
-      "generatedAt": "2026-12-29T22:48:28Z",
+      "generatedAt": "2026-12-29T22:58:32Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 105.9,
@@ -1083,7 +1072,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-29T22:48:28Z",
+        "reportPulledAt": "2026-12-29T22:58:32Z",
         "source": "espn",
         "away": [
           {
@@ -1137,7 +1126,7 @@
     },
     {
       "gameId": "20261229-PHI-SAC",
-      "generatedAt": "2026-12-29T22:48:28Z",
+      "generatedAt": "2026-12-29T22:58:32Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 110.4,
@@ -1198,7 +1187,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-29T22:48:28Z",
+        "reportPulledAt": "2026-12-29T22:58:32Z",
         "source": "espn",
         "away": [
           {
@@ -1285,7 +1274,7 @@
     },
     {
       "gameId": "20261229-HOU-LAL",
-      "generatedAt": "2026-12-29T22:48:28Z",
+      "generatedAt": "2026-12-29T22:58:32Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 114.4,
@@ -1348,7 +1337,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-29T22:48:28Z",
+        "reportPulledAt": "2026-12-29T22:58:32Z",
         "source": "espn",
         "away": [
           {
