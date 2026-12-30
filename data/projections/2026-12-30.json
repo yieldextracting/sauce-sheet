@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20261230-NOP-DET",
-      "generatedAt": "2026-12-30T00:39:10Z",
+      "generatedAt": "2026-12-30T00:49:13Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 104.2,
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-30T00:39:09Z",
+        "reportPulledAt": "2026-12-30T00:49:13Z",
         "source": "espn",
         "away": [
           {
@@ -140,7 +140,7 @@
     },
     {
       "gameId": "20261230-WAS-TOR",
-      "generatedAt": "2026-12-30T00:39:10Z",
+      "generatedAt": "2026-12-30T00:49:13Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 101.6,
@@ -201,7 +201,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-30T00:39:09Z",
+        "reportPulledAt": "2026-12-30T00:49:13Z",
         "source": "espn",
         "away": [
           {
@@ -354,7 +354,7 @@
     },
     {
       "gameId": "20261230-BOS-CHI",
-      "generatedAt": "2026-12-30T00:39:10Z",
+      "generatedAt": "2026-12-30T00:49:13Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 118.5,
@@ -417,7 +417,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-30T00:39:09Z",
+        "reportPulledAt": "2026-12-30T00:49:13Z",
         "source": "espn",
         "away": [
           {
@@ -449,7 +449,7 @@
     },
     {
       "gameId": "20261230-NYK-UTA",
-      "generatedAt": "2026-12-30T00:39:10Z",
+      "generatedAt": "2026-12-30T00:49:13Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 110.7,
@@ -513,7 +513,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-30T00:39:09Z",
+        "reportPulledAt": "2026-12-30T00:49:13Z",
         "source": "espn",
         "away": [
           {
@@ -600,7 +600,7 @@
     },
     {
       "gameId": "20261230-PHI-PHX",
-      "generatedAt": "2026-12-30T00:39:10Z",
+      "generatedAt": "2026-12-30T00:49:13Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 106.4,
@@ -664,7 +664,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-30T00:39:09Z",
+        "reportPulledAt": "2026-12-30T00:49:13Z",
         "source": "espn",
         "away": [
           {
@@ -729,18 +729,18 @@
     },
     {
       "gameId": "20261230-HOU-GSW",
-      "generatedAt": "2026-12-30T00:39:10Z",
+      "generatedAt": "2026-12-30T00:49:13Z",
       "ratingsAsOf": "2026-12-29T06:10:08Z",
       "modelVersion": "v2.0",
       "awayPts": 114.4,
-      "homePts": 98.7,
-      "margin": -15.71,
-      "spreadHome": 15.7,
-      "total": 213.0,
+      "homePts": 96.1,
+      "margin": -18.23,
+      "spreadHome": 18.2,
+      "total": 210.5,
       "pace": 99.4,
-      "homeWinProb": 0.1316,
-      "fairMlHome": 660,
-      "fairMlAway": -660,
+      "homeWinProb": 0.0971,
+      "fairMlHome": 930,
+      "fairMlAway": -930,
       "contributions": [
         {
           "key": "offense",
@@ -764,7 +764,7 @@
         },
         {
           "key": "injuries",
-          "pts": -11.57
+          "pts": -14.09
         }
       ],
       "sample": {
@@ -794,10 +794,21 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-30T00:39:09Z",
+        "reportPulledAt": "2026-12-30T00:49:13Z",
         "source": "espn",
         "away": [],
         "home": [
+          {
+            "player": "Stephen Curry",
+            "team": "GSW",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee Bruise",
+            "matched": true,
+            "expMin": 28.0,
+            "value": 12.21,
+            "impactPts": 5.24
+          },
           {
             "player": "Jimmy Butler III",
             "team": "GSW",
@@ -821,17 +832,6 @@
             "impactPts": 4.15
           },
           {
-            "player": "Stephen Curry",
-            "team": "GSW",
-            "status": "questionable",
-            "pPlay": 0.5,
-            "reason": "Knee Bruise",
-            "matched": true,
-            "expMin": 28.0,
-            "value": 12.21,
-            "impactPts": 2.62
-          },
-          {
             "player": "De'Anthony Melton",
             "team": "GSW",
             "status": "out",
@@ -841,17 +841,6 @@
             "expMin": 8.3,
             "value": 0.66,
             "impactPts": 0.28
-          },
-          {
-            "player": "Al Horford",
-            "team": "GSW",
-            "status": "questionable",
-            "pPlay": 0.5,
-            "reason": null,
-            "matched": true,
-            "expMin": 17.0,
-            "value": 0.47,
-            "impactPts": 0.1
           },
           {
             "player": "Will Richard",
