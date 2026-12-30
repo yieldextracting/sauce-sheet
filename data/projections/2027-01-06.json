@@ -3,18 +3,18 @@
   "games": [
     {
       "gameId": "20270106-OKC-PHI",
-      "generatedAt": "2026-12-30T16:58:08Z",
+      "generatedAt": "2026-12-30T22:45:53Z",
       "ratingsAsOf": "2026-12-30T06:12:11Z",
       "modelVersion": "v2.0",
       "awayPts": 105.2,
-      "homePts": 110.0,
-      "margin": 4.77,
-      "spreadHome": -4.8,
-      "total": 215.2,
+      "homePts": 103.1,
+      "margin": -2.11,
+      "spreadHome": 2.1,
+      "total": 208.3,
       "pace": 99.8,
-      "homeWinProb": 0.633,
-      "fairMlHome": -172,
-      "fairMlAway": 172,
+      "homeWinProb": 0.4403,
+      "fairMlHome": 127,
+      "fairMlAway": -127,
       "contributions": [
         {
           "key": "offense",
@@ -38,7 +38,7 @@
         },
         {
           "key": "injuries",
-          "pts": 7.23
+          "pts": 0.35
         }
       ],
       "sample": {
@@ -66,7 +66,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-30T16:58:07Z",
+        "reportPulledAt": "2026-12-30T22:45:53Z",
         "source": "espn",
         "away": [
           {
@@ -138,6 +138,28 @@
         ],
         "home": [
           {
+            "player": "Joel Embiid",
+            "team": "PHI",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Ankle",
+            "matched": true,
+            "expMin": 31.0,
+            "value": 8.55,
+            "impactPts": 3.67
+          },
+          {
+            "player": "LeBron James",
+            "team": "PHI",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Back",
+            "matched": true,
+            "expMin": 31.8,
+            "value": 7.47,
+            "impactPts": 3.21
+          },
+          {
             "player": "Ariel Hukporti",
             "team": "PHI",
             "status": "out",
@@ -153,7 +175,7 @@
     },
     {
       "gameId": "20270106-UTA-BKN",
-      "generatedAt": "2026-12-30T16:58:08Z",
+      "generatedAt": "2026-12-30T22:45:53Z",
       "ratingsAsOf": "2026-12-30T06:12:11Z",
       "modelVersion": "v2.0",
       "awayPts": 109.3,
@@ -217,7 +239,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-30T16:58:07Z",
+        "reportPulledAt": "2026-12-30T22:45:53Z",
         "source": "espn",
         "away": [
           {
@@ -271,7 +293,7 @@
     },
     {
       "gameId": "20270106-IND-SAS",
-      "generatedAt": "2026-12-30T16:58:08Z",
+      "generatedAt": "2026-12-30T22:45:53Z",
       "ratingsAsOf": "2026-12-30T06:12:11Z",
       "modelVersion": "v2.0",
       "awayPts": 102.4,
@@ -335,7 +357,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-30T16:58:07Z",
+        "reportPulledAt": "2026-12-30T22:45:53Z",
         "source": "espn",
         "away": [
           {
@@ -411,18 +433,18 @@
     },
     {
       "gameId": "20270106-POR-NOP",
-      "generatedAt": "2026-12-30T16:58:08Z",
+      "generatedAt": "2026-12-30T22:45:53Z",
       "ratingsAsOf": "2026-12-30T06:12:11Z",
       "modelVersion": "v2.0",
       "awayPts": 114.1,
-      "homePts": 109.9,
-      "margin": -4.24,
-      "spreadHome": 4.2,
-      "total": 224.0,
+      "homePts": 106.4,
+      "margin": -7.75,
+      "spreadHome": 7.8,
+      "total": 220.5,
       "pace": 103.4,
-      "homeWinProb": 0.3813,
-      "fairMlHome": 162,
-      "fairMlAway": -162,
+      "homeWinProb": 0.2905,
+      "fairMlHome": 244,
+      "fairMlAway": -244,
       "contributions": [
         {
           "key": "offense",
@@ -446,7 +468,7 @@
         },
         {
           "key": "injuries",
-          "pts": 1.92
+          "pts": -1.59
         }
       ],
       "sample": {
@@ -474,7 +496,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-30T16:58:07Z",
+        "reportPulledAt": "2026-12-30T22:45:53Z",
         "source": "espn",
         "away": [
           {
@@ -500,12 +522,35 @@
             "impactPts": 0.0
           }
         ],
-        "home": []
+        "home": [
+          {
+            "player": "Michael Porter Jr.",
+            "team": "NOP",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Illness",
+            "matched": true,
+            "expMin": 30.6,
+            "value": 4.86,
+            "impactPts": 2.09
+          },
+          {
+            "player": "Saddiq Bey",
+            "team": "NOP",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Illness",
+            "matched": true,
+            "expMin": 26.0,
+            "value": 3.31,
+            "impactPts": 1.42
+          }
+        ]
       }
     },
     {
       "gameId": "20270106-NYK-GSW",
-      "generatedAt": "2026-12-30T16:58:08Z",
+      "generatedAt": "2026-12-30T22:45:53Z",
       "ratingsAsOf": "2026-12-30T06:12:11Z",
       "modelVersion": "v2.0",
       "awayPts": 107.8,
@@ -566,7 +611,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-30T16:58:07Z",
+        "reportPulledAt": "2026-12-30T22:45:53Z",
         "source": "espn",
         "away": [
           {
