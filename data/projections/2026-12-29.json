@@ -951,8 +951,8 @@
     },
     {
       "gameId": "20261229-BKN-POR",
-      "generatedAt": "2026-12-30T02:31:07Z",
-      "ratingsAsOf": "2026-12-30T02:31:07Z",
+      "generatedAt": "2026-12-30T02:41:11Z",
+      "ratingsAsOf": "2026-12-30T02:41:11Z",
       "modelVersion": "v2.0",
       "awayPts": 106.0,
       "homePts": 112.7,
@@ -1017,7 +1017,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-30T02:31:07Z",
+        "reportPulledAt": "2026-12-30T02:41:11Z",
         "source": "espn",
         "away": [
           {
@@ -1060,18 +1060,18 @@
     },
     {
       "gameId": "20261229-PHI-SAC",
-      "generatedAt": "2026-12-30T02:31:07Z",
-      "ratingsAsOf": "2026-12-30T02:31:07Z",
+      "generatedAt": "2026-12-30T02:41:11Z",
+      "ratingsAsOf": "2026-12-30T02:41:11Z",
       "modelVersion": "v2.0",
       "awayPts": 112.0,
       "homePts": 109.4,
-      "margin": -2.61,
+      "margin": -2.6,
       "spreadHome": 2.6,
-      "total": 221.5,
+      "total": 221.4,
       "pace": 101.0,
-      "homeWinProb": 0.4263,
-      "fairMlHome": 135,
-      "fairMlAway": -135,
+      "homeWinProb": 0.4264,
+      "fairMlHome": 134,
+      "fairMlAway": -134,
       "contributions": [
         {
           "key": "offense",
@@ -1121,7 +1121,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-30T02:31:07Z",
+        "reportPulledAt": "2026-12-30T02:41:11Z",
         "source": "espn",
         "away": [
           {
@@ -1140,7 +1140,7 @@
             "team": "PHI",
             "status": "questionable",
             "pPlay": 0.5,
-            "reason": "Ankle Sprain",
+            "reason": null,
             "matched": true,
             "expMin": 31.5,
             "value": 8.66,
@@ -1197,26 +1197,26 @@
     },
     {
       "gameId": "20261229-HOU-LAL",
-      "generatedAt": "2026-12-30T02:31:07Z",
-      "ratingsAsOf": "2026-12-30T02:31:07Z",
+      "generatedAt": "2026-12-30T02:41:11Z",
+      "ratingsAsOf": "2026-12-30T02:41:11Z",
       "modelVersion": "v2.0",
       "awayPts": 113.9,
-      "homePts": 109.0,
-      "margin": -4.95,
-      "spreadHome": 5.0,
-      "total": 222.9,
+      "homePts": 112.3,
+      "margin": -1.63,
+      "spreadHome": 1.6,
+      "total": 226.2,
       "pace": 99.3,
-      "homeWinProb": 0.3621,
-      "fairMlHome": 176,
-      "fairMlAway": -176,
+      "homeWinProb": 0.4537,
+      "fairMlHome": 120,
+      "fairMlAway": -120,
       "contributions": [
         {
           "key": "offense",
-          "pts": -2.37
+          "pts": -2.38
         },
         {
           "key": "defense",
-          "pts": -2.06
+          "pts": -2.04
         },
         {
           "key": "pace",
@@ -1232,7 +1232,7 @@
         },
         {
           "key": "injuries",
-          "pts": -2.43
+          "pts": 0.89
         }
       ],
       "sample": {
@@ -1260,7 +1260,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-30T02:31:07Z",
+        "reportPulledAt": "2026-12-30T02:41:11Z",
         "source": "espn",
         "away": [
           {
@@ -1276,17 +1276,6 @@
           }
         ],
         "home": [
-          {
-            "player": "Luka Doncic",
-            "team": "LAL",
-            "status": "questionable",
-            "pPlay": 0.5,
-            "reason": "Quadriceps Bruise",
-            "matched": true,
-            "expMin": 34.9,
-            "value": 15.47,
-            "impactPts": 3.32
-          },
           {
             "player": "Cameron Carr",
             "team": "LAL",
