@@ -3,18 +3,18 @@
   "games": [
     {
       "gameId": "20270105-ATL-CHA",
-      "generatedAt": "2026-12-31T22:32:48Z",
+      "generatedAt": "2026-12-31T22:42:52Z",
       "ratingsAsOf": "2026-12-31T22:32:48Z",
       "modelVersion": "v2.0",
-      "awayPts": 103.9,
+      "awayPts": 104.8,
       "homePts": 104.7,
-      "margin": 0.76,
-      "spreadHome": -0.8,
-      "total": 208.6,
+      "margin": -0.12,
+      "spreadHome": 0.1,
+      "total": 209.4,
       "pace": 99.0,
-      "homeWinProb": 0.5217,
-      "fairMlHome": -109,
-      "fairMlAway": 109,
+      "homeWinProb": 0.4967,
+      "fairMlHome": 101,
+      "fairMlAway": -101,
       "contributions": [
         {
           "key": "offense",
@@ -38,7 +38,7 @@
         },
         {
           "key": "injuries",
-          "pts": 0.87
+          "pts": -0.01
         }
       ],
       "sample": {
@@ -68,7 +68,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-31T22:22:44Z",
+        "reportPulledAt": "2026-12-31T22:42:52Z",
         "source": "espn",
         "away": [
           {
@@ -81,17 +81,6 @@
             "expMin": 31.3,
             "value": 7.18,
             "impactPts": 3.08
-          },
-          {
-            "player": "Jock Landale",
-            "team": "ATL",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Knee Inflammation",
-            "matched": true,
-            "expMin": 14.4,
-            "value": 2.04,
-            "impactPts": 0.88
           },
           {
             "player": "Aaron Wiggins",
@@ -166,18 +155,18 @@
     },
     {
       "gameId": "20270105-LAC-ORL",
-      "generatedAt": "2026-12-31T22:32:48Z",
+      "generatedAt": "2026-12-31T22:42:52Z",
       "ratingsAsOf": "2026-12-31T22:32:48Z",
       "modelVersion": "v2.0",
-      "awayPts": 103.4,
+      "awayPts": 104.1,
       "homePts": 104.2,
-      "margin": 0.77,
-      "spreadHome": -0.8,
-      "total": 207.6,
+      "margin": 0.06,
+      "spreadHome": -0.1,
+      "total": 208.3,
       "pace": 98.8,
-      "homeWinProb": 0.5219,
-      "fairMlHome": -109,
-      "fairMlAway": 109,
+      "homeWinProb": 0.5018,
+      "fairMlHome": -101,
+      "fairMlAway": 101,
       "contributions": [
         {
           "key": "offense",
@@ -201,7 +190,7 @@
         },
         {
           "key": "injuries",
-          "pts": -6.44
+          "pts": -7.15
         }
       ],
       "sample": {
@@ -227,7 +216,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-31T22:22:44Z",
+        "reportPulledAt": "2026-12-31T22:42:52Z",
         "source": "espn",
         "away": [
           {
@@ -240,17 +229,6 @@
             "expMin": 22.0,
             "value": 2.47,
             "impactPts": 1.06
-          },
-          {
-            "player": "Baba Miller",
-            "team": "LAC",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Foot",
-            "matched": true,
-            "expMin": 15.6,
-            "value": 1.64,
-            "impactPts": 0.71
           },
           {
             "player": "Bradley Beal",
@@ -336,7 +314,7 @@
     },
     {
       "gameId": "20270105-LAL-WAS",
-      "generatedAt": "2026-12-31T22:32:48Z",
+      "generatedAt": "2026-12-31T22:42:52Z",
       "ratingsAsOf": "2026-12-31T22:32:48Z",
       "modelVersion": "v2.0",
       "awayPts": 117.7,
@@ -399,7 +377,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-31T22:22:44Z",
+        "reportPulledAt": "2026-12-31T22:42:52Z",
         "source": "espn",
         "away": [],
         "home": [
@@ -485,7 +463,7 @@
     },
     {
       "gameId": "20270105-TOR-CLE",
-      "generatedAt": "2026-12-31T22:32:48Z",
+      "generatedAt": "2026-12-31T22:42:52Z",
       "ratingsAsOf": "2026-12-31T22:32:48Z",
       "modelVersion": "v2.0",
       "awayPts": 106.0,
@@ -549,7 +527,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-31T22:22:44Z",
+        "reportPulledAt": "2026-12-31T22:42:52Z",
         "source": "espn",
         "away": [
           {
@@ -614,7 +592,7 @@
     },
     {
       "gameId": "20270105-MEM-MIA",
-      "generatedAt": "2026-12-31T22:32:48Z",
+      "generatedAt": "2026-12-31T22:42:52Z",
       "ratingsAsOf": "2026-12-31T22:32:48Z",
       "modelVersion": "v2.0",
       "awayPts": 112.9,
@@ -675,7 +653,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-31T22:22:44Z",
+        "reportPulledAt": "2026-12-31T22:42:52Z",
         "source": "espn",
         "away": [
           {
@@ -739,18 +717,18 @@
     },
     {
       "gameId": "20270105-MIL-CHI",
-      "generatedAt": "2026-12-31T22:32:48Z",
+      "generatedAt": "2026-12-31T22:42:52Z",
       "ratingsAsOf": "2026-12-31T22:32:48Z",
       "modelVersion": "v2.0",
-      "awayPts": 111.8,
+      "awayPts": 112.9,
       "homePts": 118.2,
-      "margin": 6.37,
-      "spreadHome": -6.4,
-      "total": 230.0,
+      "margin": 5.3,
+      "spreadHome": -5.3,
+      "total": 231.1,
       "pace": 103.9,
-      "homeWinProb": 0.675,
-      "fairMlHome": -208,
-      "fairMlAway": 208,
+      "homeWinProb": 0.6471,
+      "fairMlHome": -183,
+      "fairMlAway": 183,
       "contributions": [
         {
           "key": "offense",
@@ -774,7 +752,7 @@
         },
         {
           "key": "injuries",
-          "pts": 1.86
+          "pts": 0.79
         }
       ],
       "sample": {
@@ -803,7 +781,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-31T22:22:44Z",
+        "reportPulledAt": "2026-12-31T22:42:52Z",
         "source": "espn",
         "away": [
           {
@@ -816,17 +794,6 @@
             "expMin": 28.1,
             "value": 3.7,
             "impactPts": 1.59
-          },
-          {
-            "player": "Ryan Rollins",
-            "team": "MIL",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Back",
-            "matched": true,
-            "expMin": 28.7,
-            "value": 2.48,
-            "impactPts": 1.07
           },
           {
             "player": "Kyle Kuzma",
@@ -868,7 +835,7 @@
     },
     {
       "gameId": "20270105-MIN-HOU",
-      "generatedAt": "2026-12-31T22:32:48Z",
+      "generatedAt": "2026-12-31T22:42:52Z",
       "ratingsAsOf": "2026-12-31T22:32:48Z",
       "modelVersion": "v2.0",
       "awayPts": 100.7,
@@ -932,7 +899,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-31T22:22:44Z",
+        "reportPulledAt": "2026-12-31T22:42:52Z",
         "source": "espn",
         "away": [
           {
@@ -1007,7 +974,7 @@
     },
     {
       "gameId": "20270105-DET-SAC",
-      "generatedAt": "2026-12-31T22:32:48Z",
+      "generatedAt": "2026-12-31T22:42:52Z",
       "ratingsAsOf": "2026-12-31T22:32:48Z",
       "modelVersion": "v2.0",
       "awayPts": 112.8,
@@ -1071,7 +1038,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-31T22:22:44Z",
+        "reportPulledAt": "2026-12-31T22:42:52Z",
         "source": "espn",
         "away": [
           {
@@ -1158,7 +1125,7 @@
     },
     {
       "gameId": "20270105-PHX-DEN",
-      "generatedAt": "2026-12-31T22:32:48Z",
+      "generatedAt": "2026-12-31T22:42:52Z",
       "ratingsAsOf": "2026-12-31T22:32:48Z",
       "modelVersion": "v2.0",
       "awayPts": 105.5,
@@ -1224,7 +1191,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-31T22:22:44Z",
+        "reportPulledAt": "2026-12-31T22:42:52Z",
         "source": "espn",
         "away": [
           {
