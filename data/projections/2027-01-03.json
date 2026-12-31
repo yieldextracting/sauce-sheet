@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20270103-DET-DEN",
-      "generatedAt": "2026-12-31T05:39:41Z",
+      "generatedAt": "2026-12-31T14:02:36Z",
       "ratingsAsOf": "2026-12-31T05:39:41Z",
       "modelVersion": "v2.0",
       "awayPts": 107.1,
@@ -69,7 +69,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-31T02:47:16Z",
+        "reportPulledAt": "2026-12-31T14:02:35Z",
         "source": "espn",
         "away": [
           {
@@ -156,7 +156,7 @@
     },
     {
       "gameId": "20270103-CHA-MIL",
-      "generatedAt": "2026-12-31T05:39:41Z",
+      "generatedAt": "2026-12-31T14:02:36Z",
       "ratingsAsOf": "2026-12-31T05:39:41Z",
       "modelVersion": "v2.0",
       "awayPts": 106.8,
@@ -221,7 +221,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-31T02:47:16Z",
+        "reportPulledAt": "2026-12-31T14:02:35Z",
         "source": "espn",
         "away": [
           {
@@ -297,7 +297,7 @@
     },
     {
       "gameId": "20270103-MEM-ORL",
-      "generatedAt": "2026-12-31T05:39:41Z",
+      "generatedAt": "2026-12-31T14:02:36Z",
       "ratingsAsOf": "2026-12-31T05:39:41Z",
       "modelVersion": "v2.0",
       "awayPts": 105.6,
@@ -361,7 +361,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-31T02:47:16Z",
+        "reportPulledAt": "2026-12-31T14:02:35Z",
         "source": "espn",
         "away": [
           {
@@ -492,18 +492,18 @@
     },
     {
       "gameId": "20270103-CLE-HOU",
-      "generatedAt": "2026-12-31T05:39:41Z",
+      "generatedAt": "2026-12-31T14:02:36Z",
       "ratingsAsOf": "2026-12-31T05:39:41Z",
       "modelVersion": "v2.0",
       "awayPts": 109.7,
-      "homePts": 117.1,
-      "margin": 7.42,
-      "spreadHome": -7.4,
-      "total": 226.8,
+      "homePts": 121.9,
+      "margin": 12.19,
+      "spreadHome": -12.2,
+      "total": 231.6,
       "pace": 100.1,
-      "homeWinProb": 0.7015,
-      "fairMlHome": -235,
-      "fairMlAway": 235,
+      "homeWinProb": 0.8074,
+      "fairMlHome": -419,
+      "fairMlAway": 419,
       "contributions": [
         {
           "key": "offense",
@@ -527,7 +527,7 @@
         },
         {
           "key": "injuries",
-          "pts": -4.56
+          "pts": 0.21
         }
       ],
       "sample": {
@@ -556,7 +556,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-31T02:47:16Z",
+        "reportPulledAt": "2026-12-31T14:02:35Z",
         "source": "espn",
         "away": [
           {
@@ -582,57 +582,23 @@
             "impactPts": 0.0
           }
         ],
-        "home": [
-          {
-            "player": "Kevin Durant",
-            "team": "HOU",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Rest",
-            "matched": true,
-            "expMin": 33.1,
-            "value": 7.34,
-            "impactPts": 3.15
-          },
-          {
-            "player": "Fred VanVleet",
-            "team": "HOU",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Knee",
-            "matched": true,
-            "expMin": 25.7,
-            "value": 2.22,
-            "impactPts": 0.95
-          },
-          {
-            "player": "Tari Eason",
-            "team": "HOU",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Thigh",
-            "matched": true,
-            "expMin": 19.0,
-            "value": 1.57,
-            "impactPts": 0.67
-          }
-        ]
+        "home": []
       }
     },
     {
       "gameId": "20270103-LAC-WAS",
-      "generatedAt": "2026-12-31T05:39:41Z",
+      "generatedAt": "2026-12-31T14:02:36Z",
       "ratingsAsOf": "2026-12-31T05:39:41Z",
       "modelVersion": "v2.0",
       "awayPts": 108.5,
-      "homePts": 105.6,
-      "margin": -2.89,
-      "spreadHome": 2.9,
-      "total": 214.1,
+      "homePts": 105.8,
+      "margin": -2.66,
+      "spreadHome": 2.7,
+      "total": 214.4,
       "pace": 100.9,
-      "homeWinProb": 0.4184,
-      "fairMlHome": 139,
-      "fairMlAway": -139,
+      "homeWinProb": 0.4248,
+      "fairMlHome": 135,
+      "fairMlAway": -135,
       "contributions": [
         {
           "key": "offense",
@@ -656,7 +622,7 @@
         },
         {
           "key": "injuries",
-          "pts": -4.38
+          "pts": -4.15
         }
       ],
       "sample": {
@@ -684,7 +650,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-31T02:47:16Z",
+        "reportPulledAt": "2026-12-31T14:02:35Z",
         "source": "espn",
         "away": [
           {
@@ -778,17 +744,6 @@
             "impactPts": 0.82
           },
           {
-            "player": "Will Riley",
-            "team": "WAS",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Head",
-            "matched": true,
-            "expMin": 22.9,
-            "value": 0.53,
-            "impactPts": 0.23
-          },
-          {
             "player": "Jamir Watkins",
             "team": "WAS",
             "status": "out",
@@ -815,18 +770,18 @@
     },
     {
       "gameId": "20270103-LAL-TOR",
-      "generatedAt": "2026-12-31T05:39:41Z",
+      "generatedAt": "2026-12-31T14:02:36Z",
       "ratingsAsOf": "2026-12-31T05:39:41Z",
       "modelVersion": "v2.0",
       "awayPts": 111.9,
-      "homePts": 102.1,
-      "margin": -9.79,
-      "spreadHome": 9.8,
-      "total": 214.0,
+      "homePts": 104.4,
+      "margin": -7.49,
+      "spreadHome": 7.5,
+      "total": 216.3,
       "pace": 99.8,
-      "homeWinProb": 0.2428,
-      "fairMlHome": 312,
-      "fairMlAway": -312,
+      "homeWinProb": 0.2968,
+      "fairMlHome": 237,
+      "fairMlAway": -237,
       "contributions": [
         {
           "key": "offense",
@@ -850,7 +805,7 @@
         },
         {
           "key": "injuries",
-          "pts": -10.98
+          "pts": -8.68
         }
       ],
       "sample": {
@@ -879,7 +834,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-31T02:47:16Z",
+        "reportPulledAt": "2026-12-31T14:02:35Z",
         "source": "espn",
         "away": [],
         "home": [
@@ -906,17 +861,6 @@
             "impactPts": 4.14
           },
           {
-            "player": "Immanuel Quickley",
-            "team": "TOR",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Finger",
-            "matched": true,
-            "expMin": 31.4,
-            "value": 5.36,
-            "impactPts": 2.3
-          },
-          {
             "player": "Trayce Jackson-Davis",
             "team": "TOR",
             "status": "out",
@@ -932,7 +876,7 @@
     },
     {
       "gameId": "20270103-SAS-MIN",
-      "generatedAt": "2026-12-31T05:39:41Z",
+      "generatedAt": "2026-12-31T14:02:36Z",
       "ratingsAsOf": "2026-12-31T05:39:41Z",
       "modelVersion": "v2.0",
       "awayPts": 108.6,
@@ -997,7 +941,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-31T02:47:16Z",
+        "reportPulledAt": "2026-12-31T14:02:35Z",
         "source": "espn",
         "away": [
           {
@@ -1106,7 +1050,7 @@
     },
     {
       "gameId": "20270103-SAC-OKC",
-      "generatedAt": "2026-12-31T05:39:41Z",
+      "generatedAt": "2026-12-31T14:02:36Z",
       "ratingsAsOf": "2026-12-31T05:39:41Z",
       "modelVersion": "v2.0",
       "awayPts": 103.8,
@@ -1172,7 +1116,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-31T02:47:16Z",
+        "reportPulledAt": "2026-12-31T14:02:35Z",
         "source": "espn",
         "away": [
           {
