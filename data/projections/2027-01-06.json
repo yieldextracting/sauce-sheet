@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20270106-OKC-PHI",
-      "generatedAt": "2026-12-31T21:32:26Z",
+      "generatedAt": "2026-12-31T21:42:30Z",
       "ratingsAsOf": "2026-12-31T20:32:05Z",
       "modelVersion": "v2.0",
       "awayPts": 105.4,
@@ -66,7 +66,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-31T21:32:26Z",
+        "reportPulledAt": "2026-12-31T21:42:30Z",
         "source": "espn",
         "away": [
           {
@@ -142,7 +142,7 @@
     },
     {
       "gameId": "20270106-UTA-BKN",
-      "generatedAt": "2026-12-31T21:32:26Z",
+      "generatedAt": "2026-12-31T21:42:30Z",
       "ratingsAsOf": "2026-12-31T20:32:05Z",
       "modelVersion": "v2.0",
       "awayPts": 109.4,
@@ -206,7 +206,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-31T21:32:26Z",
+        "reportPulledAt": "2026-12-31T21:42:30Z",
         "source": "espn",
         "away": [
           {
@@ -260,7 +260,7 @@
     },
     {
       "gameId": "20270106-IND-SAS",
-      "generatedAt": "2026-12-31T21:32:26Z",
+      "generatedAt": "2026-12-31T21:42:30Z",
       "ratingsAsOf": "2026-12-31T20:32:05Z",
       "modelVersion": "v2.0",
       "awayPts": 102.2,
@@ -324,7 +324,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-31T21:32:26Z",
+        "reportPulledAt": "2026-12-31T21:42:30Z",
         "source": "espn",
         "away": [
           {
@@ -400,7 +400,7 @@
     },
     {
       "gameId": "20270106-POR-NOP",
-      "generatedAt": "2026-12-31T21:32:26Z",
+      "generatedAt": "2026-12-31T21:42:30Z",
       "ratingsAsOf": "2026-12-31T20:32:05Z",
       "modelVersion": "v2.0",
       "awayPts": 114.1,
@@ -463,7 +463,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-31T21:32:26Z",
+        "reportPulledAt": "2026-12-31T21:42:30Z",
         "source": "espn",
         "away": [
           {
@@ -506,18 +506,18 @@
     },
     {
       "gameId": "20270106-NYK-GSW",
-      "generatedAt": "2026-12-31T21:32:26Z",
+      "generatedAt": "2026-12-31T21:42:30Z",
       "ratingsAsOf": "2026-12-31T20:32:05Z",
       "modelVersion": "v2.0",
       "awayPts": 106.3,
-      "homePts": 102.6,
-      "margin": -3.7,
-      "spreadHome": 3.7,
-      "total": 208.9,
+      "homePts": 100.8,
+      "margin": -5.56,
+      "spreadHome": 5.6,
+      "total": 207.1,
       "pace": 98.1,
-      "homeWinProb": 0.3962,
-      "fairMlHome": 152,
-      "fairMlAway": -152,
+      "homeWinProb": 0.3462,
+      "fairMlHome": 189,
+      "fairMlAway": -189,
       "contributions": [
         {
           "key": "offense",
@@ -541,7 +541,7 @@
         },
         {
           "key": "injuries",
-          "pts": -3.13
+          "pts": -4.99
         }
       ],
       "sample": {
@@ -567,7 +567,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2026-12-31T21:32:26Z",
+        "reportPulledAt": "2026-12-31T21:42:30Z",
         "source": "espn",
         "away": [
           {
@@ -626,6 +626,17 @@
             "expMin": 31.2,
             "value": 10.3,
             "impactPts": 4.42
+          },
+          {
+            "player": "Brandin Podziemski",
+            "team": "GSW",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Oblique Strain",
+            "matched": true,
+            "expMin": 33.8,
+            "value": 4.33,
+            "impactPts": 1.86
           },
           {
             "player": "De'Anthony Melton",
