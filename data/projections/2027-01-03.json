@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20270103-DET-DEN",
-      "generatedAt": "2027-01-01T18:08:22Z",
+      "generatedAt": "2027-01-01T18:18:25Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 107.0,
@@ -69,7 +69,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T18:08:21Z",
+        "reportPulledAt": "2027-01-01T18:18:25Z",
         "source": "espn",
         "away": [
           {
@@ -145,7 +145,7 @@
     },
     {
       "gameId": "20270103-CHA-MIL",
-      "generatedAt": "2027-01-01T18:08:22Z",
+      "generatedAt": "2027-01-01T18:18:25Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 106.7,
@@ -210,7 +210,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T18:08:21Z",
+        "reportPulledAt": "2027-01-01T18:18:25Z",
         "source": "espn",
         "away": [
           {
@@ -275,7 +275,7 @@
     },
     {
       "gameId": "20270103-MEM-ORL",
-      "generatedAt": "2027-01-01T18:08:22Z",
+      "generatedAt": "2027-01-01T18:18:25Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 105.6,
@@ -339,7 +339,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T18:08:21Z",
+        "reportPulledAt": "2027-01-01T18:18:25Z",
         "source": "espn",
         "away": [
           {
@@ -470,7 +470,7 @@
     },
     {
       "gameId": "20270103-CLE-HOU",
-      "generatedAt": "2027-01-01T18:08:22Z",
+      "generatedAt": "2027-01-01T18:18:25Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 110.0,
@@ -534,7 +534,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T18:08:21Z",
+        "reportPulledAt": "2027-01-01T18:18:25Z",
         "source": "espn",
         "away": [
           {
@@ -565,18 +565,18 @@
     },
     {
       "gameId": "20270103-LAC-WAS",
-      "generatedAt": "2027-01-01T18:08:22Z",
+      "generatedAt": "2027-01-01T18:18:25Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
-      "awayPts": 110.6,
+      "awayPts": 108.0,
       "homePts": 106.2,
-      "margin": -4.38,
-      "spreadHome": 4.4,
-      "total": 216.8,
+      "margin": -1.75,
+      "spreadHome": 1.8,
+      "total": 214.2,
       "pace": 101.0,
-      "homeWinProb": 0.3776,
-      "fairMlHome": 165,
-      "fairMlAway": -165,
+      "homeWinProb": 0.4504,
+      "fairMlHome": 122,
+      "fairMlAway": -122,
       "contributions": [
         {
           "key": "offense",
@@ -600,7 +600,7 @@
         },
         {
           "key": "injuries",
-          "pts": -6.01
+          "pts": -3.38
         }
       ],
       "sample": {
@@ -628,9 +628,20 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T18:08:21Z",
+        "reportPulledAt": "2027-01-01T18:18:25Z",
         "source": "espn",
         "away": [
+          {
+            "player": "Darius Garland",
+            "team": "LAC",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Ankle",
+            "matched": true,
+            "expMin": 28.3,
+            "value": 4.46,
+            "impactPts": 1.92
+          },
           {
             "player": "Jordan Miller",
             "team": "LAC",
@@ -641,6 +652,17 @@
             "expMin": 22.0,
             "value": 2.47,
             "impactPts": 1.06
+          },
+          {
+            "player": "Baba Miller",
+            "team": "LAC",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Foot",
+            "matched": true,
+            "expMin": 15.6,
+            "value": 1.64,
+            "impactPts": 0.71
           },
           {
             "player": "Bradley Beal",
@@ -737,7 +759,7 @@
     },
     {
       "gameId": "20270103-LAL-TOR",
-      "generatedAt": "2027-01-01T18:08:22Z",
+      "generatedAt": "2027-01-01T18:18:25Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 109.3,
@@ -801,7 +823,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T18:08:21Z",
+        "reportPulledAt": "2027-01-01T18:18:25Z",
         "source": "espn",
         "away": [
           {
@@ -855,7 +877,7 @@
     },
     {
       "gameId": "20270103-SAS-MIN",
-      "generatedAt": "2027-01-01T18:08:22Z",
+      "generatedAt": "2027-01-01T18:18:25Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 106.1,
@@ -920,7 +942,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T18:08:21Z",
+        "reportPulledAt": "2027-01-01T18:18:25Z",
         "source": "espn",
         "away": [
           {
@@ -1051,7 +1073,7 @@
     },
     {
       "gameId": "20270103-SAC-OKC",
-      "generatedAt": "2027-01-01T18:08:22Z",
+      "generatedAt": "2027-01-01T18:18:25Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 103.6,
@@ -1117,7 +1139,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T18:08:21Z",
+        "reportPulledAt": "2027-01-01T18:18:25Z",
         "source": "espn",
         "away": [
           {
