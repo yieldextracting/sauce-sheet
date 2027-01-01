@@ -3,18 +3,18 @@
   "games": [
     {
       "gameId": "20270101-SAS-WAS",
-      "generatedAt": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-01T18:08:22Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
-      "awayPts": 113.2,
+      "awayPts": 110.4,
       "homePts": 97.2,
-      "margin": -16.0,
-      "spreadHome": 16.0,
-      "total": 210.4,
+      "margin": -13.13,
+      "spreadHome": 13.1,
+      "total": 207.6,
       "pace": 100.6,
-      "homeWinProb": 0.1272,
-      "fairMlHome": 686,
-      "fairMlAway": -686,
+      "homeWinProb": 0.1749,
+      "fairMlHome": 472,
+      "fairMlAway": -472,
       "contributions": [
         {
           "key": "offense",
@@ -38,7 +38,7 @@
         },
         {
           "key": "injuries",
-          "pts": -5.64
+          "pts": -2.77
         }
       ],
       "sample": {
@@ -67,9 +67,20 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T01:33:52Z",
+        "reportPulledAt": "2027-01-01T18:08:21Z",
         "source": "espn",
         "away": [
+          {
+            "player": "Stephon Castle",
+            "team": "SAS",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Rest",
+            "matched": true,
+            "expMin": 32.6,
+            "value": 6.07,
+            "impactPts": 2.6
+          },
           {
             "player": "De'Aaron Fox",
             "team": "SAS",
@@ -91,6 +102,17 @@
             "expMin": 21.9,
             "value": 1.78,
             "impactPts": 0.76
+          },
+          {
+            "player": "Julian Champagnie",
+            "team": "SAS",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Rest",
+            "matched": true,
+            "expMin": 30.9,
+            "value": 0.63,
+            "impactPts": 0.27
           },
           {
             "player": "Jayden Quaintance",
@@ -220,7 +242,7 @@
     },
     {
       "gameId": "20270101-LAC-TOR",
-      "generatedAt": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-01T18:08:22Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 104.4,
@@ -284,7 +306,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T01:33:52Z",
+        "reportPulledAt": "2027-01-01T18:08:21Z",
         "source": "espn",
         "away": [
           {
@@ -382,7 +404,7 @@
     },
     {
       "gameId": "20270101-ORL-DET",
-      "generatedAt": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-01T18:08:22Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 94.1,
@@ -446,7 +468,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T01:33:52Z",
+        "reportPulledAt": "2027-01-01T18:08:21Z",
         "source": "espn",
         "away": [
           {
@@ -566,7 +588,7 @@
     },
     {
       "gameId": "20270101-PHI-MIL",
-      "generatedAt": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-01T18:08:22Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 117.4,
@@ -632,7 +654,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T01:33:52Z",
+        "reportPulledAt": "2027-01-01T18:08:21Z",
         "source": "espn",
         "away": [
           {
@@ -719,7 +741,7 @@
     },
     {
       "gameId": "20270101-DAL-HOU",
-      "generatedAt": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-01T18:08:22Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 103.1,
@@ -783,7 +805,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T01:33:52Z",
+        "reportPulledAt": "2027-01-01T18:08:21Z",
         "source": "espn",
         "away": [
           {
@@ -888,6 +910,17 @@
             "impactPts": 0.34
           },
           {
+            "player": "Marcus Smart",
+            "team": "HOU",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Illness",
+            "matched": true,
+            "expMin": 22.7,
+            "value": 0.0,
+            "impactPts": 0.0
+          },
+          {
             "player": "Julian Phillips",
             "team": "HOU",
             "status": "questionable",
@@ -903,7 +936,7 @@
     },
     {
       "gameId": "20270101-BOS-UTA",
-      "generatedAt": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-01T18:08:22Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 112.6,
@@ -967,7 +1000,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T01:33:52Z",
+        "reportPulledAt": "2027-01-01T18:08:21Z",
         "source": "espn",
         "away": [
           {
