@@ -11778,23 +11778,23 @@
     }
   },
   "20261231-NYK-PHX": {
-    "takenAt": "2027-01-01T00:23:27Z",
+    "takenAt": "2027-01-01T01:23:48Z",
     "provider": "espn",
-    "snapshot": "data/lines/snapshots/2026-12-31/20270101T0023Z.json",
+    "snapshot": "data/lines/snapshots/2026-12-31/20270101T0123Z.json",
     "gameId": "20261231-NYK-PHX",
     "oddsEventId": null,
     "books": [
       {
         "book": "DraftKings",
         "spreadHome": 1.5,
-        "spreadHomePrice": -113,
-        "spreadAwayPrice": -107,
+        "spreadHomePrice": -109,
+        "spreadAwayPrice": -110,
         "total": 214.5,
-        "overPrice": -112,
-        "underPrice": -108,
-        "mlHome": -101,
-        "mlAway": -117,
-        "lastUpdate": "2027-01-01T00:23:27Z"
+        "overPrice": -115,
+        "underPrice": -105,
+        "mlHome": 101,
+        "mlAway": -119,
+        "lastUpdate": "2027-01-01T01:23:48Z"
       }
     ],
     "consensus": {
@@ -11855,10 +11855,36 @@
       "nBooks": 1
     }
   },
-  "20270101-DAL-HOU": {
-    "takenAt": "2027-01-01T00:23:27Z",
+  "20270101-BOS-UTA": {
+    "takenAt": "2027-01-01T01:23:48Z",
     "provider": "espn",
-    "snapshot": "data/lines/snapshots/2026-12-31/20270101T0023Z.json",
+    "snapshot": "data/lines/snapshots/2026-12-31/20270101T0123Z.json",
+    "gameId": "20270101-BOS-UTA",
+    "oddsEventId": null,
+    "books": [
+      {
+        "book": "DraftKings",
+        "spreadHome": 7.5,
+        "spreadHomePrice": -114,
+        "spreadAwayPrice": -106,
+        "total": 223.5,
+        "overPrice": -110,
+        "underPrice": -110,
+        "mlHome": 233,
+        "mlAway": -285,
+        "lastUpdate": "2027-01-01T01:23:48Z"
+      }
+    ],
+    "consensus": {
+      "spreadHome": 7.5,
+      "total": 223.5,
+      "nBooks": 1
+    }
+  },
+  "20270101-DAL-HOU": {
+    "takenAt": "2027-01-01T01:23:48Z",
+    "provider": "espn",
+    "snapshot": "data/lines/snapshots/2026-12-31/20270101T0123Z.json",
     "gameId": "20270101-DAL-HOU",
     "oddsEventId": null,
     "books": [
@@ -11870,9 +11896,9 @@
         "total": 222.5,
         "overPrice": -110,
         "underPrice": -110,
-        "mlHome": -1160,
-        "mlAway": 730,
-        "lastUpdate": "2027-01-01T00:23:27Z"
+        "mlHome": -1180,
+        "mlAway": 740,
+        "lastUpdate": "2027-01-01T01:23:48Z"
       }
     ],
     "consensus": {
