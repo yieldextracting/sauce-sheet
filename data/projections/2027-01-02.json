@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20270102-CLE-CHA",
-      "generatedAt": "2027-01-01T00:03:20Z",
+      "generatedAt": "2027-01-01T00:13:23Z",
       "ratingsAsOf": "2026-12-31T23:43:13Z",
       "modelVersion": "v2.0",
       "awayPts": 110.8,
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T00:03:20Z",
+        "reportPulledAt": "2027-01-01T00:13:23Z",
         "source": "espn",
         "away": [
           {
@@ -118,7 +118,7 @@
     },
     {
       "gameId": "20270102-NYK-DEN",
-      "generatedAt": "2027-01-01T00:03:20Z",
+      "generatedAt": "2027-01-01T00:13:23Z",
       "ratingsAsOf": "2026-12-31T23:43:13Z",
       "modelVersion": "v2.0",
       "awayPts": 105.2,
@@ -182,7 +182,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T00:03:20Z",
+        "reportPulledAt": "2027-01-01T00:13:23Z",
         "source": "espn",
         "away": [
           {
@@ -280,7 +280,7 @@
     },
     {
       "gameId": "20270102-MIA-NOP",
-      "generatedAt": "2027-01-01T00:03:20Z",
+      "generatedAt": "2027-01-01T00:13:23Z",
       "ratingsAsOf": "2026-12-31T23:43:13Z",
       "modelVersion": "v2.0",
       "awayPts": 120.3,
@@ -343,7 +343,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T00:03:20Z",
+        "reportPulledAt": "2027-01-01T00:13:23Z",
         "source": "espn",
         "away": [
           {
@@ -375,7 +375,7 @@
     },
     {
       "gameId": "20270102-MIN-IND",
-      "generatedAt": "2027-01-01T00:03:20Z",
+      "generatedAt": "2027-01-01T00:13:23Z",
       "ratingsAsOf": "2026-12-31T23:43:13Z",
       "modelVersion": "v2.0",
       "awayPts": 106.5,
@@ -436,7 +436,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T00:03:20Z",
+        "reportPulledAt": "2027-01-01T00:13:23Z",
         "source": "espn",
         "away": [
           {
@@ -545,7 +545,7 @@
     },
     {
       "gameId": "20270102-DAL-ATL",
-      "generatedAt": "2027-01-01T00:03:20Z",
+      "generatedAt": "2027-01-01T00:13:23Z",
       "ratingsAsOf": "2026-12-31T23:43:13Z",
       "modelVersion": "v2.0",
       "awayPts": 108.4,
@@ -608,7 +608,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T00:03:20Z",
+        "reportPulledAt": "2027-01-01T00:13:23Z",
         "source": "espn",
         "away": [
           {
@@ -728,7 +728,7 @@
     },
     {
       "gameId": "20270102-LAL-CHI",
-      "generatedAt": "2027-01-01T00:03:20Z",
+      "generatedAt": "2027-01-01T00:13:23Z",
       "ratingsAsOf": "2026-12-31T23:43:13Z",
       "modelVersion": "v2.0",
       "awayPts": 117.1,
@@ -789,7 +789,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T00:03:20Z",
+        "reportPulledAt": "2027-01-01T00:13:23Z",
         "source": "espn",
         "away": [
           {
@@ -821,18 +821,18 @@
     },
     {
       "gameId": "20270102-UTA-OKC",
-      "generatedAt": "2027-01-01T00:03:20Z",
+      "generatedAt": "2027-01-01T00:13:23Z",
       "ratingsAsOf": "2026-12-31T23:43:13Z",
       "modelVersion": "v2.0",
-      "awayPts": 103.2,
+      "awayPts": 101.0,
       "homePts": 114.5,
-      "margin": 11.26,
-      "spreadHome": -11.3,
-      "total": 217.7,
+      "margin": 13.45,
+      "spreadHome": -13.5,
+      "total": 215.5,
       "pace": 101.6,
-      "homeWinProb": 0.7887,
-      "fairMlHome": -373,
-      "fairMlAway": 373,
+      "homeWinProb": 0.831,
+      "fairMlHome": -492,
+      "fairMlAway": 492,
       "contributions": [
         {
           "key": "offense",
@@ -856,7 +856,7 @@
         },
         {
           "key": "injuries",
-          "pts": -4.71
+          "pts": -2.52
         }
       ],
       "sample": {
@@ -885,7 +885,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T00:03:20Z",
+        "reportPulledAt": "2027-01-01T00:13:23Z",
         "source": "espn",
         "away": [
           {
@@ -900,6 +900,17 @@
             "impactPts": 1.42
           },
           {
+            "player": "Jaxson Hayes",
+            "team": "UTA",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee Tendinitis",
+            "matched": true,
+            "expMin": 19.8,
+            "value": 2.94,
+            "impactPts": 1.26
+          },
+          {
             "player": "Darryn Peterson",
             "team": "UTA",
             "status": "out",
@@ -909,6 +920,17 @@
             "expMin": 28.9,
             "value": 2.57,
             "impactPts": 1.1
+          },
+          {
+            "player": "Ace Bailey",
+            "team": "UTA",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Hip Soreness",
+            "matched": true,
+            "expMin": 31.4,
+            "value": 2.18,
+            "impactPts": 0.93
           },
           {
             "player": "Josh Green",
@@ -983,7 +1005,7 @@
     },
     {
       "gameId": "20270102-BKN-GSW",
-      "generatedAt": "2027-01-01T00:03:20Z",
+      "generatedAt": "2027-01-01T00:13:23Z",
       "ratingsAsOf": "2026-12-31T23:43:13Z",
       "modelVersion": "v2.0",
       "awayPts": 108.0,
@@ -1044,7 +1066,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T00:03:20Z",
+        "reportPulledAt": "2027-01-01T00:13:23Z",
         "source": "espn",
         "away": [
           {
@@ -1098,7 +1120,7 @@
     },
     {
       "gameId": "20270102-SAC-PHX",
-      "generatedAt": "2027-01-01T00:03:20Z",
+      "generatedAt": "2027-01-01T00:13:23Z",
       "ratingsAsOf": "2026-12-31T23:43:13Z",
       "modelVersion": "v2.0",
       "awayPts": 107.0,
@@ -1161,7 +1183,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T00:03:20Z",
+        "reportPulledAt": "2027-01-01T00:13:23Z",
         "source": "espn",
         "away": [
           {
@@ -1248,7 +1270,7 @@
     },
     {
       "gameId": "20270102-BOS-POR",
-      "generatedAt": "2027-01-01T00:03:20Z",
+      "generatedAt": "2027-01-01T00:13:23Z",
       "ratingsAsOf": "2026-12-31T23:43:13Z",
       "modelVersion": "v2.0",
       "awayPts": 109.1,
@@ -1312,7 +1334,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T00:03:20Z",
+        "reportPulledAt": "2027-01-01T00:13:23Z",
         "source": "espn",
         "away": [],
         "home": [

@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20270101-SAS-WAS",
-      "generatedAt": "2027-01-01T00:03:20Z",
+      "generatedAt": "2027-01-01T00:13:23Z",
       "ratingsAsOf": "2026-12-31T23:43:13Z",
       "modelVersion": "v2.0",
       "awayPts": 113.2,
@@ -67,7 +67,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T00:03:20Z",
+        "reportPulledAt": "2027-01-01T00:13:23Z",
         "source": "espn",
         "away": [
           {
@@ -220,7 +220,7 @@
     },
     {
       "gameId": "20270101-LAC-TOR",
-      "generatedAt": "2027-01-01T00:03:20Z",
+      "generatedAt": "2027-01-01T00:13:23Z",
       "ratingsAsOf": "2026-12-31T23:43:13Z",
       "modelVersion": "v2.0",
       "awayPts": 104.4,
@@ -284,7 +284,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T00:03:20Z",
+        "reportPulledAt": "2027-01-01T00:13:23Z",
         "source": "espn",
         "away": [
           {
@@ -382,7 +382,7 @@
     },
     {
       "gameId": "20270101-ORL-DET",
-      "generatedAt": "2027-01-01T00:03:20Z",
+      "generatedAt": "2027-01-01T00:13:23Z",
       "ratingsAsOf": "2026-12-31T23:43:13Z",
       "modelVersion": "v2.0",
       "awayPts": 94.1,
@@ -446,7 +446,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T00:03:20Z",
+        "reportPulledAt": "2027-01-01T00:13:23Z",
         "source": "espn",
         "away": [
           {
@@ -566,7 +566,7 @@
     },
     {
       "gameId": "20270101-PHI-MIL",
-      "generatedAt": "2027-01-01T00:03:20Z",
+      "generatedAt": "2027-01-01T00:13:23Z",
       "ratingsAsOf": "2026-12-31T23:43:13Z",
       "modelVersion": "v2.0",
       "awayPts": 117.4,
@@ -632,7 +632,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T00:03:20Z",
+        "reportPulledAt": "2027-01-01T00:13:23Z",
         "source": "espn",
         "away": [
           {
@@ -719,7 +719,7 @@
     },
     {
       "gameId": "20270101-DAL-HOU",
-      "generatedAt": "2027-01-01T00:03:20Z",
+      "generatedAt": "2027-01-01T00:13:23Z",
       "ratingsAsOf": "2026-12-31T23:43:13Z",
       "modelVersion": "v2.0",
       "awayPts": 103.1,
@@ -783,7 +783,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T00:03:20Z",
+        "reportPulledAt": "2027-01-01T00:13:23Z",
         "source": "espn",
         "away": [
           {
@@ -903,18 +903,18 @@
     },
     {
       "gameId": "20270101-BOS-UTA",
-      "generatedAt": "2027-01-01T00:03:20Z",
+      "generatedAt": "2027-01-01T00:13:23Z",
       "ratingsAsOf": "2026-12-31T23:43:13Z",
       "modelVersion": "v2.0",
-      "awayPts": 115.2,
-      "homePts": 103.0,
-      "margin": -12.19,
-      "spreadHome": 12.2,
-      "total": 218.2,
+      "awayPts": 113.1,
+      "homePts": 101.4,
+      "margin": -11.62,
+      "spreadHome": 11.6,
+      "total": 214.5,
       "pace": 100.4,
-      "homeWinProb": 0.1926,
-      "fairMlHome": 419,
-      "fairMlAway": -419,
+      "homeWinProb": 0.2039,
+      "fairMlHome": 390,
+      "fairMlAway": -390,
       "contributions": [
         {
           "key": "offense",
@@ -938,7 +938,7 @@
         },
         {
           "key": "injuries",
-          "pts": -3.03
+          "pts": -2.46
         }
       ],
       "sample": {
@@ -967,9 +967,20 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T00:03:20Z",
+        "reportPulledAt": "2027-01-01T00:13:23Z",
         "source": "espn",
         "away": [
+          {
+            "player": "Jayson Tatum",
+            "team": "BOS",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Rest",
+            "matched": true,
+            "expMin": 35.5,
+            "value": 9.92,
+            "impactPts": 2.13
+          },
           {
             "player": "Devin Carter",
             "team": "BOS",
@@ -995,6 +1006,17 @@
             "impactPts": 1.42
           },
           {
+            "player": "Jaxson Hayes",
+            "team": "UTA",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Knee Tendinitis",
+            "matched": true,
+            "expMin": 19.8,
+            "value": 2.94,
+            "impactPts": 1.26
+          },
+          {
             "player": "Darryn Peterson",
             "team": "UTA",
             "status": "out",
@@ -1006,15 +1028,15 @@
             "impactPts": 1.1
           },
           {
-            "player": "Jaxson Hayes",
+            "player": "Ace Bailey",
             "team": "UTA",
-            "status": "questionable",
-            "pPlay": 0.5,
-            "reason": "Knee Tendinitis",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Hip Soreness",
             "matched": true,
-            "expMin": 19.8,
-            "value": 2.94,
-            "impactPts": 0.63
+            "expMin": 31.4,
+            "value": 2.18,
+            "impactPts": 0.93
           },
           {
             "player": "Chucky Hepburn",
