@@ -3,7 +3,7 @@
   "games": [
     {
       "gameId": "20270102-CLE-CHA",
-      "generatedAt": "2027-01-01T22:59:57Z",
+      "generatedAt": "2027-01-01T23:10:00Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 109.4,
@@ -64,7 +64,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T22:59:57Z",
+        "reportPulledAt": "2027-01-01T23:10:00Z",
         "source": "espn",
         "away": [
           {
@@ -151,18 +151,18 @@
     },
     {
       "gameId": "20270102-NYK-DEN",
-      "generatedAt": "2027-01-01T22:59:57Z",
+      "generatedAt": "2027-01-01T23:10:00Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 105.8,
-      "homePts": 111.7,
-      "margin": 5.93,
-      "spreadHome": -5.9,
-      "total": 217.5,
+      "homePts": 111.4,
+      "margin": 5.64,
+      "spreadHome": -5.6,
+      "total": 217.2,
       "pace": 98.1,
-      "homeWinProb": 0.6636,
-      "fairMlHome": -197,
-      "fairMlAway": 197,
+      "homeWinProb": 0.656,
+      "fairMlHome": -191,
+      "fairMlAway": 191,
       "contributions": [
         {
           "key": "offense",
@@ -186,7 +186,7 @@
         },
         {
           "key": "injuries",
-          "pts": -0.48
+          "pts": -0.77
         }
       ],
       "sample": {
@@ -215,7 +215,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T22:59:57Z",
+        "reportPulledAt": "2027-01-01T23:10:00Z",
         "source": "espn",
         "away": [
           {
@@ -287,6 +287,17 @@
         ],
         "home": [
           {
+            "player": "Derrick Jones Jr.",
+            "team": "DEN",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Groin Strain",
+            "matched": true,
+            "expMin": 23.7,
+            "value": 1.36,
+            "impactPts": 0.58
+          },
+          {
             "player": "Trevon Brazile",
             "team": "DEN",
             "status": "out",
@@ -309,17 +320,6 @@
             "impactPts": 0.51
           },
           {
-            "player": "Derrick Jones Jr.",
-            "team": "DEN",
-            "status": "questionable",
-            "pPlay": 0.5,
-            "reason": "Groin Strain",
-            "matched": true,
-            "expMin": 23.7,
-            "value": 1.36,
-            "impactPts": 0.29
-          },
-          {
             "player": "Spencer Jones",
             "team": "DEN",
             "status": "out",
@@ -335,18 +335,18 @@
     },
     {
       "gameId": "20270102-MIA-NOP",
-      "generatedAt": "2027-01-01T22:59:57Z",
+      "generatedAt": "2027-01-01T23:10:00Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
-      "awayPts": 120.1,
-      "homePts": 112.4,
-      "margin": -7.69,
-      "spreadHome": 7.7,
-      "total": 232.5,
+      "awayPts": 119.8,
+      "homePts": 111.7,
+      "margin": -8.13,
+      "spreadHome": 8.1,
+      "total": 231.5,
       "pace": 104.6,
-      "homeWinProb": 0.2919,
-      "fairMlHome": 243,
-      "fairMlAway": -243,
+      "homeWinProb": 0.2813,
+      "fairMlHome": 256,
+      "fairMlAway": -256,
       "contributions": [
         {
           "key": "offense",
@@ -370,7 +370,7 @@
         },
         {
           "key": "injuries",
-          "pts": -2.89
+          "pts": -3.33
         }
       ],
       "sample": {
@@ -398,9 +398,20 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T22:59:57Z",
+        "reportPulledAt": "2027-01-01T23:10:00Z",
         "source": "espn",
         "away": [
+          {
+            "player": "Pelle Larsson",
+            "team": "MIA",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Ankle Soreness",
+            "matched": true,
+            "expMin": 24.9,
+            "value": 1.29,
+            "impactPts": 0.28
+          },
           {
             "player": "Tim Hardaway Jr.",
             "team": "MIA",
@@ -437,11 +448,22 @@
             "impactPts": 1.04
           },
           {
+            "player": "Saddiq Bey",
+            "team": "NOP",
+            "status": "questionable",
+            "pPlay": 0.5,
+            "reason": "Illness",
+            "matched": true,
+            "expMin": 26.6,
+            "value": 3.34,
+            "impactPts": 0.72
+          },
+          {
             "player": "Herbert Jones",
             "team": "NOP",
             "status": "questionable",
             "pPlay": 0.5,
-            "reason": "Ankle Soreness",
+            "reason": "Ankle Sprain",
             "matched": true,
             "expMin": 20.3,
             "value": 0.0,
@@ -452,7 +474,7 @@
     },
     {
       "gameId": "20270102-MIN-IND",
-      "generatedAt": "2027-01-01T22:59:57Z",
+      "generatedAt": "2027-01-01T23:10:00Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 106.5,
@@ -513,7 +535,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T22:59:57Z",
+        "reportPulledAt": "2027-01-01T23:10:00Z",
         "source": "espn",
         "away": [
           {
@@ -622,7 +644,7 @@
     },
     {
       "gameId": "20270102-DAL-ATL",
-      "generatedAt": "2027-01-01T22:59:57Z",
+      "generatedAt": "2027-01-01T23:10:00Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 108.4,
@@ -685,7 +707,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T22:59:57Z",
+        "reportPulledAt": "2027-01-01T23:10:00Z",
         "source": "espn",
         "away": [
           {
@@ -816,7 +838,7 @@
     },
     {
       "gameId": "20270102-LAL-CHI",
-      "generatedAt": "2027-01-01T22:59:57Z",
+      "generatedAt": "2027-01-01T23:10:00Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 117.0,
@@ -877,7 +899,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T22:59:57Z",
+        "reportPulledAt": "2027-01-01T23:10:00Z",
         "source": "espn",
         "away": [
           {
@@ -942,7 +964,7 @@
     },
     {
       "gameId": "20270102-UTA-OKC",
-      "generatedAt": "2027-01-01T22:59:57Z",
+      "generatedAt": "2027-01-01T23:10:00Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 100.9,
@@ -1006,7 +1028,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T22:59:57Z",
+        "reportPulledAt": "2027-01-01T23:10:00Z",
         "source": "espn",
         "away": [
           {
@@ -1126,7 +1148,7 @@
     },
     {
       "gameId": "20270102-BKN-GSW",
-      "generatedAt": "2027-01-01T22:59:57Z",
+      "generatedAt": "2027-01-01T23:10:00Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 108.3,
@@ -1187,7 +1209,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T22:59:57Z",
+        "reportPulledAt": "2027-01-01T23:10:00Z",
         "source": "espn",
         "away": [
           {
@@ -1263,7 +1285,7 @@
     },
     {
       "gameId": "20270102-SAC-PHX",
-      "generatedAt": "2027-01-01T22:59:57Z",
+      "generatedAt": "2027-01-01T23:10:00Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 106.8,
@@ -1326,7 +1348,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T22:59:57Z",
+        "reportPulledAt": "2027-01-01T23:10:00Z",
         "source": "espn",
         "away": [
           {
@@ -1424,7 +1446,7 @@
     },
     {
       "gameId": "20270102-BOS-POR",
-      "generatedAt": "2027-01-01T22:59:57Z",
+      "generatedAt": "2027-01-01T23:10:00Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 103.7,
@@ -1488,7 +1510,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T22:59:57Z",
+        "reportPulledAt": "2027-01-01T23:10:00Z",
         "source": "espn",
         "away": [
           {
