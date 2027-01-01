@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:09:02Z",
+  "generatedAt": "2027-01-01T03:39:21Z",
   "grades": [
     {
       "source": "model",
@@ -8409,14 +8409,14 @@
       "line": -12.5,
       "price": -110,
       "units": 1.0,
-      "result": "pending",
-      "profitU": 0.0,
+      "result": "loss",
+      "profitU": -1.0,
       "edge": 1.5,
       "closingLine": -10.5,
       "clvPts": -2.0,
       "clvProb": null,
       "closeMinutesBeforeTip": 37,
-      "finalScore": null
+      "finalScore": "116-111"
     },
     {
       "source": "model",
@@ -8428,14 +8428,14 @@
       "line": 2.5,
       "price": -110,
       "units": 1.0,
-      "result": "pending",
-      "profitU": 0.0,
+      "result": "loss",
+      "profitU": -1.0,
       "edge": 3.5,
       "closingLine": 2.5,
       "clvPts": 0.0,
       "clvProb": null,
       "closeMinutesBeforeTip": 37,
-      "finalScore": null
+      "finalScore": "109-114"
     },
     {
       "source": "model",
@@ -8555,39 +8555,39 @@
   "summary": {
     "all": {
       "w": 219,
-      "l": 226,
+      "l": 228,
       "p": 0,
-      "pending": 5,
-      "units": -26.907,
-      "risked": 445.0,
-      "roi": -0.0605,
-      "clvPtsAvg": 0.092,
-      "beatClosePct": 0.2966,
-      "clvN": 445
+      "pending": 3,
+      "units": -28.907,
+      "risked": 447.0,
+      "roi": -0.0647,
+      "clvPtsAvg": 0.087,
+      "beatClosePct": 0.2953,
+      "clvN": 447
     },
     "edge1.5": {
       "w": 150,
-      "l": 146,
+      "l": 148,
       "p": 0,
-      "pending": 5,
-      "units": -9.635,
-      "risked": 296.0,
-      "roi": -0.0326,
-      "clvPtsAvg": 0.186,
-      "beatClosePct": 0.3108,
-      "clvN": 296
+      "pending": 3,
+      "units": -11.635,
+      "risked": 298.0,
+      "roi": -0.039,
+      "clvPtsAvg": 0.178,
+      "beatClosePct": 0.3087,
+      "clvN": 298
     },
     "edge3": {
       "w": 84,
-      "l": 92,
+      "l": 93,
       "p": 0,
-      "pending": 3,
-      "units": -15.636,
-      "risked": 176.0,
-      "roi": -0.0888,
-      "clvPtsAvg": 0.369,
-      "beatClosePct": 0.3636,
-      "clvN": 176
+      "pending": 2,
+      "units": -16.636,
+      "risked": 177.0,
+      "roi": -0.094,
+      "clvPtsAvg": 0.367,
+      "beatClosePct": 0.3616,
+      "clvN": 177
     },
     "edge5": {
       "w": 35,
