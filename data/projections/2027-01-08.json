@@ -3,8 +3,8 @@
   "games": [
     {
       "gameId": "20270108-MIA-PHI",
-      "generatedAt": "2027-01-02T00:17:41Z",
-      "ratingsAsOf": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-02T00:27:45Z",
+      "ratingsAsOf": "2027-01-02T00:27:45Z",
       "modelVersion": "v2.0",
       "awayPts": 114.1,
       "homePts": 117.9,
@@ -22,7 +22,7 @@
         },
         {
           "key": "defense",
-          "pts": 1.31
+          "pts": 1.3
         },
         {
           "key": "pace",
@@ -109,18 +109,18 @@
     },
     {
       "gameId": "20270108-MIN-WAS",
-      "generatedAt": "2027-01-02T00:17:41Z",
-      "ratingsAsOf": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-02T00:27:45Z",
+      "ratingsAsOf": "2027-01-02T00:27:45Z",
       "modelVersion": "v2.0",
-      "awayPts": 108.5,
+      "awayPts": 108.6,
       "homePts": 100.4,
-      "margin": -8.09,
-      "spreadHome": 8.1,
-      "total": 208.8,
-      "pace": 102.7,
-      "homeWinProb": 0.2822,
-      "fairMlHome": 254,
-      "fairMlAway": -254,
+      "margin": -8.16,
+      "spreadHome": 8.2,
+      "total": 209.0,
+      "pace": 102.6,
+      "homeWinProb": 0.2807,
+      "fairMlHome": 256,
+      "fairMlAway": -256,
       "contributions": [
         {
           "key": "offense",
@@ -128,7 +128,7 @@
         },
         {
           "key": "defense",
-          "pts": -7.55
+          "pts": -7.77
         },
         {
           "key": "pace",
@@ -144,13 +144,13 @@
         },
         {
           "key": "injuries",
-          "pts": 0.95
+          "pts": 1.1
         }
       ],
       "sample": {
         "awayGP": 35,
-        "homeGP": 34,
-        "priorWeight": 0.2248
+        "homeGP": 35,
+        "priorWeight": 0.2222
       },
       "flags": [
         "b2b_away",
@@ -269,17 +269,6 @@
             "impactPts": 1.25
           },
           {
-            "player": "Kyshawn George",
-            "team": "WAS",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Groin Soreness",
-            "matched": true,
-            "expMin": 29.5,
-            "value": 2.71,
-            "impactPts": 1.16
-          },
-          {
             "player": "Tristan Vukcevic",
             "team": "WAS",
             "status": "out",
@@ -289,6 +278,17 @@
             "expMin": 13.7,
             "value": 2.6,
             "impactPts": 1.11
+          },
+          {
+            "player": "Kyshawn George",
+            "team": "WAS",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Groin Soreness",
+            "matched": true,
+            "expMin": 25.7,
+            "value": 2.36,
+            "impactPts": 1.01
           },
           {
             "player": "Moses Moody",
@@ -339,22 +339,22 @@
     },
     {
       "gameId": "20270108-UTA-TOR",
-      "generatedAt": "2027-01-02T00:17:41Z",
-      "ratingsAsOf": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-02T00:27:45Z",
+      "ratingsAsOf": "2027-01-02T00:27:45Z",
       "modelVersion": "v2.0",
       "awayPts": 105.7,
       "homePts": 106.3,
-      "margin": 0.62,
+      "margin": 0.59,
       "spreadHome": -0.6,
       "total": 212.0,
       "pace": 101.6,
-      "homeWinProb": 0.5175,
+      "homeWinProb": 0.5167,
       "fairMlHome": -107,
       "fairMlAway": 107,
       "contributions": [
         {
           "key": "offense",
-          "pts": 2.78
+          "pts": 2.76
         },
         {
           "key": "defense",
@@ -512,30 +512,30 @@
     },
     {
       "gameId": "20270108-MEM-SAS",
-      "generatedAt": "2027-01-02T00:17:41Z",
-      "ratingsAsOf": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-02T00:27:45Z",
+      "ratingsAsOf": "2027-01-02T00:27:45Z",
       "modelVersion": "v2.0",
       "awayPts": 99.8,
-      "homePts": 109.6,
-      "margin": 9.72,
-      "spreadHome": -9.7,
+      "homePts": 109.7,
+      "margin": 9.9,
+      "spreadHome": -9.9,
       "total": 209.4,
       "pace": 99.7,
-      "homeWinProb": 0.7556,
-      "fairMlHome": -309,
-      "fairMlAway": 309,
+      "homeWinProb": 0.7596,
+      "fairMlHome": -316,
+      "fairMlAway": 316,
       "contributions": [
         {
           "key": "offense",
-          "pts": 1.08
+          "pts": 1.27
         },
         {
           "key": "defense",
-          "pts": 4.89
+          "pts": 4.88
         },
         {
           "key": "pace",
-          "pts": -0.09
+          "pts": -0.1
         },
         {
           "key": "home",
@@ -552,8 +552,8 @@
       ],
       "sample": {
         "awayGP": 35,
-        "homeGP": 37,
-        "priorWeight": 0.2175
+        "homeGP": 38,
+        "priorWeight": 0.2152
       },
       "flags": [
         "b2b_away",
@@ -696,26 +696,26 @@
     },
     {
       "gameId": "20270108-ORL-NOP",
-      "generatedAt": "2027-01-02T00:17:41Z",
-      "ratingsAsOf": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-02T00:27:45Z",
+      "ratingsAsOf": "2027-01-02T00:27:45Z",
       "modelVersion": "v2.0",
       "awayPts": 102.9,
       "homePts": 109.5,
-      "margin": 6.52,
-      "spreadHome": -6.5,
+      "margin": 6.55,
+      "spreadHome": -6.6,
       "total": 212.4,
       "pace": 100.4,
-      "homeWinProb": 0.6788,
-      "fairMlHome": -211,
-      "fairMlAway": 211,
+      "homeWinProb": 0.6796,
+      "fairMlHome": -212,
+      "fairMlAway": 212,
       "contributions": [
         {
           "key": "offense",
-          "pts": -2.25
+          "pts": -2.24
         },
         {
           "key": "defense",
-          "pts": -4.11
+          "pts": -4.1
         },
         {
           "key": "pace",
@@ -835,16 +835,16 @@
     },
     {
       "gameId": "20270108-PHX-DAL",
-      "generatedAt": "2027-01-02T00:17:41Z",
-      "ratingsAsOf": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-02T00:27:45Z",
+      "ratingsAsOf": "2027-01-02T00:27:45Z",
       "modelVersion": "v2.0",
       "awayPts": 108.4,
       "homePts": 102.4,
-      "margin": -5.97,
+      "margin": -5.96,
       "spreadHome": 6.0,
       "total": 210.9,
       "pace": 99.5,
-      "homeWinProb": 0.3354,
+      "homeWinProb": 0.3355,
       "fairMlHome": 198,
       "fairMlAway": -198,
       "contributions": [
@@ -854,7 +854,7 @@
         },
         {
           "key": "defense",
-          "pts": 1.63
+          "pts": 1.64
         },
         {
           "key": "pace",
@@ -1029,22 +1029,22 @@
     },
     {
       "gameId": "20270108-DET-LAL",
-      "generatedAt": "2027-01-02T00:17:41Z",
-      "ratingsAsOf": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-02T00:27:45Z",
+      "ratingsAsOf": "2027-01-02T00:27:45Z",
       "modelVersion": "v2.0",
-      "awayPts": 106.2,
-      "homePts": 111.1,
-      "margin": 4.99,
+      "awayPts": 106.1,
+      "homePts": 111.2,
+      "margin": 5.01,
       "spreadHome": -5.0,
       "total": 217.3,
       "pace": 99.5,
-      "homeWinProb": 0.6389,
+      "homeWinProb": 0.6394,
       "fairMlHome": -177,
       "fairMlAway": 177,
       "contributions": [
         {
           "key": "offense",
-          "pts": 2.55
+          "pts": 2.56
         },
         {
           "key": "defense",
@@ -1137,26 +1137,26 @@
     },
     {
       "gameId": "20270108-NYK-SAC",
-      "generatedAt": "2027-01-02T00:17:41Z",
-      "ratingsAsOf": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-02T00:27:45Z",
+      "ratingsAsOf": "2027-01-02T00:27:45Z",
       "modelVersion": "v2.0",
       "awayPts": 115.2,
       "homePts": 101.8,
-      "margin": -13.43,
+      "margin": -13.4,
       "spreadHome": 13.4,
       "total": 217.0,
       "pace": 98.8,
-      "homeWinProb": 0.1695,
-      "fairMlHome": 490,
-      "fairMlAway": -490,
+      "homeWinProb": 0.1699,
+      "fairMlHome": 489,
+      "fairMlAway": -489,
       "contributions": [
         {
           "key": "offense",
-          "pts": -5.22
+          "pts": -5.21
         },
         {
           "key": "defense",
-          "pts": -7.54
+          "pts": -7.52
         },
         {
           "key": "pace",

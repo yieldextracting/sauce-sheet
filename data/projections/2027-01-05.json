@@ -3,22 +3,22 @@
   "games": [
     {
       "gameId": "20270105-ATL-CHA",
-      "generatedAt": "2027-01-02T00:17:41Z",
-      "ratingsAsOf": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-02T00:27:45Z",
+      "ratingsAsOf": "2027-01-02T00:27:45Z",
       "modelVersion": "v2.0",
       "awayPts": 103.9,
       "homePts": 104.7,
-      "margin": 0.77,
+      "margin": 0.76,
       "spreadHome": -0.8,
       "total": 208.6,
       "pace": 99.0,
-      "homeWinProb": 0.5219,
+      "homeWinProb": 0.5216,
       "fairMlHome": -109,
       "fairMlAway": 109,
       "contributions": [
         {
           "key": "offense",
-          "pts": -0.57
+          "pts": -0.58
         },
         {
           "key": "defense",
@@ -166,26 +166,26 @@
     },
     {
       "gameId": "20270105-LAC-ORL",
-      "generatedAt": "2027-01-02T00:17:41Z",
-      "ratingsAsOf": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-02T00:27:45Z",
+      "ratingsAsOf": "2027-01-02T00:27:45Z",
       "modelVersion": "v2.0",
       "awayPts": 101.5,
-      "homePts": 104.2,
-      "margin": 2.69,
+      "homePts": 104.1,
+      "margin": 2.66,
       "spreadHome": -2.7,
       "total": 205.6,
       "pace": 98.8,
-      "homeWinProb": 0.5758,
-      "fairMlHome": -136,
-      "fairMlAway": 136,
+      "homeWinProb": 0.575,
+      "fairMlHome": -135,
+      "fairMlAway": 135,
       "contributions": [
         {
           "key": "offense",
-          "pts": 1.6
+          "pts": 1.58
         },
         {
           "key": "defense",
-          "pts": 3.93
+          "pts": 3.92
         },
         {
           "key": "pace",
@@ -347,30 +347,30 @@
     },
     {
       "gameId": "20270105-LAL-WAS",
-      "generatedAt": "2027-01-02T00:17:41Z",
-      "ratingsAsOf": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-02T00:27:45Z",
+      "ratingsAsOf": "2027-01-02T00:27:45Z",
       "modelVersion": "v2.0",
-      "awayPts": 117.7,
-      "homePts": 103.6,
-      "margin": -14.02,
-      "spreadHome": 14.0,
-      "total": 221.3,
-      "pace": 101.2,
-      "homeWinProb": 0.159,
-      "fairMlHome": 529,
-      "fairMlAway": -529,
+      "awayPts": 117.8,
+      "homePts": 103.7,
+      "margin": -14.09,
+      "spreadHome": 14.1,
+      "total": 221.5,
+      "pace": 101.1,
+      "homeWinProb": 0.1579,
+      "fairMlHome": 533,
+      "fairMlAway": -533,
       "contributions": [
         {
           "key": "offense",
-          "pts": -6.15
+          "pts": -6.16
         },
         {
           "key": "defense",
-          "pts": -3.23
+          "pts": -3.44
         },
         {
           "key": "pace",
-          "pts": -0.04
+          "pts": -0.03
         },
         {
           "key": "home",
@@ -382,13 +382,13 @@
         },
         {
           "key": "injuries",
-          "pts": -7.3
+          "pts": -7.15
         }
       ],
       "sample": {
         "awayGP": 34,
-        "homeGP": 34,
-        "priorWeight": 0.2273
+        "homeGP": 35,
+        "priorWeight": 0.2248
       },
       "flags": [
         "3in4_away"
@@ -437,17 +437,6 @@
             "impactPts": 1.25
           },
           {
-            "player": "Kyshawn George",
-            "team": "WAS",
-            "status": "out",
-            "pPlay": 0.0,
-            "reason": "Groin Soreness",
-            "matched": true,
-            "expMin": 29.5,
-            "value": 2.71,
-            "impactPts": 1.16
-          },
-          {
             "player": "Tristan Vukcevic",
             "team": "WAS",
             "status": "out",
@@ -457,6 +446,17 @@
             "expMin": 13.7,
             "value": 2.6,
             "impactPts": 1.11
+          },
+          {
+            "player": "Kyshawn George",
+            "team": "WAS",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Groin Soreness",
+            "matched": true,
+            "expMin": 25.7,
+            "value": 2.36,
+            "impactPts": 1.01
           },
           {
             "player": "Moses Moody",
@@ -507,8 +507,8 @@
     },
     {
       "gameId": "20270105-TOR-CLE",
-      "generatedAt": "2027-01-02T00:17:41Z",
-      "ratingsAsOf": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-02T00:27:45Z",
+      "ratingsAsOf": "2027-01-02T00:27:45Z",
       "modelVersion": "v2.0",
       "awayPts": 104.5,
       "homePts": 114.9,
@@ -522,11 +522,11 @@
       "contributions": [
         {
           "key": "offense",
-          "pts": 3.21
+          "pts": 3.22
         },
         {
           "key": "defense",
-          "pts": -3.57
+          "pts": -3.58
         },
         {
           "key": "pace",
@@ -647,16 +647,16 @@
     },
     {
       "gameId": "20270105-MEM-MIA",
-      "generatedAt": "2027-01-02T00:17:41Z",
-      "ratingsAsOf": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-02T00:27:45Z",
+      "ratingsAsOf": "2027-01-02T00:27:45Z",
       "modelVersion": "v2.0",
       "awayPts": 112.8,
       "homePts": 115.6,
-      "margin": 2.83,
+      "margin": 2.82,
       "spreadHome": -2.8,
       "total": 228.4,
       "pace": 103.0,
-      "homeWinProb": 0.5798,
+      "homeWinProb": 0.5795,
       "fairMlHome": -138,
       "fairMlAway": 138,
       "contributions": [
@@ -666,7 +666,7 @@
         },
         {
           "key": "defense",
-          "pts": -2.97
+          "pts": -2.99
         },
         {
           "key": "pace",
@@ -772,8 +772,8 @@
     },
     {
       "gameId": "20270105-MIL-CHI",
-      "generatedAt": "2027-01-02T00:17:41Z",
-      "ratingsAsOf": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-02T00:27:45Z",
+      "ratingsAsOf": "2027-01-02T00:27:45Z",
       "modelVersion": "v2.0",
       "awayPts": 111.8,
       "homePts": 118.2,
@@ -781,7 +781,7 @@
       "spreadHome": -6.4,
       "total": 230.0,
       "pace": 103.9,
-      "homeWinProb": 0.6751,
+      "homeWinProb": 0.6749,
       "fairMlHome": -208,
       "fairMlAway": 208,
       "contributions": [
@@ -901,22 +901,22 @@
     },
     {
       "gameId": "20270105-MIN-HOU",
-      "generatedAt": "2027-01-02T00:17:41Z",
-      "ratingsAsOf": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-02T00:27:45Z",
+      "ratingsAsOf": "2027-01-02T00:27:45Z",
       "modelVersion": "v2.0",
       "awayPts": 100.9,
       "homePts": 114.3,
-      "margin": 13.4,
+      "margin": 13.39,
       "spreadHome": -13.4,
       "total": 215.2,
       "pace": 100.9,
-      "homeWinProb": 0.8301,
+      "homeWinProb": 0.8299,
       "fairMlHome": -488,
       "fairMlAway": 488,
       "contributions": [
         {
           "key": "offense",
-          "pts": 4.88
+          "pts": 4.87
         },
         {
           "key": "defense",
@@ -1052,26 +1052,26 @@
     },
     {
       "gameId": "20270105-DET-SAC",
-      "generatedAt": "2027-01-02T00:17:41Z",
-      "ratingsAsOf": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-02T00:27:45Z",
+      "ratingsAsOf": "2027-01-02T00:27:45Z",
       "modelVersion": "v2.0",
       "awayPts": 113.2,
       "homePts": 102.9,
-      "margin": -10.26,
-      "spreadHome": 10.3,
+      "margin": -10.23,
+      "spreadHome": 10.2,
       "total": 216.1,
       "pace": 100.4,
-      "homeWinProb": 0.2326,
-      "fairMlHome": 330,
-      "fairMlAway": -330,
+      "homeWinProb": 0.2331,
+      "fairMlHome": 329,
+      "fairMlAway": -329,
       "contributions": [
         {
           "key": "offense",
-          "pts": -6.24
+          "pts": -6.23
         },
         {
           "key": "defense",
-          "pts": -9.09
+          "pts": -9.07
         },
         {
           "key": "pace",
@@ -1192,16 +1192,16 @@
     },
     {
       "gameId": "20270105-PHX-DEN",
-      "generatedAt": "2027-01-02T00:17:41Z",
-      "ratingsAsOf": "2027-01-01T09:40:55Z",
+      "generatedAt": "2027-01-02T00:27:45Z",
+      "ratingsAsOf": "2027-01-02T00:27:45Z",
       "modelVersion": "v2.0",
       "awayPts": 105.8,
       "homePts": 117.6,
-      "margin": 11.82,
+      "margin": 11.81,
       "spreadHome": -11.8,
       "total": 223.4,
       "pace": 99.5,
-      "homeWinProb": 0.8,
+      "homeWinProb": 0.7999,
       "fairMlHome": -400,
       "fairMlAway": 400,
       "contributions": [
