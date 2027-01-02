@@ -231,7 +231,7 @@
     },
     {
       "gameId": "20270101-LAC-TOR",
-      "generatedAt": "2027-01-01T23:20:04Z",
+      "generatedAt": "2027-01-02T00:07:36Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 102.2,
@@ -295,7 +295,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T23:20:04Z",
+        "reportPulledAt": "2027-01-02T00:07:36Z",
         "source": "espn",
         "away": [
           {
@@ -393,7 +393,7 @@
     },
     {
       "gameId": "20270101-ORL-DET",
-      "generatedAt": "2027-01-01T23:20:04Z",
+      "generatedAt": "2027-01-02T00:07:36Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 94.1,
@@ -457,7 +457,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T23:20:04Z",
+        "reportPulledAt": "2027-01-02T00:07:36Z",
         "source": "espn",
         "away": [
           {
@@ -577,18 +577,18 @@
     },
     {
       "gameId": "20270101-PHI-MIL",
-      "generatedAt": "2027-01-01T23:20:04Z",
+      "generatedAt": "2027-01-02T00:07:36Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
-      "awayPts": 117.4,
+      "awayPts": 116.9,
       "homePts": 106.2,
-      "margin": -11.21,
-      "spreadHome": 11.2,
-      "total": 223.6,
+      "margin": -10.7,
+      "spreadHome": 10.7,
+      "total": 223.1,
       "pace": 100.9,
-      "homeWinProb": 0.2124,
-      "fairMlHome": 371,
-      "fairMlAway": -371,
+      "homeWinProb": 0.2231,
+      "fairMlHome": 348,
+      "fairMlAway": -348,
       "contributions": [
         {
           "key": "offense",
@@ -612,7 +612,7 @@
         },
         {
           "key": "injuries",
-          "pts": -3.11
+          "pts": -2.6
         }
       ],
       "sample": {
@@ -643,25 +643,25 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T23:20:04Z",
+        "reportPulledAt": "2027-01-02T00:07:36Z",
         "source": "espn",
         "away": [
           {
             "player": "VJ Edgecombe",
             "team": "PHI",
-            "status": "questionable",
-            "pPlay": 0.5,
+            "status": "out",
+            "pPlay": 0.0,
             "reason": "Back",
             "matched": true,
             "expMin": 33.0,
             "value": 2.38,
-            "impactPts": 0.51
+            "impactPts": 1.02
           },
           {
             "player": "Kentavious Caldwell-Pope",
             "team": "PHI",
-            "status": "questionable",
-            "pPlay": 0.5,
+            "status": "out",
+            "pPlay": 0.0,
             "reason": "Toe Sprain",
             "matched": true,
             "expMin": 21.1,
@@ -730,18 +730,18 @@
     },
     {
       "gameId": "20270101-DAL-HOU",
-      "generatedAt": "2027-01-01T23:20:04Z",
+      "generatedAt": "2027-01-02T00:07:36Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
-      "awayPts": 103.1,
-      "homePts": 115.6,
-      "margin": 12.45,
-      "spreadHome": -12.5,
-      "total": 218.7,
+      "awayPts": 100.2,
+      "homePts": 115.9,
+      "margin": 15.66,
+      "spreadHome": -15.7,
+      "total": 216.1,
       "pace": 99.7,
-      "homeWinProb": 0.8124,
-      "fairMlHome": -433,
-      "fairMlAway": 433,
+      "homeWinProb": 0.8676,
+      "fairMlHome": -655,
+      "fairMlAway": 655,
       "contributions": [
         {
           "key": "offense",
@@ -765,7 +765,7 @@
         },
         {
           "key": "injuries",
-          "pts": 6.68
+          "pts": 9.89
         }
       ],
       "sample": {
@@ -794,19 +794,19 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T23:20:04Z",
+        "reportPulledAt": "2027-01-02T00:07:36Z",
         "source": "espn",
         "away": [
           {
             "player": "Cooper Flagg",
             "team": "DAL",
-            "status": "questionable",
-            "pPlay": 0.5,
+            "status": "out",
+            "pPlay": 0.0,
             "reason": "Arm Strain",
             "matched": true,
             "expMin": 37.1,
             "value": 13.37,
-            "impactPts": 2.87
+            "impactPts": 5.74
           },
           {
             "player": "Kyrie Irving",
@@ -888,17 +888,6 @@
         ],
         "home": [
           {
-            "player": "Tari Eason",
-            "team": "HOU",
-            "status": "questionable",
-            "pPlay": 0.5,
-            "reason": "Thigh",
-            "matched": true,
-            "expMin": 19.0,
-            "value": 1.57,
-            "impactPts": 0.34
-          },
-          {
             "player": "Marcus Smart",
             "team": "HOU",
             "status": "questionable",
@@ -925,7 +914,7 @@
     },
     {
       "gameId": "20270101-BOS-UTA",
-      "generatedAt": "2027-01-01T23:20:04Z",
+      "generatedAt": "2027-01-02T00:07:36Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 109.8,
@@ -989,7 +978,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T23:20:04Z",
+        "reportPulledAt": "2027-01-02T00:07:36Z",
         "source": "espn",
         "away": [
           {

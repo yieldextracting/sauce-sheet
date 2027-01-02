@@ -3,18 +3,18 @@
   "games": [
     {
       "gameId": "20270106-OKC-PHI",
-      "generatedAt": "2027-01-01T23:20:04Z",
+      "generatedAt": "2027-01-02T00:07:36Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 105.3,
-      "homePts": 110.0,
-      "margin": 4.73,
-      "spreadHome": -4.7,
-      "total": 215.2,
+      "homePts": 109.0,
+      "margin": 3.71,
+      "spreadHome": -3.7,
+      "total": 214.2,
       "pace": 99.7,
-      "homeWinProb": 0.6318,
-      "fairMlHome": -172,
-      "fairMlAway": 172,
+      "homeWinProb": 0.6041,
+      "fairMlHome": -153,
+      "fairMlAway": 153,
       "contributions": [
         {
           "key": "offense",
@@ -38,7 +38,7 @@
         },
         {
           "key": "injuries",
-          "pts": 7.21
+          "pts": 6.19
         }
       ],
       "sample": {
@@ -66,7 +66,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T23:20:04Z",
+        "reportPulledAt": "2027-01-02T00:07:36Z",
         "source": "espn",
         "away": [
           {
@@ -127,6 +127,28 @@
         ],
         "home": [
           {
+            "player": "VJ Edgecombe",
+            "team": "PHI",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Back",
+            "matched": true,
+            "expMin": 33.0,
+            "value": 2.38,
+            "impactPts": 1.02
+          },
+          {
+            "player": "Kentavious Caldwell-Pope",
+            "team": "PHI",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Toe Sprain",
+            "matched": true,
+            "expMin": 21.1,
+            "value": 0.0,
+            "impactPts": 0.0
+          },
+          {
             "player": "Ariel Hukporti",
             "team": "PHI",
             "status": "out",
@@ -142,7 +164,7 @@
     },
     {
       "gameId": "20270106-UTA-BKN",
-      "generatedAt": "2027-01-01T23:20:04Z",
+      "generatedAt": "2027-01-02T00:07:36Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 107.0,
@@ -206,7 +228,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T23:20:04Z",
+        "reportPulledAt": "2027-01-02T00:07:36Z",
         "source": "espn",
         "away": [
           {
@@ -282,7 +304,7 @@
     },
     {
       "gameId": "20270106-IND-SAS",
-      "generatedAt": "2027-01-01T23:20:04Z",
+      "generatedAt": "2027-01-02T00:07:36Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 102.2,
@@ -346,7 +368,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T23:20:04Z",
+        "reportPulledAt": "2027-01-02T00:07:36Z",
         "source": "espn",
         "away": [
           {
@@ -444,7 +466,7 @@
     },
     {
       "gameId": "20270106-POR-NOP",
-      "generatedAt": "2027-01-01T23:20:04Z",
+      "generatedAt": "2027-01-02T00:07:36Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
       "awayPts": 113.9,
@@ -507,7 +529,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T23:20:04Z",
+        "reportPulledAt": "2027-01-02T00:07:36Z",
         "source": "espn",
         "away": [
           {
@@ -538,18 +560,18 @@
     },
     {
       "gameId": "20270106-NYK-GSW",
-      "generatedAt": "2027-01-01T23:20:04Z",
+      "generatedAt": "2027-01-02T00:07:36Z",
       "ratingsAsOf": "2027-01-01T09:40:55Z",
       "modelVersion": "v2.0",
-      "awayPts": 107.5,
+      "awayPts": 107.4,
       "homePts": 101.0,
-      "margin": -6.46,
-      "spreadHome": 6.5,
+      "margin": -6.41,
+      "spreadHome": 6.4,
       "total": 208.5,
       "pace": 98.0,
-      "homeWinProb": 0.3228,
-      "fairMlHome": 210,
-      "fairMlAway": -210,
+      "homeWinProb": 0.3241,
+      "fairMlHome": 209,
+      "fairMlAway": -209,
       "contributions": [
         {
           "key": "offense",
@@ -573,7 +595,7 @@
         },
         {
           "key": "injuries",
-          "pts": -6.39
+          "pts": -6.34
         }
       ],
       "sample": {
@@ -599,7 +621,7 @@
         }
       },
       "availability": {
-        "reportPulledAt": "2027-01-01T23:20:04Z",
+        "reportPulledAt": "2027-01-02T00:07:36Z",
         "source": "espn",
         "away": [
           {
@@ -612,6 +634,17 @@
             "expMin": 18.1,
             "value": 0.39,
             "impactPts": 0.17
+          },
+          {
+            "player": "Jordan Clarkson",
+            "team": "NYK",
+            "status": "out",
+            "pPlay": 0.0,
+            "reason": "Foot",
+            "matched": true,
+            "expMin": 10.1,
+            "value": 0.13,
+            "impactPts": 0.05
           },
           {
             "player": "Mohamed Diawara",
